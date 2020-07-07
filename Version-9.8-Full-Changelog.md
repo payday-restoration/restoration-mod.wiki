@@ -318,252 +318,252 @@
 		* This crew ability was far behind the others in terms of usefulness.
 		* Shield knocking is a generally more interactive mechanic than shield piercing that should encourage you to help your bots kill shields without removing shields from play entirely.
 
-Crime Spree:
-	Forced Modifiers:
-	 	Forced modifiers changed to be every 100 levels instead of 500, and begin appearing at level 600 and higher.
-			Forced modifiers no longer increase damage, but instead reduce I-frames between taking damage. This has a generally more even effect on different builds.
-			Forced modifiers will also cause enemies to be increasingly replaced with Elite bravo units.
+# Crime Spree
+* Forced Modifiers:
+	* Forced modifiers changed to be every 100 levels instead of 500, and begin appearing at level 600 and higher.
+	* Forced modifiers no longer increase damage, but instead reduce I-frames between taking damage. This has a generally more even effect on different builds.
+	* Forced modifiers will also cause enemies to be increasingly replaced with Elite bravo units.
 
-	New Loud Modifiers (these are added after the existing ones):
-		Medics heal units 25% more often (total 75%).
-		Grenadiers explode on death.
-		Veteran Cops dodge all bullets.
-		All smoke gas is replaced with nerve gas.
-		Players deal 100% friendly fire damage to each other.
+* New Loud Modifiers (these are added after the existing ones):
+	* Medics heal units 25% more often (total 75%).
+	* Grenadiers explode on death.
+	* Veteran Cops dodge all bullets.
+	* All smoke gas is replaced with nerve gas.
+	* Players deal 100% friendly fire damage to each other.
 
-	Crime Spree starting level options increased to 200/400 from 20/40.
-		This should let people that want to skip the easier bits do so more easily.
+* Crime Spree starting level options increased to 200/400 from 20/40.
+	* This should let people that want to skip the easier bits do so more easily.
 
-	Heist list adjusted for Crime Spree. Includes a greater variety of heists, and now always uses our edited versions.
+* Heist list adjusted for Crime Spree. Includes a greater variety of heists, and now always uses our edited versions.
 
-Perk Decks:
-	Grinder:
-		No longer removes deflection.
-			Giving Grinder more baseline tankiness should make it less binary between unkillable and instagibbed. It still has poor ehp, but not to the same degree as before.
-		Health regen is no longer triggered by damage over time or fire.
-			Promotes the aggressive play that makes Grinder engaging and gives more room for making said play actually viable.
-		Health regen stacks now grant 3 life points every second for 5 seconds from 4 life points every 0.5 seconds for 4 seconds.
-		Health regen stacks are now hardcapped at 5, previously a max of 4 was achievable.
-		Delay between getting new stacks reduced to 0.5 seconds from 1.5 seconds.
-			The changes overall are aimed at making Grinder a more consistent deck without sacrificing its glass cannon/extreme sustain identity.
-		Each stack now grants 5% movement speed- up to a total 25% faster movement speed.
-			Goes hand in hand with the aggressive playstyle that makes Grinder fun.
-			We will be keeping a close eye on this perk deck, as its binary nature makes it tricky to balance.
+# Perk Decks
+* Grinder
+	* No longer removes deflection.
+		* Giving Grinder more baseline tankiness should make it less binary between unkillable and instagibbed. It still has poor ehp, but not to the same degree as before.
+	* Health regen is no longer triggered by damage over time or fire.
+		* Promotes the aggressive play that makes Grinder engaging and gives more room for making said play actually viable.
+	* Health regen stacks now grant 3 life points every second for 5 seconds from 4 life points every 0.5 seconds for 4 seconds.
+	* Health regen stacks are now hardcapped at 5, previously a max of 4 was achievable.
+	* Delay between getting new stacks reduced to 0.5 seconds from 1.5 seconds.
+		* The changes overall are aimed at making Grinder a more consistent deck without sacrificing its glass cannon/extreme sustain identity.
+	* Each stack now grants 5% movement speed- up to a total 25% faster movement speed.
+		* Goes hand in hand with the aggressive playstyle that makes Grinder fun.
+		* We will be keeping a close eye on this perk deck, as its binary nature makes it tricky to balance.
 
-	Stoic:
-		DOT Duration reduced to 14 seconds from 16.
-		Time before damage over time is auto cleared reduced to 4 seconds from 5.
-		Armor->Health Conversion Rate increased to 50% from 40%.
-			Should give it a little bump to be more attractive.
+* Stoic
+	* DOT Duration reduced to 14 seconds from 16.
+	* Time before damage over time is auto cleared reduced to 4 seconds from 5.
+	* Armor->Health Conversion Rate increased to 50% from 40%.
+		* Should give it a little bump to be more attractive.
 
-	Ex-President:
-		Life points stored on Kill reduced to 10 from 12.
-		Maximum health stored reduced on most armors.
-		Armor regen speed bonus on kill reduced.
-		Dodge bonus increased to +15 from +10.
-			Ex-pres needed some general downwards tweaking. While it's hard to recover from being downed while using it, it simply offered too much power for good players.
-			These changes should even out its strengths and weaknesses a little.
+* Ex-President
+	* Life points stored on Kill reduced to 10 from 12.
+	* Maximum health stored reduced on most armors.
+	* Armor regen speed bonus on kill reduced.
+	* Dodge bonus increased to +15 from +10.
+		* Ex-pres needed some general downwards tweaking. While it's hard to recover from being downed while using it, it simply offered too much power for good players.
+		* These changes should even out its strengths and weaknesses a little.
 
-	Hacker:
-		Dodge bonus increased to +15 from +10.
-			Looking to buff dodge hacker into viability.
+* Hacker
+	* Dodge bonus increased to +15 from +10.
+		* Looking to buff dodge hacker into viability.
 		
-	Infiltrator:
-		Damage reduction now only activates when you are within 12 meters from an enemy, from 18.
-			Infiltrator's EHP is very high, and it was too easy to have near constant uptime on it; causing it to outshine similar decks.
-			Should now force people to play in close range more, as the deck is intended to do.
+* Infiltrator
+	* Damage reduction now only activates when you are within 12 meters from an enemy, from 18.
+		* Infiltrator's EHP is very high, and it was too easy to have near constant uptime on it; causing it to outshine similar decks.
+		* Should now force people to play in close range more, as the deck is intended to do.
 
-Stealth:
-	Detection is now handled client side instead of only by the host.
-		This should make for a considerably more consistent stealth experience in multiplier since high latency will no longer allow guards to see players when they shouldn't.
+# Stealth
+* Detection is now handled client side instead of only by the host.
+	* This should make for a considerably more consistent stealth experience in multiplier since high latency will no longer allow guards to see players when they shouldn't.
 
-	Only guards with pagers will increase suspicion in stealth on death. Pager snatching will now add 0.4 suspicion, having a pager go off will add 0.6 (a 50% increase).
+* Only guards with pagers will increase suspicion in stealth on death. Pager snatching will now add 0.4 suspicion, having a pager go off will add 0.6 (a 50% increase).
 
-	Dramatically increased the suspicion increase from dead civs to 0.1 (from 0.01).
+* Dramatically increased the suspicion increase from dead civs to 0.1 (from 0.01).
 
-	Melee pager snatching now has trickier timing.
+* Melee pager snatching now has trickier timing.
 
-	Singleplayer bonuses to Body Bag and Cable Tie quantity reduced to be equivalent to 2 players from 4.
+* Standing up while holding a bag increases the range you can be seen from.
 
-Enemies:
-	Enemy Spawn Adjustments.
-		Enemy spawning behavior as a whole has been adjusted for consistency.
-		Difficulty level among heists is normalized to start at 50% and increase with each assault and civilian killed. Points of no return set it to the maximum value.
-			Difficulty level is a hidden mechanic in the vanilla game that adjusts enemy spawn frequency. It's why heists like Bank Heist seem to become more challening over time.
-			Many vanilla heists did not make meaninful use of the mechanic, creating wild inconsistency in difficulty and pacing.
-		Cloakers are less common.
-		Grenadier spawns now use proper groups instead of randomly replacing tasers.
-		Titan Snipers, OMNIA LPFs, and Titan Dozer spawn chances increased.
-			LPFs and Titan Dozers can now very rarely spawn on Mayhem and Deathwish.
-		Captain spawns have been reworked for all maps.
-			You should no longer run into stuff like Captain Winters on Rats 1, that was horrible.
-		Specials that spawn in with a captain now count towards special spawn caps.
+* Singleplayer bonuses to Body Bag and Cable Tie quantity reduced to be equivalent to 2 players from 4.
 
-	Titan Tasers
-		Titan Taser bullets apply a 75% slow that fades away over 3 seconds instead of tasing you, with a very short cooldown.
-			Titan Taser slows will turn the edges of your screen blue.
-		Titan Taser melee attack tasing no longer has a cooldown.
-			These changes serve to make Titan Tasers a more interactive enemy to fight with a more clearly defined role.
+# Enemies
+* Enemy Spawn Adjustments.
+	* Enemy spawning behavior as a whole has been adjusted for consistency.
+	* Difficulty level among heists is normalized to start at 50% and increase with each assault and civilian killed. Points of no return set it to the maximum value.
+		* Difficulty level is a hidden mechanic in the vanilla game that adjusts enemy spawn frequency. It's why heists like Bank Heist seem to become more challening over time.
+		* Many vanilla heists did not make meaningful use of the mechanic, creating wild inconsistency in difficulty and pacing.
+	* Cloakers are less common.
+	* Grenadier spawns now use proper groups instead of randomly replacing tasers.
+	* Titan Snipers, OMNIA LPFs, and Titan Dozer spawn chances increased.
+	* LPFs and Titan Dozers can now very rarely spawn on Mayhem and Deathwish.
+	* Captain spawns have been reworked for all maps.
+		* You should no longer run into stuff like Captain Winters on Rats 1, that was horrible.
+	* Specials that spawn in with a captain now count towards special spawn caps.
 
-	Turrets
-		Will more consistently use tear gas on nearby heisters.
-		Have smarter target prioritization.
-			Because Turrets share code with player Sentry Guns (because of course they do), these improvements will also apply to player owned sentries.
+* Titan Tasers
+	* Titan Taser bullets apply a 75% slow that fades away over 3 seconds instead of tasing you, with a very short cooldown.
+		* Titan Taser slows will turn the edges of your screen blue.
+	* Titan Taser melee attack tasing no longer has a cooldown.
+		* These changes serve to make Titan Tasers a more interactive enemy to fight with a more clearly defined role.
 
-	Titan Cloakers now take 50% more bullet damage and 75% more explosive damage.
-		Can also be stumbled by them.
-		Should promote proactively flushing them out a bit more.
+* Turrets
+	* Will more consistently use tear gas on nearby heisters.
+	* Have smarter target prioritization.
+		* Because Turrets share code with player Sentry Guns (because of course they do), these improvements will also apply to player owned sentries.
 
-	Bravo units can now throw frag grenades.
-		These grenades can be seen by their red glow and smoke trail as they fly through the air.
-		Pro jobs felt a little... lacking.
+* Titan Cloakers now take 50% more bullet damage and 75% more explosive damage.
+	* Can also be stumbled by them.
+	* Should promote proactively flushing them out a bit more.
 
-	Spring now throws the same frag grenades as Bravo units.
-		This should feel more fun to fight.
+* Bravo units can now throw frag grenades.
+	* These grenades can be seen by their red glow and smoke trail as they fly through the air.
+	* Previously, Pro jobs felt a little... lacking.
 
-	FBU units will now replace SWAT during PONRs.
-		Pro jobs needed something cool on lower difficulties.
+* Spring now throws the same frag grenades as Bravo units.
+	* This should feel more fun to fight.
 
-	Autumn can now throw tear gas grenades, and disables deployables map wide.
-		Enjoy ;)
+* FBU units will now replace SWAT during PONRs.
+	* Pro jobs needed something cool on lower difficulties.
 
-	Heavy SWAT weapon profiency will now scale with difficulty. 
-		This helps them keep up with FBI/GenSec tiers so that they are not completely useless on maps where they are used as scripted spawns.
+* Autumn can now throw tear gas grenades and disables deployables map wide on lower difficulties.
 
-	Gangsters and Bikers now have a chance to spawn with Mac10s, Broncos, Mosconis, or AKs.
-		Previously they had very little weapon variety.
+* Heavy SWAT weapon profiency will now scale with difficulty. 
+	* This helps them keep up with FBI/GenSec tiers so that they are not completely useless on maps where they are used as scripted spawns.
 
-	Lowered Gangster HP to 20 base (from 40).
-		Helps balance out their significantly more damaging weapons.
+* Gangsters and Bikers now have a chance to spawn with Mac10s, Broncos, Mosconis, or AKs.
+	* Previously they had very little weapon variety.
+
+* Lowered Gangster HP to 20 base (from 40).
+	* Helps balance out their significantly more damaging weapons.
 		
-	Lowered the magazine count on NPC mac10s to 20 (from 30).
-		This should keep the dps of enemies using this gun in check.
+* Lowered the magazine count on NPC mac10s to 20 (from 30).
+	* This should keep the dps of enemies using this gun in check.
 
-	Your "COOP Friends"
-		Friendly fire is now active in pro-jobs at 25% damage, or 50% damage on overkill+; in addition to the preexisting mutator.
-			The friendly fire no longer applies weird math to attacks, attacks also pierce armor.
-			Dragons breath and the flame thrower can deal friendly fire damage while friendly fire is active.
+* M1911s used by enemies now have proper stats instead of being heister deleting meme machines.
+
+* Your "COOP Friends"
+	* Friendly fire is now active in pro-jobs at 25% damage, or 50% damage on overkill+; in addition to the preexisting mutator.
+		* The friendly fire no longer applies weird math to attacks, attacks also pierce armor.
+		* Dragons breath and the flame thrower can deal friendly fire damage while friendly fire is active.
 
 
-Misc Fixes and Improvements:
-	Enemy and Team AI refactored.
-		Should hopefully address some quirks in previous versions.
-		Enemies should be able to use a greater range of paths to the player, and generally respond faster.
+# Misc Fixes and Improvements
+* Enemy and Team AI refactored.
+	* Should hopefully address some quirks in previous versions.
+	* Enemies should be able to use a greater range of paths to the player, and generally respond faster.
 
-	Sicario smoke bomb no longer alerts enemies in stealth.
-		Will be more relevant once some later plans are in place.
+* Sicario smoke bomb no longer alerts enemies in stealth.
+	* Will be more relevant once some later plans are in place.
 
-	Skills that increase the accuracy stat now properly increase shotgun range.
-		Does not apply to % accuracy boosts. This is specifically noted in relevant skill descriptions.
+* Skills that increase the accuracy stat now properly increase shotgun range.
+	* Does not apply to % accuracy boosts. This is specifically noted in relevant skill descriptions.
 
-	Poison DOTs should now tick a consistent number of times.
+* Poison DOTs should now tick a consistent number of times.
 
-	Rifleman Basic now has an accurate description (it actually granted a 50% boost to ADS speed).
+* Rifleman Basic now has an accurate description (it actually granted a 50% boost to ADS speed).
 
-	Rifleman Ace now applies only to smgs and rifles, as the description states.
+* Rifleman Ace now applies only to smgs and rifles, as the description states.
 
-	Shotgun skills that affect flamethrowers now say so explicitly.
+* Shotgun skills that affect flamethrowers now say so explicitly.
 
-	Fully Loaded now gives the proper 75% ammo pickup boost instead of 110% ammo pickup.
+* Fully Loaded now gives the proper 75% ammo pickup boost instead of 110% ammo pickup.
 
-	The dodge meter is now properly set to 0 when downed.
+* The dodge meter is now properly set to 0 when downed.
 
-	Counterstrike Ace and the damage reduction from the Buckler melee weapon are now calculated the same way as all other forms of damage reduction.
-		Previously they were applied after DR and DA and were additive instead of multiplicative.
+* Counterstrike Ace and the damage reduction from the Buckler melee weapon are now calculated the same way as all other forms of damage reduction.
+	* Previously they were applied after DR and DA and were additive instead of multiplicative.
 
-	Player grace period calculations now ignore damage reduction and absorption.
-		Could previously lead to edge cases where your damage reduction could cause your grace period to be pierced if it ended during a grace period.
+* Player grace period calculations now ignore damage reduction and absorption.
+	* Could previously lead to edge cases where your damage reduction could cause your grace period to be pierced if it ended during a grace period.
 
-	Fixed an issue where grenadiers would be unable to throw grenades when they should.
-		Expect to see a lot more tear and nerve gas.
+* Fixed an issue where grenadiers would be unable to throw grenades when they should.
+	* Expect to see a lot more tear and nerve gas.
 
-	Enemy damage code has been refactored, removing quirks such as damage granularity.
-		Enemy helmets can get popped by fire and explosions.
-		Medic healing syncing has been improved, allowing for clients to trigger things like the heal damage boost.
+* Enemy damage code has been refactored, removing quirks such as damage granularity.
+	* Enemy helmets can get popped by fire and explosions.
+	* Medic healing syncing has been improved, allowing for clients to trigger things like the heal damage boost.
+	* Improved enemy hurt behaviors.
+		* Shield knocking animations (such as those caused by Iron Man Ace) no longer interrupt each other.
+		* Increased animation variety by allowing previously unplayed animations to play.
+		* Fixed the pseudorandom function used for synced animation RNG such that it works properly with negative heist timers (Cursed Kill Room).
+		* Certain animations now transition more smoothly to ragdolls.
+		* Concussion animations now take direction into account.
+		* Tased enemies can now accidentally shoot other enemies when they fire their gun during the animation.
 
-	Improved enemy hurt behaviors.
-		Shield knocking animations (such as those caused by Iron Man Ace) no longer interrupt each other.
-		Increased animation variety by allowing previously unplayed animations to play.
-		Fixed the pseudorandom function used for synced animation RNG such that it works properly with negative heist timers (Cursed Kill Room).
-		Certain animations now transition more smoothly to ragdolls.
-		Concussion animations now take direction into account.
-		Tased enemies can now accidentally shoot other enemies when they fire their gun during the animation.
+* Fixed a bug where Dire Need was multiplicative with other bonuses.
 
-	Fixed a bug where Dire Need was multiplicative with other bonuses.
+* Packages can now be picked up instantly.
 
-	Packages can now be picked up instantly.
+* Fixed a bug where Titan Tasers could tase downed/incapacitated players.
 
-	Fixed a bug where Titan Tasers could tase downed/incapacitated players.
+* Fixed a bug where the Airbow with explosive bolts would deal orders of magnitude more damage than intended.
 
-	Fixed a bug where the Airbow with explosive bolts would deal orders of magnitude more damage than intended.
+* Fixed a bug where flamethrower weapon mods had twice the intended effect on its falloff.
 
-	Fixed bugs with pager snatching and other damage related things not syncing properly.
+* Fixed bugs with pager snatching and other damage related things not syncing properly.
 
-	The Grenadier now uses a weapon butt for his melee attacks, just like other special units.
+* The Grenadier now uses a weapon butt for his melee attacks, just like other special units.
 
-	M1911s used by enemies now have proper stats instead of being heister deleting meme machines.
+* Fixed a crash on Scarface Mansion when playing on lower difficulties.
 
-	Fixed a crash on Scarface Mansion when playing on lower difficulties.
+* Fixed a bad door and spawn placement on Firestarter day 2. 
 
-	Fixed crashes on Firestarter days 1 and 3.
+* Fixed Spring being able to throw frags on lower difficulties.
 
-	Fixed a bad door and spawn placement on Firestarter day 2. 
+* Fixed Cartel members being friendly towards Federales on Border Crystals.
 
-	Fixed Spring being able to throw frags on lower difficulties.
+* Titan Swats dropping Tier Gas is now handled by the host.
+	* Should lead to more consistent syncing between players.
 
-	Fixed Cartel members being friendly towards Federales on Border Crystals.
+* Bots can now properly shoot through glass.
 
-	Titan Swats dropping Tier Gas is now handled by the host.
-		Should lead to more consistent syncing between players.
+* Jokers now use the same system as bots to prioritize targets.
 
-	Bots can now properly shoot through glass.
+* Bots can now assist at intimidating cops.
 
-	Jokers now use the same system as bots to prioritize targets.
+* Compatibility with the Kill Feed mod has been added.
 
-	Bots can now assist at intimidating cops.
+* Grenade ranges in descriptions now match their actual range.
 
-	Compatibility with the Kill Feed mod has been added.
+* Fixed sound bug that could occur when flashbangs are destroyed.
 
-	Grenade ranges in descriptions now match their actual range.
+* Disabled shotgun push entirely.
+	* Shotguns will no longer awkwardly launch bodies, and are no longer optimal for stealth play.
 
-	Fixed sound bug that could occur when flashbangs are destroyed.
+* Smoke, Flash, and Gas grenades now use intended sound location.
 
-	Disabled shotgun push entirely.
-		Shotguns will no longer awkwardly launch bodies.
+* Ammo boxes now drop cable ties 5% of the time, from 25%.
+	* This makes them work as intended as a way to infrequently get cable ties back.
 
-	Smoke, Flash, and Gas grenades now use intended sound location.
+* Fixed a crash that could occur when Bravo units spawned.
 
-	Ammo boxes now drop cable ties 5% of the time, from 25%.
-		This makes them work as intended as a way to infrequently get cable ties back.
+* Fixed a crash on launch relating to custom outfits.
 
-	Fixed a crash that could occur when Bravo units spawned.
+* Fixed a number of animation bugs with melee sprinting.
 
-	Fixed a crash on launch relating to custom outfits.
+* Fixed an issue where Medics had an incorrect cooldown when healing Grenadiers.
 
-	Fixed a number of animation bugs with melee sprinting.
+* Fixed bug where shotguns would fire 1 more pellet than intended unless you had Shotgun Impact Ace.
 
-	Fixed an issue where Medics had incorrect cooldowns when healing Grenadiers.
+* Fixed bug where weapon mods for flamethrowers would apply their falloff changes twice.
 
-	Fixed bug where shotguns would fire 1 more pellet than intended unless you had Shotgun Impact Ace.
+* Fixed a bug where changing hud scale would incorrectly move the position of the dodge meter.
+	* This slider still isn't quite as useful as we want, so we hope to generally improve it in the future.
 
-	Fixed bug where weapon mods for flamethrowers would apply their falloff changes twice.
+* Continuing an existing crime spree also now grants rewards as expected.
+	* Rewards have been adjusted to compensate.
 
-	Fixed a bug where changing hud scale would incorrectly move the position of the dodge meter.
-		This slider still isn't quite as useful as we want, so we hope to generally improve it in the future.
-
-	Continuing an existing crime spree also now grants rewards as expected.
-		Rewards have been adjusted to compensate.
-
-	Kickstarter Ace now procs on saws in addition to drills for normal melee attacks.
-		Previously only chainsaw type rapid hits would work on saws as a result of some outdated melee code.
+* Kickstarter Ace now procs on saws in addition to drills for normal melee attacks, as intended.
+	* Previously only chainsaw type rapid hits would work on saws as a result of some outdated melee code.
 		
-	Fixed Ex-Pres stored health not being consumed when armor regenerates after being broken after bullseye is triggered.
-		Removes a silly anti-synergy between these two things.
+* Fixed Ex-Pres stored health not being consumed when armor regenerates after being broken after bullseye is triggered.
+	* Removes a silly anti-synergy between these two things.
 
-	Holdout has been renamed to Skirmish.
-		I wonder if this is a hint at something in the future...
+* Adjustments to cash payouts.
+	* Meth bag value reduced.
+	* Value for Red Diamonds, Counterfeit money, and Diamonds increased.
+	* Instant Cash no longer has an arbitrary cap.
 
-	Adjustments to cash payouts.
-		Meth bag value reduced.
-		Value for Red Diamonds, Counterfeit money, and Diamonds increased.
-		Instant Cash no longer has an arbitrary cap.
+* Holdout has been renamed to Skirmish.
+	* I wonder if this is a hint at something in the future...
