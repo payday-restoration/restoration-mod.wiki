@@ -1,87 +1,66 @@
-The Overhaul and Hud Mods are now seperate from eachother.
-	People installing the hud will no longer have to deal with over a gigabyte of overhaul stuff.
-	People installing the overhaul will still be able to access the hud mod, but they no longer have to manually enable the overhaul.
-		People using the overhaul should not install the standalone hud in addition to it.
+# Standalone Hud
+* People installing the hud will no longer have to deal with over a gigabyte of overhaul stuff.
+* People installing the overhaul will still be able to access the hud mod, but they no longer have to manually enable the overhaul.
+	* People using the overhaul should not install the standalone hud in addition to it.
 
-Downs Rework:
-	Players now start with 5 downs.
-		Downs can no longer be regenerated with First Aid Kits or Doctor's Bags.
-		Doctors Bags now provide 20% of your max health on use, and 4% health every 4 seconds for 3 minutes afterwards. 
-			This makes them useful for long run sustain over a heist.
-		First Aid Kits now heal 100 hit points on use.
-			Their rapid healing, and upgrades given by Uppers and Quick Fix make them useful for saving people before they are downed.
-	Leaving custody now only supplies you with 2 downs.
-		On higher difficulties, the cops will also confiscate ammo and reduce your down timer upon leaving custody.
-	The new Enduring crew ability allows for downs to be regnerated at the end of assaults.
-		This is to help compensate for the lack of friends to bail you out of jail.
-	These changes are intended to help normalize game difficulty (solo without DBs/FAKs was considerably harder than a 4 stack with 8x DBs), provide alternative means of sustain to HP builds, restore the feeling of being whittled down over the course of a heist, and introduce greater flexibility in deployable choice.
+# Downs Rework
+* Players now start with 5 downs.
+* Downs can no longer be regenerated with First Aid Kits or Doctor's Bags.
+* Doctors Bags now provide 20% of your max health on use, and 4% health every 4 seconds for 3 minutes afterwards. 
+	* This makes them useful for long run sustain over a heist.
+* First Aid Kits now heal 100 hit points on use.
+	* Their instant healing, and upgrades given by Uppers and Quick Fix make them useful for saving people before they are downed.
+* Leaving custody now only supplies you with 2 downs.
+	* On higher difficulties, the cops will also confiscate ammo and reduce your down timer upon leaving custody.
+* The new Enduring crew ability allows for downs to be regnerated at the end of assaults.
+	* This is to help compensate for the lack of friends to bail you out of jail.
+	* These changes are intended to help normalize game difficulty (solo without DBs/FAKs was considerably harder than a 4 stack with 8x DBs), provide alternative means of sustain to HP builds, restore the feeling of being whittled down over the course of a heist, and introduce greater flexibility in deployable choice.
 
-Visual Improvements:
-	Enemy Assets:
-	    Overhauled appearances of various base game FBI, SWAT, GenSec and Special units.
-        
-		Added ZEAL Sniper.
-		
-		Added FBI unit tier to the NYPD faction.
-		
-		Added FBI unit tier to the LAPD faction.
-		
-		Updated NYPD SWAT, HRT and Bronco Cop models.
-		
-		Updated ZEAL Heavy models and textures.
-		
-		Updated ZEAL Light models.
-		
-		Updated ZEAL HRT textures.
-		
-		Updated Policía Federal textures.
-		
-		Updated OMNIA heavy model.
-		
-		Updated Policía Federal, FBI, GenSec and OMNIA Heavy Shotgunner models.
+# Visual Improvements
+* Enemy Assets:
+	* Overhauled appearances of various base game FBI, SWAT, GenSec and Special units.
+        	* Added ZEAL Sniper.
+		* Added FBI unit tier to the NYPD faction.
+		* Added FBI unit tier to the LAPD faction.
+		* Updated NYPD SWAT, HRT and Bronco Cop models.
+		* Updated ZEAL Heavy models and textures.
+		* Updated ZEAL Light models.
+		* Updated ZEAL HRT textures.
+		* Updated Policía Federal textures.
+		* Updated OMNIA heavy model.
+		* Updated Policía Federal, FBI, GenSec and OMNIA Heavy Shotgunner models.
 
-	Outfits:
-	    Updated Sunny-Side Robber viewmodel. 
+* Outfits:
+	* Updated Sunny-Side Robber viewmodel.
+	* Added support for custom gloves.
 	
-Audio:	
-    Overhauled the Murkywater bravo Unit voiceset.
-	
-	Added a new voiceset for the Titan Sniper (old one moved to the Titan Shield).
-	
-	Added a new vocieset for the Murkwayter and OMNIA Medic.
-	
-	Added a new vocieset for the Policía Federal Grenadier.
-	
-	Updated various enemies that use custom audio to include more varied line calls (spotting players reload, flanking, etc).
-	
-	Enemy flanks teams will now call out that they are flanking more often.
-	
-	Megaphone cop lines have been expanded to fit more situations.
-	
-	Fixed Megaphone cop lines not playing on all heists.
-	
-	Fixed cop grenade throw call outs (and animations) not working.
-	
-	Changed acoustics environments to sound a bit better.
+# Audio
+* Voiceline Improvements
+	* Overhauled the Murkywater bravo Unit voiceset.
+	* Added a new voiceset for the Titan Sniper (old one moved to the Titan Shield).
+ 	* Added a new voiceset for the Murkwayter and OMNIA Medic.
+	* Added a new voiceset for the Policía Federal Grenadier.
+	* Updated various enemies that use custom audio to include more varied line calls (spotting players reload, flanking, etc).
+	* Enemy flanks teams will now call out that they are flanking more often.
+	* Megaphone cop lines have been expanded to fit more situations.
+	* Fixed Megaphone cop lines not playing on all heists.
+	* Fixed cop grenade throw call outs (and animations) not working.
+* Changed acoustics environments to sound a bit better.
+* Integrated Music Shuffle by Zenyr
+* Points of no return now play Window of Opportunity.
+	* This can be changed in the mod settings.
+* Added New Songs:
+	* The Payday Royale Theme
+	* Fortress
+	* Resistance
+	* Spectre Shark 2020
+	* Window of Opportunity
 	
 Masks:
 	Added PS4 and XB1 pre-order masks: The Griefer and The Intuition.
 		These are tied to the PC pre-order DLC, since these are technically exclusive paid content.
 
 	Added the console exclusive mask: The Unforsaken
-
-Music:
-	Integrated Music Shuffle by Zenyr
-
-	Points of no return now play Window of Opportunity.
-		This can be changed in the mod settings.
-
-	New Songs:
-		The Payday Royale Theme
-		Fortress
-		Resistance
-		Spectre Shark 2020
-		Window of Opportunity
 
 UI:
 	The Restoration Mod logo is now used throughout the game.
