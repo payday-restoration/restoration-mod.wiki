@@ -423,7 +423,7 @@
 * Spring now throws the same frag grenades as Bravo units.
 	* This should feel more fun to fight.
 
-* FBU units will now replace SWAT during PONRs.
+* FBI units will now replace SWAT during PONRs.
 	* Pro jobs needed something cool on lower difficulties.
 
 * Autumn can now throw tear gas grenades and disables deployables map wide on lower difficulties.
@@ -433,6 +433,8 @@
 
 * Gangsters and Bikers now have a chance to spawn with Mac10s, Broncos, Mosconis, or AKs.
 	* Previously they had very little weapon variety.
+
+* Snipers now have perfect accuracy.
 
 * Lowered Gangster HP to 20 base (from 40).
 	* Helps balance out their significantly more damaging weapons.
