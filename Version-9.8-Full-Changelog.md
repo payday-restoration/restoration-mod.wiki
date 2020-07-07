@@ -79,13 +79,13 @@
 		* This means that you might want to dedicate a heister to interrogating him, similar to PD:TH.
 	* Bathroom of Shame has been closed off on Mayhem+.
 	* Saw timer increased to 150 seconds from 90 seconds.
-	* Hack timer increased to from 60 seconds to 100.
+	* Hack timer increased from 60 seconds to 100.
 	* Cops can pull the power more than once per hack.
 	* Cops can now use vent spawns again.
 	* After the hack has been completed, a Point of No Return will start.
 	* Barrel on roof removed that would destroy planks.
 	* Chance for no fence on far right side of the roof removed.
-	* Delay for outside spawns on both staircases increased 5 from 0, and removed some debris that blocked them.
+	* Delay for outside spawns on both staircases increased to 5 from 0, and removed some debris that blocked them.
 	* Some powerboxes removed on Mayhem+ depending on server room location.
 	* Changed the colors on the lights.
 	* Updated the level visuals.
