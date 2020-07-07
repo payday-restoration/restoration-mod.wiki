@@ -12,7 +12,7 @@
 	* Their instant healing, and upgrades given by Uppers and Quick Fix make them useful for saving people before they are downed.
 * Leaving custody now only supplies you with 2 downs.
 	* On higher difficulties, the cops will also confiscate ammo and reduce your down timer upon leaving custody.
-* The new Enduring crew ability allows for downs to be regnerated at the end of assaults.
+* The new Enduring crew ability allows for downs to be regenerated at the end of assaults.
 	* This is to help compensate for the lack of friends to bail you out of jail.
 	* These changes are intended to help normalize game difficulty (solo without DBs/FAKs was considerably harder than a 4 stack with 8x DBs), provide alternative means of sustain to HP builds, restore the feeling of being whittled down over the course of a heist, and introduce greater flexibility in deployable choice.
 
@@ -38,7 +38,7 @@
 * Voiceline Improvements
 	* Overhauled the Murkywater bravo Unit voiceset.
 	* Added a new voiceset for the Titan Sniper (old one moved to the Titan Shield).
- 	* Added a new voiceset for the Murkwayter and OMNIA Medic.
+ 	* Added a new voiceset for the Murkwater and OMNIA Medic.
 	* Added a new voiceset for the Policía Federal Grenadier.
 	* Updated various enemies that use custom audio to include more varied line calls (spotting players reload, flanking, etc).
 	* Enemy flanks teams will now call out that they are flanking more often.
@@ -208,13 +208,13 @@
 
 * Incendiary Grenades:
 	* Fire duration increased to 12 seconds from 10 seconds.
-		* This should give them some advantage over molotovs to compensate for their added finnickiness.
+		* This should give them some advantage over molotovs to compensate for their added finickiness.
 
 # Skills
 * Desperado:
 	* Duration changed from 6/8 seconds to 5/10 seconds.
 	* Accuracy bonus now applied to ALL guns, but can still only be stacked and refreshed using pistols.
-		* Pistols benefitted little from this skill since they generally had good accuracy, and full on pistol builds usually opted for Akimbo anyway.
+		* Pistols benefited little from this skill since they generally had good accuracy, and full on pistol builds usually opted for Akimbo anyway.
 		* This should make the skill more useful for builds looking to mix in a pistol with another more inaccurate gun to take advantage of their swap speed and shore up weaknesses.
 
 * Trigger Happy:
@@ -391,7 +391,7 @@
 * Enemy Spawn Adjustments.
 	* Enemy spawning behavior as a whole has been adjusted for consistency.
 	* Difficulty level among heists is normalized to start at 50% and increase with each assault and civilian killed. Points of no return set it to the maximum value.
-		* Difficulty level is a hidden mechanic in the vanilla game that adjusts enemy spawn frequency. It's why heists like Bank Heist seem to become more challening over time.
+		* Difficulty level is a hidden mechanic in the vanilla game that adjusts enemy spawn frequency. It's why heists like Bank Heist seem to become more challenging over time.
 		* Many vanilla heists did not make meaningful use of the mechanic, creating wild inconsistency in difficulty and pacing.
 	* Cloakers are less common.
 	* Grenadier spawns now use proper groups instead of randomly replacing tasers.
@@ -428,7 +428,7 @@
 
 * Autumn can now throw tear gas grenades and disables deployables map wide on lower difficulties.
 
-* Heavy SWAT weapon profiency will now scale with difficulty. 
+* Heavy SWAT weapon proficiency will now scale with difficulty. 
 	* This helps them keep up with FBI/GenSec tiers so that they are not completely useless on maps where they are used as scripted spawns.
 
 * Gangsters and Bikers now have a chance to spawn with Mac10s, Broncos, Mosconis, or AKs.
