@@ -56,272 +56,267 @@
 	* Spectre Shark 2020
 	* Window of Opportunity
 	
-Masks:
-	Added PS4 and XB1 pre-order masks: The Griefer and The Intuition.
-		These are tied to the PC pre-order DLC, since these are technically exclusive paid content.
+# Masks
+* Added PS4 and XB1 pre-order masks: The Griefer and The Intuition.
+	* These are tied to the PC pre-order DLC, since these are technically exclusive paid content.
+* Added the console exclusive mask: The Unforsaken
 
-	Added the console exclusive mask: The Unforsaken
-
-UI:
-	The Restoration Mod logo is now used throughout the game.
-	Armor Regen Delay can now be viewed in the black market screen.
-	Anarchist per-armor stats can now be viewed in the black market screen.
-	Weapon swap time can now be viewed in the black market screen.
-	Reload speed is now displayed for up to 2 decimal places.
-	Locke's portrait & Charon's portrait for the alpha briefing screens have been re-done.
-	Classic Heist CrimeNet icons now use their PD:TH appearance.
-	You can now toggle using PD:TH loadout videos from the Extra Restoration Options menu.  This only applies while using the Alpha Loadouts option.
+# UI
+* The Restoration Mod logo is now used throughout the game.
+* Armor Regen Delay can now be viewed in the black market screen.
+* Anarchist per-armor stats can now be viewed in the black market screen.
+* Weapon swap time can now be viewed in the black market screen.
+* Reload speed is now displayed for up to 2 decimal places.
+* Locke's portrait & Charon's portrait for the alpha briefing screens have been re-done.
+* Classic Heist CrimeNet icons now use their PD:TH appearance.
+* You can now toggle using PD:TH loadout videos from the Extra Restoration Options menu.  This only applies while using the Alpha Loadouts option.
 	
-Heists:
-	Undercover:
-		Board at the end of the heist has been removed on higher difficulties.
-		Removed the middle server room spawn.
-		Taxman codes chance changed from 5% + 5% on fail to static 5% on Ovk+.
-			This means that you might want to dedicate a heister to interrogating him, similar to PD:TH.
-		Bathroom of Shame has been closed off on Mayhem+.
-		Saw timer increased to 150 seconds from 90 seconds.
-		Hack timer increased to from 60 seconds to 100.
-		Cops can pull the power more than once per hack.
-		Cops can now use vent spawns again.
-		After the hack has been completed, a Point of No Return will start.
-		Barrel on roof removed that would destroy planks.
-		Chance for no fence on far right side of the roof removed.
-		Delay for outside spawns on both staircases increased 5 from 0, and removed some debris that blocked them.
-		Some powerboxes removed on Mayhem+ depending on server room location.
-		Changed the colors on the lights.
-		Updated the level visuals.
-		Chance of Limo landing on roof increased to 66% from 35%, and balcony reduced to 34% from 66%. Chance for Limo to fall through roof remains 50%.
-		Sniper cap changed to 4/5/6/8/10 on N/H/VH/O/MH+
+# Heists
+* Undercover
+	* Board at the end of the heist has been removed on higher difficulties.
+	* Removed the middle server room spawn.
+	* Taxman codes chance changed from 5% + 5% on fail to static 5% on Ovk+.
+		* This means that you might want to dedicate a heister to interrogating him, similar to PD:TH.
+	* Bathroom of Shame has been closed off on Mayhem+.
+	* Saw timer increased to 150 seconds from 90 seconds.
+	* Hack timer increased to from 60 seconds to 100.
+	* Cops can pull the power more than once per hack.
+	* Cops can now use vent spawns again.
+	* After the hack has been completed, a Point of No Return will start.
+	* Barrel on roof removed that would destroy planks.
+	* Chance for no fence on far right side of the roof removed.
+	* Delay for outside spawns on both staircases increased 5 from 0, and removed some debris that blocked them.
+	* Some powerboxes removed on Mayhem+ depending on server room location.
+	* Changed the colors on the lights.
+	* Updated the level visuals.
+	* Chance of Limo landing on roof increased to 66% from 35%, and balcony reduced to 34% from 66%. Chance for Limo to fall through roof remains 50%.
+	* Sniper cap changed to 4/5/6/8/10 on N/H/VH/O/MH+
 
-	Panic Room:
-		Adjusted enemy spawning behavior.
-			This is primarily aimed at making the objectives to clear snipers for Bile less tedious.
+* Panic Room:
+	* Adjusted enemy spawning behavior.
+		* This is primarily aimed at making the objectives to clear snipers for Bile less tedious.
 
-	Brooklyn Bank:
-		Added additional loot to Brooklyn Bank
+* Brooklyn Bank:
+	* Added additional loot to Brooklyn Bank
 		
-	Big Bank:
-		Added additional loot to Big Bank
-		You can now drill the lockbox in Big Bank
+* Big Bank:
+	* Added additional loot to Big Bank
+	* You can now drill the lockbox in Big Bank
 
-	Aftershock:
-		Saw timer increased to 150 seconds from 90 seconds.
+* Aftershock:
+	* Saw timer increased to 150 seconds from 90 seconds.
 
-	First World Bank:
-		Disabled alternate vault spawn until a better design can be worked out.
-		Point of No Return timer adjusted.
-			7 minutes on Very Hard and below.
-			12 minutes on Overkill +.
-			When the overdrill is placed, the timer increases to 45 minutes.
-		Changed some of the scripted shields after using C4 to escape with a more varied enemy group.
+* First World Bank:
+	* Disabled alternate vault spawn until a better design can be worked out.
+	* Point of No Return timer added, replacing the infinite assault.
+		* 7 minutes on Very Hard and below.
+		* 12 minutes on Overkill +.
+		* When the overdrill is placed, the timer increases to 45 minutes.
+	* Changed some of the scripted shields after using C4 to escape with a more varied enemy group.
 
-	Firestarter:
-		Reduced the SWAT Van Turret chance on Day 1
-		Improved optimization on day 1
-			Removed bushes, set distant objects to not cast shadows, ect.
-		Increased the sniper respawn relay on Day 1
+* Firestarter:
+	* Reduced the SWAT Van Turret chance on Day 1
+	* Improved optimization on day 1
+		* Removed bushes, set distant objects to not cast shadows, ect.
+	* Increased the sniper respawn relay on Day 1
 
-	Heat Street:
-		Implemented Whurr's Heat Street: True Classic.
-			Also includes some Restoration Mod specific adjustments.
+* Heat Street:
+	* Implemented Whurr's Heat Street: True Classic.
+	* Also includes some Restoration Mod specific adjustments.
 
-	Heat Street (Holdout/Skirmish):
-		Adjusted van locations to provide more effective cover and additional routes for enemies.
-		Adjusted garage spawn to occur less frequently.
+* Heat Street (Holdout/Skirmish):
+	* Adjusted van locations to provide more effective cover and additional routes for enemies.
+	* Adjusted garage spawn to occur less frequently.
 
-	Go Bank:
-		Implemented Rex's Go Bank: Remaster.
-			Also includes some Restoration Mod specific adjustments.
-		Implemented a new environment that more closely matches the lighting in CS:GO.
+* Go Bank:
+	* Implemented Rex's Go Bank: Remaster.
+	* Also includes some Restoration Mod specific adjustments.
+	* Implemented a new environment that more closely matches the lighting in CS:GO.
 
-	Goat Sim 1:
-		Added a cloudy day environment.
+* Goat Sim 1:
+	* Added a cloudy day environment.
 
-	Watchdogs 1 (Day):
-		Added a cloudy day environment.
+* Watchdogs 1 (Day):
+	* Added a cloudy day environment.
 
-	Framing Frame 3:
-		Added a cooldown to cops shutting down the power.
-		Reduced enemy spawn cap on the level.
+* Framing Frame 3:
+	* Added a cooldown to cops shutting down the power.
+	* Reduced enemy spawn cap on the level.
 
-	Removed infinite assaults from White Xmas, Golden Grin Casino, Aftershock, Brooklyn 10-10, Ukranian Job, First World Bank, and Shacklethorne Mansion.
-		These infinite assaults didn't add very much to the experience when spawn adjustments are factored in, and their intended goal is achieved in pro jobs via PONR in most cases.
+* Removed infinite assaults from White Xmas, Golden Grin Casino, Aftershock, Brooklyn 10-10, Ukranian Job, First World Bank, and Shacklethorne Mansion.
+	* These infinite assaults didn't add very much to the experience when spawn adjustments are factored in, and their intended goal is achieved in pro jobs via PONR in most cases.
 
-	Added Points of No Return to various heists that were missing them.
+* Added Points of No Return to most heists that were missing them during pro-jobs.
 
-Weapons:
-	New Weapons:
-		Added the Phoenix .500, a heavy primary revolver with a mean kick and a big piercing bullet that nobody wants to be on the receiving end of.
-		Added the Anubis .45 and Akimbo Anubis .45, a light handcannon that serves as a more modern alternative to the Crosskill.
+# Weapons
+* New Weapons:
+	* Added the Phoenix .500, a heavy primary revolver with a mean kick and a big piercing bullet that nobody wants to be on the receiving end of.
+	* Added the Anubis .45 and Akimbo Anubis .45, a light, tactical handcannon that serves as a more modern alternative to the Crosskill.
 
-	New Mod Parts:
-		RA Combined Module, a higher tech combined module featuring a durable outer shell that will work in any environment.
+* New Mod Parts:
+	* RA Combined Module, a higher tech combined module featuring a durable outer shell that will work in any environment.
 
-	Weapons in general:
-		Start off at half damage, and perk deck damage bonuses have been increased to compensate.
-			Should help give a better sense of progression.
+* Weapons in general:
+	* Start off at half damage, and perk deck damage bonuses have been increased to compensate.
+		* Should help give a better sense of progression.
 
-	Guns in general:
-		Have undergone an extensive rebalance.
-		Aiming down sights now reduces recoil.
-		Weapon mods now generally act as sidegrades to weapons, with their power now baked into the weapon itself.
-			This should give more freedom to have the gun look how you want it to without making mods useless mechanically. 
-		Concealment now also increases swap speed.
-			Maybe now you will use that short barrel on the minigun.
-		Concealment on guns is now capped at 32.
-		Kick values normalized so that stability is actually a meaningful stat that can be compared between guns.
-		Weapon sight zoom levels have been re-adjusted for consistency.
-			Concealment penalties for sight choice removed.
-		The formula for shotgun damage falloff has been reworked to be less punishing for low accuracy shotguns.
-			A minimum damage threshold has been introduced with the goal of hopefully preventing certain soft locks from occuring.
-		Accuracy now scales linearly by area, which means that weapons below 75 accuracy will no longer degrade in their ability to hit things as severely due to exponential scaling.
-			To compensate, shotguns firing multiple pellets have a static 2.5x multiplier to spread. 
-		Stability now changes the penalty you receive to accuracy while moving.
-			This should make it a relevant stat on all guns.
-			This is in addition to it changing recoil.
-		Stance modifiers have been adjusted to fit the new spread system.
+* Guns in general:
+	* Have undergone an extensive rebalance.
+	* Stability now changes the penalty you receive to accuracy while moving.
+		* This should make it a relevant stat on all guns.
+		* This is in addition to it changing recoil.
+	* Kick values normalized so that stability is actually a meaningful stat that can be compared between guns.
+	* Aiming down sights now reduces recoil.
+	* Weapon mods now generally act as sidegrades to weapons, with their power now baked into the weapon itself.
+		* This should give more freedom to have the gun look how you want it to without making mods useless mechanically. 
+	* Concealment now also increases swap speed.
+		* Maybe now you will use that short barrel on the minigun.
+	* Concealment on guns is now capped at 32.
+	* Weapon sight zoom levels have been re-adjusted for consistency.
+		* Concealment penalties for sight choice removed.
+	* The formula for shotgun damage falloff has been reworked to be less punishing for low accuracy shotguns.
+		* A minimum damage threshold has been introduced with the goal of hopefully preventing certain soft locks from occurring.
+	* Accuracy now scales linearly by area, which means that weapons below 75 accuracy will no longer degrade in their ability to hit things as severely due to exponential scaling.
+		* To compensate, shotguns firing multiple pellets have a static 2.5x multiplier to spread. 
+	* Stance modifiers have been adjusted to fit the new spread system.
 
-	Butterfly Knife:
-		Damage reduced from 60(126) to 30(60)
-		Now deals quadruple damage when attacking enemies from behind.
+* Butterfly Knife:
+	* Damage reduced from 60(126) to 30(60)
+	* Now deals quadruple damage when attacking enemies from behind.
 
-	Switchblade:
-		General nerfs to attack speed, charge speed, and range.
-		Now deals double damage when attacking enemies from behind.
+* Switchblade:
+	* General nerfs to attack speed, charge speed, and range.
+	* Now deals double damage when attacking enemies from behind.
 
-	Alabama Razor:
-		Damage reduced to 60 from 90.
-		Now applies 120 bleed damage over 3 seconds.
+* Alabama Razor:
+	* Damage reduced to 60 from 90.
+	* Now applies 120 bleed damage over 3 seconds.
 
-	OVERKILL Boxing Gloves:
-		Now are a moderate knockdown but extremely low damage melee weapon that instantly refills your stamina bar when you kill an enemy with them.
+* OVERKILL Boxing Gloves:
+	* Now are a moderate knockdown but extremely low damage melee weapon that instantly refills your stamina bar when you kill an enemy with them.
 
-	Icepick/Gold Fever:
-		Reduced in damage tier, but now deal 1.5x headshot damage.
+* Icepick/Gold Fever:
+	* Reduced in damage tier, but now deal 1.5x headshot damage.
 
-	Psycho Knife:
-		Made actually terrifying.
+* Psycho Knife:
+	* Made actually terrifying.
 
-	Dynamite:
-		Explosion radius reduced to 4 meters from 5 meters.
-		Damage Pow (how quickly damage decreases with range) increased to 0.6 from 0.5.
-			Dynamite is easier to use than normal grenades, and serves as very strong turret removal. This should help compensate for these strengths.
+* Dynamite:
+	* Explosion radius reduced to 4 meters from 5 meters.
+	* Damage Pow (how quickly damage decreases with range) increased to 0.6 from 0.5.
+		* Dynamite is easier to use than normal grenades, and serves as a very strong turret removal tool. This should help compensate for these strengths.
 
-	Incendiary Grenades:
-		Fire duration increased to 12 seconds from 10 seconds.
-			This should give them some advantage over molotovs to compensate for their added finnickiness.
+* Incendiary Grenades:
+	* Fire duration increased to 12 seconds from 10 seconds.
+		* This should give them some advantage over molotovs to compensate for their added finnickiness.
 
-Skills:
-	Desperado:
-		Duration changed from 6/8 seconds to 5/10 seconds.
-		Accuracy bonus now applied to ALL guns, but can still only be stacked and refreshed using pistols.
-			Pistols benefitted little from this skill since they generally had good accuracy, and full on pistol builds usually opted for Akimbo anyway.
-			This should make the skill more useful for builds looking to mix in a pistol with another more inaccurate gun to take advantage of their swap speed and shore up weaknesses.
+# Skills
+* Desperado:
+	* Duration changed from 6/8 seconds to 5/10 seconds.
+	* Accuracy bonus now applied to ALL guns, but can still only be stacked and refreshed using pistols.
+		* Pistols benefitted little from this skill since they generally had good accuracy, and full on pistol builds usually opted for Akimbo anyway.
+		* This should make the skill more useful for builds looking to mix in a pistol with another more inaccurate gun to take advantage of their swap speed and shore up weaknesses.
 
-	Trigger Happy:
-		Duration changed from 6/8 seconds to 5/10 seconds.
-			Just making it match desperado.
-		No longer ends prematurely when you swap off of your pistol but return to it before the duration would be over.
-			This also allows for it to work properly with Desperado's new design.
+* Trigger Happy:
+	* Duration changed from 6/8 seconds to 5/10 seconds.
+		* Just making it match desperado.
+	* No longer ends prematurely when you swap off of your pistol but return to it before the duration would be over.
+		* This also allows for it to work properly with Desperado's new design.
 
-	Shotgun CQB Basic:
-		Now increases ADS speed by 75% from 50%.
-			No longer is it an outright worse Rifleman basic.
+* Shotgun CQB Basic:
+	* Now increases ADS speed by 75% from 50%.
 
-	Frenzy Basic:
-		Deflection bonus reduced to 20 from 25.
-			It was a little bit too strong on certain perk decks, or perk deck combinations in coop.
+* Frenzy Basic:
+	* Deflection bonus reduced to 20 from 25.
+		* It was a little bit too strong on certain perk decks, or perk deck combinations in coop.
 
-	Iron Man Ace: 
-		Added Functionality: Your armor recovers 5% faster.
-			While the skill serves a useful niche in countering Titan Shields, it didn't feel like it really tied into armor very well and had impact that inconsistently felt.
+* Iron Man Ace: 
+	* Added Functionality: Your armor recovers 5% faster.
+		* While the skill serves a useful niche in countering Titan Shields, it didn't feel like it really tied into armor very well and had impact that inconsistently felt.
 
-	Sneaky Bastard Ace: 
-		Added Functionality: While your armor is broken, dodging an attack restores 5% of your maximum health.
-			Ace concealment skills felt too much like a tax on using the weapons you want. Giving them a little something extra should help reduce that.
+* Sneaky Bastard Ace: 
+	* Added Functionality: While your armor is broken, dodging an attack restores 5% of your maximum health.
+		* Ace concealment skills felt too much like a tax on using the weapons you want. Giving them a little something extra should help reduce that.
 
-	Low Blow Ace: 
-		Added Functionality: Your critical hit chance is increased by an additional 50% when attacking enemies from behind with guns or melee.
-			Ace concealment skills felt too much like a tax on using the weapons you want. Giving them a little something extra should help reduce that.
+* Low Blow Ace: 
+	* Added Functionality: Your critical hit chance is increased by an additional 50% when attacking enemies from behind with guns or melee.
 
-	Moving Target:
-		Now scales off of concealment the same way as Sneaky Bastard and Low Blow.
-			There wasn't really any reason for this to not match the others. Now you get the full benefits at 5/25 concealment.
-		Added Functionality (Ace): Killing an enemy from behind with guns or melee fills your dodge meter by 75% of your dodge.
-			Ace concealment skills felt too much like a tax on using the weapons you want. Giving them a little something extra should help reduce that.
+* Moving Target:
+	* Now scales off of concealment the same way as Sneaky Bastard and Low Blow.
+		* There wasn't really any reason for this to not match the others. Now you get the full benefits at 5/25 concealment.
+	* Added Functionality (Ace): Killing an enemy from behind with guns or melee fills your dodge meter by 75% of your dodge.
 
-	The Professional:
-		Basic- You gain 5 accuracy with silenced weapons.
-		Ace- Special enemies you kill with silenced weapons drop an extra ammo box.
-			Silencer skills didn't really offer anything particularly unique or interesting beyond generic numbers buffs.
+* The Professional:
+	* Basic- You gain 5 accuracy with silenced weapons.
+	* Ace- Special enemies you kill with silenced weapons drop an extra ammo box.
+		* Silencer skills didn't really offer anything particularly unique or interesting beyond generic numbers buffs.
 
-	Optical Illusion:
-		Basic now simply increases concealment on suppressed weapons by 1 instead of reducing the concealment penalty of suppressors by 1.
-			Just makes the skill easier to understand.
-		Ace	Added Functionality: You equip and holster silenced weapons 25% faster.
-			Silencer skills didn't really offer anything particularly unique or interesting beyond generic numbers buffs.
+* Optical Illusion:
+	* Basic- now simply increases concealment on suppressed weapons by 1 instead of reducing the concealment penalty of suppressors by 1.
+		* Just makes the skill easier to understand.
+	* Ace- Added Functionality: You equip and holster silenced weapons 25% faster.
 
-	Sharpshooter Ace:
-		Increased accuracy bonus while standing still to 10 from 5.
-			Also fixed a bug where it gave 20 accuracy instead of 5 as intended... yeah
+* Sharpshooter Ace:
+	* Increased accuracy bonus while standing still to 10 from 5.
+		* Also fixed a bug where it gave 20 accuracy instead of 5 as intended... yeah
 
-	Rifleman Ace: 
-		Accuracy bonus when aiming down sights increased to 35% from 10%.
-		Now works with weapons not fired in single-fire mode.
+* Rifleman Ace: 
+	* Accuracy bonus when aiming down sights increased to 35% from 10%.
+	* Now works with weapons not fired in single-fire mode.
 
-	MG Handling Basic:
-		Now tightens hipfire accuracy by 20% for SMGs, LMGs, and Assault Rifles.
+* MG Handling Basic:
+	* Now tightens hipfire accuracy by 20% for SMGs, LMGs, and Assault Rifles.
 
-	MG Specialist Basic:
-		Reduces the stability movement penalty to accuracy by 65%.
+* MG Specialist Basic:
+	* Reduces the stability movement penalty to accuracy by 65%.
 
-	Gun Nut:
-		Basic- Tightens the hipfire accuracy of pistols by 20%.
-		Ace- you gain a 15% increased rate of fire with pistols. Your pistols now pierce body armor.
-			This should make the skill generally more coherently useful for auto-pistols.
+* Gun Nut:
+	* Basic- Tightens the hipfire accuracy of pistols by 20%.
+	* Ace- you gain a 15% increased rate of fire with pistols. Your pistols now pierce body armor.
+		* This should make the skill generally more coherently useful for auto-pistols.
 
-	Gunfighter:
-		Basic- You reload pistols 15% faster. Reduces the stability movement penalty to accuracy by 40%.
+* Gunfighter Basic:
+	* You reload pistols 15% faster. Reduces the stability movement penalty to accuracy by 40%.
 
-	Uppers Ace: 
-		Cooldown reduced to 30 seconds from 60.
+* Uppers Ace: 
+	* Cooldown reduced to 30 seconds from 60.
 
-	Quick Fix Ace: 
-		Now gives 60% damage resistance for 5 seconds to people that use your First Aid Kits.
+* Quick Fix Ace: 
+	* Now gives 60% damage resistance for 5 seconds to people that use your First Aid Kits.
 
-	Hostage Taker:
-		Now restores 1.25/2.5 health every 4 seconds per hostage, instead of 0.5/1% every 5 seconds.
-			This, combined with Medic Bag changes, makes the skill less essential to HP builds, but more useful to armor builds without sustain like Maniac or Armorer.
+* Hostage Taker:
+	* Now restores 1.25/2.5 health every 4 seconds per hostage, instead of 0.5/1% every 5 seconds.
+		* This, combined with Medic Bag changes, makes the skill less essential to HP builds, but more useful to armor builds without sustain like Maniac or Armorer.
 
-	Cleaner Basic:
-		Now grants a 5% damage bonus against specials.
-			This should make the skill slightly more attractive for loud play.
+* Cleaner Basic:
+	* Now grants a 5% damage bonus against specials.
+		* This should make the skill slightly more attractive for loud play.
 
-	Sixth Sense Basic:
-		Aiming down sights, shooting, melee attacks, and other non movement related actions no longer stop it from activating.
-			Just removes some unintuitive and flow breaking stuff from the skill.
+* Sixth Sense Basic:
+	* Aiming down sights, shooting, melee attacks, and other non movement related actions no longer stop it from activating.
+		* Just removes some unintuitive and flow breaking stuff from the skill.
 
-	Scavenger Ace: 
-		Kill requirement for extra ammo boxes reduced to 5 from 10.
-			Should make the skill less awful, and also compensates for the bug fix to Fully Loaded Ace
+* Scavenger Ace: 
+	* Kill requirement for extra ammo boxes reduced to 5 from 10.
+		* Should make the skill less awful, and also compensates for the bug fix to Fully Loaded Ace
 
-	Inspire Ace: 
-		Now requires line of sight.
-			Inspiring allies through walls gave too much reward for next to no risk.
+* Inspire Ace: 
+	* Now requires line of sight.
+		* Inspiring allies through walls gave too much reward for next to no risk.
 
-	Messiah Ace:
-		Changed Functionality: You have infinite charges, but getting yourself up now has a 120 second cooldown which is reduced by 10 seconds for each kill while downed. You gain 1 extra down before entering custody the first time.
-			This keeps some of the multikill challenge of the previous iteration, while also giving us a better knob to tune it to where we want power-wise.
+* Messiah Ace:
+	* Changed Functionality: You have infinite charges, but getting yourself up now has a 120 second cooldown which is reduced by 10 seconds for each kill while downed. You gain 1 extra down before entering custody the first time.
+		* This keeps some of the multikill challenge of the previous iteration, while also giving us a better knob to tune it to where we want power-wise.
 
-	Enduring (Crew Ability):
-		Players regain 1 down after 3 assault waves. The number of assault waves required is reduced by 1 per AI controlled crew member.
-			Replaces Sharp Eyed.
-			Gives offline players, or those missing a full crew, something to compensate for the harsher custody and down system.
+* Enduring (Crew Ability):
+	* Players regain 1 down after 3 assault waves. The number of assault waves required is reduced by 1 per AI controlled crew member.
+		* Replaces Sharp Eyed.
+		* Gives offline players, or those missing a full crew, something to compensate for the harsher custody and down system.
 
-	Piercing (Crew Ability):
-		Now gives bots 25% more damage, body armor piercing bullets, and a chance to knock down shields.
-			This crew ability was far behind the others in terms of usefulness.
-			Shield knocking is a generally more interactive mechanic than shield piercing that should encourage you to help your bots kill shields without removing shields from play entirely.
+* Piercing (Crew Ability):
+	* Now gives bots 25% more damage, body armor piercing bullets, and a chance to knock down shields.
+		* This crew ability was far behind the others in terms of usefulness.
+		* Shield knocking is a generally more interactive mechanic than shield piercing that should encourage you to help your bots kill shields without removing shields from play entirely.
 
 Crime Spree:
 	Forced Modifiers:
