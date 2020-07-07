@@ -435,6 +435,7 @@
 	* Previously they had very little weapon variety.
 
 * Snipers now have perfect accuracy.
+	* They still take time to focus in on you, so don't give them time to take the shot.
 
 * Lowered Gangster HP to 20 base (from 40).
 	* Helps balance out their significantly more damaging weapons.
