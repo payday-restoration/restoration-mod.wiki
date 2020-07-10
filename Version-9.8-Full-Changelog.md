@@ -60,6 +60,7 @@
 * Added PS4 and XB1 pre-order masks: The Griefer and The Intuition.
 	* These are tied to the PC pre-order DLC, since these are technically exclusive paid content.
 * Added the console exclusive mask: The Unforsaken
+* Mask customization stuff can be purchased using Continental Coins.
 
 # UI
 * The Restoration Mod logo is now used throughout the game.
