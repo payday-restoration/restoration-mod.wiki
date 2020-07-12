@@ -259,7 +259,7 @@
 
 * Sharpshooter Ace:
 	* Increased accuracy bonus while standing still to 10 from 5.
-		* Also fixed a bug where it gave 20 accuracy instead of 5 as intended... yeah
+		* Also fixed a bug where it gave 20 accuracy instead of the intended value... yeah
 
 * Rifleman Ace: 
 	* Accuracy bonus when aiming down sights increased to 35% from 10%.
