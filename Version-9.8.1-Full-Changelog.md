@@ -1,3 +1,5 @@
+[Hotfix Files](https://www.mediafire.com/file/3x5dtqxrt3sbezx/restoration_mod_9.8.1_update.zip/ MediaFire)
+[Hotfix Files (alt)](https://www.mediafire.com/file/3x5dtqxrt3sbezx/restoration_mod_9.8.1_update.zip/ MediaFire)
 # Art and Audio
 * DC beatcops now have randomized faces.
 * Added more death lines to Murky Bravos.
