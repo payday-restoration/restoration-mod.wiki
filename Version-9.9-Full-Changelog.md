@@ -49,7 +49,7 @@
 	* The SABR was a cancelled attempt by the US military to replace the venerable AMR-16 with a truly next generation rifle. The remaining units have been purchased by OMNIA.
 	* Its signature features are its intergrated airburst grenade launcher, and advanced built in optics.
 	* In gameplay, you can think of the SABR as a more lightweight, spammier companion of the Little Friend.
-	* The SABR also makes use of Super BLT's custom animation support, thanks to the hard work of zdaNn.
+	* The SABR also makes use of Super BLT's custom animation support, thanks to the hard work of Zdann.
 * Added automatic stat balancing for custom weapon mods.
 	* Only works with guns.
 	* Automatically balanced weapons will never have as high quality results as hand-balanced weapons. If you really like a particular custom weapon, let us know!
