@@ -141,6 +141,7 @@
 # Misc Fixes and Improvements
 * Fixed incompatibilities with new mask customization screen.
 * Fixed bug where perk deck damage increases influenced ammo pickup.
+* Fixed bug where PONR music would continue playing after completing a heist.
 * Converts no longer count towards hostage cap.
 	* This should make joker users quite happy in multiplayer.
 * Fixed bug where enemies would use smoke and flashbangs far less often than intended.
