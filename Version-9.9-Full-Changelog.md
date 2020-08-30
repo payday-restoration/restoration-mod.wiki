@@ -4,7 +4,6 @@
 * Christmas versions of Hoxton Breakout and Breaking Feds are now selectable under events heists.
 * Temporarily removed the Firestarter and Rats edits.
 	* While we would like to keep these in place, there are crash related issues with loading the second and third days that we need to work out.
-* Enemy spawn cap reduced on Heat Street
 
 # Art and Sound
 * Bloodsplatters have been changed to look closer to the ones in Payday: The Heist.
@@ -167,3 +166,4 @@
 * Fixed a few missing scripted spawn changes.
 * Fixed the Unfolded Stock being unavailable on the Reinfeld and Loco.
 * Fixed the No Stock option being unavailable on the Mark 10.
+* Fixed Heat Street using the wrong spawn rate preset.
