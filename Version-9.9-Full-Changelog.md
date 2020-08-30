@@ -76,6 +76,13 @@
 * Concussion Grenade stun falloff slightly decreased.
 	* The other consumable grenades are in a good spot, but the concussion grenade lagged behind a little outside of its anti-dozer niche.
 * Underbarrel Grenade Launchers can now be toggled on and off while aiming down sights.
+* LMGs now have the 'supersize me' kit by default and it cannot be removed. This comes with a max ammo increase of 50%, 25% speed malus, LMG concealment changes (-2 globally), and a -10% SWAP speed multiplier. 
+	* This is to allow LMGs to feel unique and reward 'hunkering down' versus the run and gun gameplay of ARs and SMGs.
+* Buffed the M60 up to the 'heavy mg' tier at 60 damage. Stats adjusted to match.
+* Added the "Supersize me" kit to the Bootleg AR.
+	* This allows it to fulfill a similar role to the KSP, allowing it to function as a more accurate and less bulky sidegrade. 
+* Increased the stability and lowered the accuracy of the Anubis .45
+	* This allows it to be unique compared to the Crosskill and act as a more 'spammy' counterpart.
 
 # Skills
 * Heavy Impact
