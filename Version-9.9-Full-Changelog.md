@@ -163,3 +163,7 @@
 * The Commando 101 no longer results in incorrect menu poses.
 * Fixed FBI Boss having his dual pistols on stealth heists.
 * Fixed bug where titan tasers would rarely tase players normally.
+* Fixed issues with Burstfire.
+* Fixed a few missing scripted spawn changes.
+* Fixed the Unfolded Stock being unavailable on the Reinfeld and Loco.
+* Fixed the No Stock option being unavailable on the Mark 10.
