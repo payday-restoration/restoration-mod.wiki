@@ -4,6 +4,7 @@
 * Christmas versions of Hoxton Breakout and Breaking Feds are now selectable under events heists.
 * Temporarily removed the Firestarter and Rats edits.
 	* While we would like to keep these in place, there are crash related issues with loading the second and third days that we need to work out.
+* Enemy spawn cap reduced on Heat Street
 
 # Art and Sound
 * Bloodsplatters have been changed to look closer to the ones in Payday: The Heist.
