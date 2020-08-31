@@ -95,7 +95,7 @@
 		* The skill has been designed from the ground up to offer more situational benefits that fit a greater variety of builds.
 * Sharpshooter Ace
 	* New Functionality: Any killing headshot will increase your rate of fire by 20% for 6 seconds. Can only be triggered by rifles and SMGs set to semi-auto.
-		* This should make the skill considerably more versatile and attractive- especially for slower firing Sniper Rifles (to compensate for their weaknesses) and SMGs/ARs (so you can swap fire modes to have better automatic fire if you swap firing modes). 
+		* This should make the skill considerably more versatile and attractive- especially for slower firing Sniper Rifles (to compensate for their weaknesses) and SMGs/ARs (to buff your full-auto rate of fire after you swap fire modes back). 
 * Rifleman Ace
 	* Bonus reduced to 30% from 35%.
 		* Just offered a tad too much strength on low accuracy rifles.
