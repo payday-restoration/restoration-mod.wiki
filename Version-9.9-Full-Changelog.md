@@ -1,6 +1,6 @@
 # Heists
-* Added Rantman's No Mercy edit, adjusted to better fit Restoration Mod.
-        * There are too many changes to list, just enjoy the change in lighting when the power goes out.
+* Added Rantman's No Mercy edit, adjusted to better fit Restoration 
+    * There are too many changes to list, just enjoy the change in lighting when the power goes out.
 * Christmas versions of Hoxton Breakout and Breaking Feds are now selectable under events heists.
 * Temporarily removed the Firestarter and Rats edits.
 	* While we would like to keep these in place, there are crash related issues with loading the second and third days that we need to work out. In addition, we have received occasional crash reports on the Rats edit specifically, so we will be investigating those.
