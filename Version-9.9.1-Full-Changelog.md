@@ -10,7 +10,7 @@
     * Now instantly destroy turrets.
     * Rate of Fire Increased.
     * Convey a 15% movement speed penalty while equipped.
-    * Swap speed reduced by around 20% from before.
+    * Draw/Holster about 20% slower than before.
         * This should give Rocket Launchers a little bit more attractiveness by giving them a stronger synergy with Bulletstorm and niche in Turret removal. Note that they still have considerably lower ammo pickup, concealment, and swap speeds than Grenade Launchers. Think of them as the LMGs of explosives.
 * Muscle
     * Now grants panic chance on all shots fired from your guns, rather than only for SMGs and LMGs.
