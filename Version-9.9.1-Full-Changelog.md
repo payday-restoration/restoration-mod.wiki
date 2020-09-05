@@ -1,3 +1,9 @@
+# If you already have version 9.9 installed, you can extract this zip file into your restoration-mod folder to update. Replace all files.
+
+[Dropbox Mirror](https://www.dropbox.com/s/i78h2zhizdwe3by/restoration-mod-gold%209.9.1.zip?dl=1)
+
+[Mediafire Mirror](http://www.mediafire.com/file/jhrtcu8ai4m0f0b/file)
+
 # Skills and Weapons
 * Rocket Launcher Rework 
     * Now have 25% more ammo and pickup.
