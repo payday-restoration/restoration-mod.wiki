@@ -1,7 +1,7 @@
 # Heists
 * Increased the number of enemies that can be on the roof without blocking Bile from landing to 7 from 3 on Panic Room. 
 * Lowered spawn caps on Biker Heist Day 2 and Prison Nightmare.
-* Lowered the spawn caps on the christmas Hoxout Day 1 to match the regular counterpart.
+* Lowered the spawn caps on the Christmas Hoxout Day 1 to match the regular counterpart.
 * Lowered the spawn caps on Undercover.
 
 # Skills and Perks
