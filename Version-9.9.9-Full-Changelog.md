@@ -84,3 +84,6 @@
 * Potential fix for the 'music track crash.' 
 * Fixed a locale issue with filters regarding Pro-Jobs.
 * Fixed Spring not being able to spawn on xmas Hoxout Day 2.
+* Fixed the Custom Reinforced Frame on the Judge silently increasing reload speed.
+* Fixed the Vanilla Mod Pack Justice Frame silently nuking the Judge reload speed.
+* Fixed certain reload speeds displaying incorrectly in menus.
