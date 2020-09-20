@@ -64,7 +64,7 @@
 * Certain PD:TH style challenges now reward Continental Coins.
 * Sentry Gun AP rounds no longer provide a 250% damage bonus.
 	* Turns out that the value for this in upgradestweakdata doesn't actually do anything. Very cool.
-* Fixed controller prompts sometimes appearing while interacting with Sentry Guns.
+* Fixed controller prompts sometimes appearing while interacting with Sentry Guns using KB&M.
 * Fixed incorrect tattoos on certain characters when using the Sunny Side outfit.
 * The SABR now supports colors.
 * Darkened drill screens to values closer to early payday 2.
