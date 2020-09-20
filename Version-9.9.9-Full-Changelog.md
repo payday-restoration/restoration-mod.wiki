@@ -61,7 +61,7 @@
 * Fixed crashes related to the Sunny Side and Prison outfits.
 * Clip loaded weapons now list the number of bullets they load per clip in their descriptions.
 	* Clip loaded referring to weapons like the Nagant or Broomstick which are loaded by stripper clips, not proper magazines.
-* Certain PD:TH style challenges now reward Contintental Coins.
+* Certain PD:TH style challenges now reward Continental Coins.
 * Sentry Gun AP rounds no longer provide a 250% damage bonus.
 	* Turns out that the value for this in upgradestweakdata doesn't actually do anything. Very cool.
 * Fixed controller prompts sometimes appearing while interacting with Sentry Guns.
