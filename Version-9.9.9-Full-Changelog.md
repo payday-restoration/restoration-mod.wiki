@@ -16,7 +16,7 @@
 * Overkill Ace swap speed bonus reduced to 50% from 80%.
 	* These skills had too great of an impact on the stat to the point where they often nullified a lot of decision making with weapons.
 * Iron Man Ace: Armor regen speed bonus increased to 10% from 5%.
-	* A minor bump up, now that Hitman is reworked to no longer dramtically cut down on armor regen delay; and address how underwhelming this part of the skill was.
+	* Now that Hitman is reworked to no longer dramtically cut down on armor regen delay there's room to address how underwhelming this skill often felt.
 
 # Weapons and Equipment
 * Sentry Gun Rework
