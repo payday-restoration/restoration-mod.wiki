@@ -16,7 +16,7 @@
 * Overkill Ace swap speed bonus reduced to 50% from 80%.
 	* These skills had too great of an impact on the stat to the point where they often nullified a lot of decision making with weapons.
 * Iron Man Ace: Armor regen speed bonus increased to 10% from 5%.
-	* Now that Hitman is reworked to no longer dramtically cut down on armor regen delay there's room to address how underwhelming this aspect of the skill often felt.
+	* Now that Hitman is reworked to no longer dramatically cut down on armor regen delay there's room to address how underwhelming this aspect of the skill often felt.
 
 # Weapons and Equipment
 * Sentry Gun Rework
@@ -35,9 +35,9 @@
 	* Turn speed halved.
 	* Repair time increased to 60 seconds from 30 seconds.
 	* Deployment cost increased to 40% of your _maximum_ ammo from 20% of your _current_ ammo.
-	* Tower Defense ace reduces the cost to 35% of your maximum ammo.
+	* Tower Defence ace reduces the cost to 35% of your maximum ammo.
 		* These changes are intended to make Sentry Guns offer strong value on a wider range of maps and placements, but require considerably more work to reach their potential.
-		* Don't expect parking sentries in a corner on AP mode 24/7 to be the optimal strategy anymore.
+		* Don't expect parking sentries in a corner on AP mode 24/7 to be the optimal strategy any-more.
 * Piglet Grenade Launcher Adjustments
 	* Rate of fire increased to 80 rpm from 60 rpm.
 	* Reload time slightly increased.
