@@ -1,6 +1,6 @@
 # Heists
-* 18e94dea7f968b922b48dc7cc27c0cdb
-	* d326edf019071e2be3f537c6580445bc
+* Added ?????
+	* I wonder what this means???
 * Fixed issues with the Heat Street skirmish map.
 * Reduced the spawn cap on Goat Sim 1.
 * Removed Captain Spring from Golden Grin Casino
