@@ -76,7 +76,7 @@
 	* Dodge meter gain per second for standing inside of your own smoke bomb increased to 40% from 35%.
 		* Sicario was in an iffy spot before, and the changes to Sneaky Bastard Ace hit it very hard. This should help keep it in a good place.
 
-# Weapons and Equipment
+# Weapons
 * Gun handling adjustments.
 	* Guns now have more distinct recoil.
 	 	* Some guns will pull to one side over another, or will have more horizontal recoil over vertical recoil.
