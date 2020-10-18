@@ -64,7 +64,9 @@
 	* Basic now lasts until you take damage, rather than for 3 seconds.
 	* Ace now lasts for 5 seconds after taking damage, rather than for 6 seconds.
 	 	* This should make the skill considerably less clunky to use.
-
+* Running From Death Ace
+	* New functionality- You gain a 20% damage reduction for 10 seconds after reviving. Your weapons are instantly reloaded after reviving.
+		* This better supports the skill's role of preventing you from immediately going down after being revived than the old effect.
 # Perk Decks
 * Stoic
 	* Healing when delayed damage is removed reduced to 300% of delayed damage from 400%.
