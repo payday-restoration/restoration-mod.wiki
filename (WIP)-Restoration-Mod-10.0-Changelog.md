@@ -56,7 +56,7 @@
 	* Ace now allows for rifles to trigger it regardless of fire mode.
 	* Can no longer be triggered by SMGs.
 * Sneaky Bastard Ace
-	* Healing increased to 5% from 4%.
+	* Healing increased to 6% from 4%.
 	* Now has a 3 second cooldown.
 	 	* The previous number changes had the opposite effect from what was intended- making the skill mostly useful against sustained harassment; but underwhelming to intentionally proc.
 	 	* This also makes the skill have less extreme synergies with damage reduction.
