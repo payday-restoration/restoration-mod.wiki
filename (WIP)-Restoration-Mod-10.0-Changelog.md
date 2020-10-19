@@ -124,3 +124,4 @@
 * Removed screen shake recoil effect from Toy Weapon pack guns.
 * Fixed missing localization for other players repairing sentries.
 * Fixed the Supersize Me kit on the Bootleg granting 225% increased ammo pickup instead of 150% increased ammo pickup.
+* Healing no longer applies when downed.
