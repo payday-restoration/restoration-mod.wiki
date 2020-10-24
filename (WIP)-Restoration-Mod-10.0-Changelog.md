@@ -62,7 +62,7 @@
 	 	* This also makes the skill have less extreme synergies with damage reduction.
 * Unseen Strike
 	* Basic now lasts until you take damage, rather than for 3 seconds.
-	* Ace now lasts for 5 seconds after taking damage, rather than for 6 seconds.
+	* Ace now lasts for 4 seconds after taking damage, rather than for 6 seconds after not taking damage for 3.
 	 	* This should make the skill considerably less clunky to use.
 * Running From Death Ace
 	* New functionality- You gain a 20% damage reduction for 10 seconds after reviving. Your weapons are instantly reloaded after reviving.
@@ -102,8 +102,11 @@
 * Ammo pickup reduced overall by around 7.5%.
 	* Aiming to slightly increase ammo tension.
 * Updated Vanilla Mod Pack 2 support.
+	* Reduced Reinbeck Auto concealment to 21 from 23.
+	* Fixed Reinbeck Auto reload timer displaying incorrectly.
+	* Added newly added attachments.
 * Added support for the Derringer custom weapon.
-	* It acts as a more concealable sidegrade to the Peacemaker.
+		* It acts as a more concealable sidegrade to the Peacemaker.
 * Added support for the XM25 Handheld Grenade Launcher custom weapon.
 	* Treading the line between a shotgun and grenade launcher, the XM25 offers either an extremely high damage buckshot round or a multi-pellet explosive shot that can clear squishier enemies and shields over a wide area.
 # Localization
