@@ -105,7 +105,7 @@
 * Added support for the Derringer custom weapon.
 	* It acts as a more concealable sidegrade to the Peacemaker.
 * Added support for the XM25 Handheld Grenade Launcher custom weapon.
-
+	* Treading the line between a shotgun and grenade launcher, the XM25 offers either an extremely high damage buckshot round or a multi-pellet explosive shot that can clear squishier enemies and shields over a wide area.
 # Localization
 * Added over 100 Restoration Mod specific loading screen tips. Replacing the vanilla ones.
 * Added foreign language support for Russian and Chinese.
