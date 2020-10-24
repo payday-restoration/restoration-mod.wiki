@@ -83,7 +83,7 @@
 			* However, kick values between guns are still normalized to about the same average.
 		* Crouching now has a smaller recoil reduction than aiming down sights.
 		* Recoil no longer stops occurring once a certain amount has accumulated in one burst.
-	* Stability now has a greater effect on recoil, but a slightly smaller effect on moving spread.
+	* Stability now has a greater effect on recoil.
 	* Minor tweaks to weapon spread to be more consistent between stances.
 	* These changes are aimed at making guns feel more distinct from one-another.
 * Added the Headless Bulldozer's Sword
@@ -101,6 +101,10 @@
 	* Now deals 120 bleed damage over 3 seconds.
 * Ammo pickup reduced overall by around 7.5%.
 	* Aiming to slightly increase ammo tension.
+* Updated Vanilla Mod Pack 2 support.
+* Added support for the Derringer custom weapon.
+	* It acts as a more concealable sidegrade to the Peacemaker.
+* Added support for the XM25 Handheld Grenade Launcher custom weapon.
 
 # Localization
 * Added over 100 Restoration Mod specific loading screen tips. Replacing the vanilla ones.
