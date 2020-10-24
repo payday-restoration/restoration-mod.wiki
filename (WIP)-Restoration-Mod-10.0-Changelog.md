@@ -57,9 +57,9 @@
 	* Can no longer be triggered by SMGs.
 * Sneaky Bastard Ace
 	* Healing increased to 6% from 4%.
-	* Now has a 3 second cooldown.
+	* Now only procs once every time your armor breaks.
 	 	* The previous number changes had the opposite effect from what was intended- making the skill mostly useful against sustained harassment; but underwhelming to intentionally proc.
-	 	* This also makes the skill have less extreme synergies with damage reduction.
+	 	* This also removes its near gamebreaking synergy with Stoic entirely.
 * Unseen Strike
 	* Basic now lasts until you take damage, rather than for 3 seconds.
 	* Ace now lasts for 4 seconds after taking damage, rather than for 6 seconds after not taking damage for 3.
