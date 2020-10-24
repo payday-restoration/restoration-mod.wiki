@@ -23,7 +23,7 @@
 * Increased Gangster base health to 40 from 20.
 * Cloaker kicks and Taser shocks no longer ignore damage reduction and deflection. Damage increased to compensate.
 * Captain Autumns' and Titan Tasers' special melee attacks can now be parried.
-	* Note that Captain Autumn will still not be knocked down, but it will block his cuff attempt.
+* Captain Autumn no longer resists explosive damage.
 
 # Skills
 * MG Handling Basic
@@ -106,7 +106,7 @@
 	* Fixed Reinbeck Auto reload timer displaying incorrectly.
 	* Added newly added attachments.
 * Added support for the Derringer custom weapon.
-		* It acts as a more concealable sidegrade to the Peacemaker.
+	* It acts as a more concealable sidegrade to the Peacemaker.
 * Added support for the XM25 Handheld Grenade Launcher custom weapon.
 	* Treading the line between a shotgun and grenade launcher, the XM25 offers either an extremely high damage buckshot round or a multi-pellet explosive shot that can clear squishier enemies and shields over a wide area.
 # Localization
