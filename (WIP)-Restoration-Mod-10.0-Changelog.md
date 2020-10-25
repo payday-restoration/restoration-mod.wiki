@@ -3,6 +3,7 @@
 * Reduced the spawn cap on Goat Sim 1.
 * Removed Captain Spring from Golden Grin Casino
 	* He often moved too slow through the level, because of the sheer scale of it.
+* Reintroduced the failsafe to the panic room roof objective, and increased the minimum enemies required to block it up to 10 from 8.
 
 # Visuals and Audio
 * Updated the zombie faction to better cover new units, and generally look spooky.
