@@ -135,3 +135,5 @@
 * Potentially fixed crash related to bows.
 * Added workaround to avoid crashes with custom weapons with incorrectly configured sound prefixes.
 * Fixed akimbo Igor pistols having the wrong magazine size.
+* Suspicion caps increased for Deathwish and Death Sentence.
+	* This should add a little more consistently to stealth play.
