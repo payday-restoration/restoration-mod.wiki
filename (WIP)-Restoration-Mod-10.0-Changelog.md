@@ -18,7 +18,7 @@
 
 # Enemies
 * Added the Headless Bulldozer captain.
-	* He appears on Prison Nightmare, but may show up elsewhere during October.
+	* He appears on Prison Nightmare, but replaced Spring during October.
 	* We aren't going to say what he does just yet, but be very afraid.
 * Adjusted Winters' tactics to be slightly more aggressive.
 * Increased Gangster base health to 40 from 20.
