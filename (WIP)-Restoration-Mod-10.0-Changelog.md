@@ -132,3 +132,5 @@
 * Fixed missing localization for other players repairing sentries.
 * Fixed the Supersize Me kit on the Bootleg granting 225% increased ammo pickup instead of 150% increased ammo pickup.
 * Healing no longer applies when downed.
+* Potentially fixed crash related to bows.
+* Added workaround to avoid crashes with custom weapons with incorrectly configured sound prefix.
