@@ -24,6 +24,7 @@
 * Cloaker kicks and Taser shocks no longer ignore damage reduction and deflection. Damage increased to compensate.
 * Captain Autumns' and Titan Tasers' special melee attacks can now be parried.
 * Captain Autumn no longer resists explosive damage.
+* Reduced damage of skull dozers on lower difficulties.
 
 # Skills
 * MG Handling Basic
@@ -111,8 +112,6 @@
 	* Treading the line between a shotgun and grenade launcher, the XM25 offers either an extremely high damage buckshot round or a multi-pellet explosive shot that can clear squishier enemies and shields over a wide area.
 # Localization
 * Added over 100 Restoration Mod specific loading screen tips. Replacing the vanilla ones.
-* Added foreign language support for Russian and Chinese.
-	* This is very much work in progress. If you want to assist with foreign language support, please contact a developer and we will help you.
 * Changed localization for a number of heist locales to be more accurate.
 * Added killfeed support for a number of unique murky enemy variants.
 * Simplified a number of weapon related skill descriptions.
@@ -134,3 +133,4 @@
 * Healing no longer applies when downed.
 * Potentially fixed crash related to bows.
 * Added workaround to avoid crashes with custom weapons with incorrectly configured sound prefix.
+* Fixed akimbo Igor pistols having the wrong magazine size.
