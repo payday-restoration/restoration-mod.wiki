@@ -11,5 +11,8 @@
 	* In practice this means that it has 5 more accuracy, 8 more stability, and 4 more concealment- bringing it in line with other akimbo SMGs.
 * Fixed a bug where burst fire would significantly reduce total recoil.
 * Fixed saws being able to pierce Winter's shield while using the Rip and Tear skill.
+* Fixed a loading screen hint regarding Captain Winters being outdated.
+* Fixed a crash related to challenges.  
 * Potentially fixed another bow related crash.
+* Potentially fixed Halloween Titan Cloaker sometimes having bugged textures. 
 * Dozers will no longer use shields as cover.
