@@ -4,7 +4,8 @@
 
 # Enemies
 * Flanking Light and Heavy Riflemen on the Deathwish difficulty will now actively harass players.
-	* This was done to further emphasize how dangerous these flanking units are and promote covering every entry way and corner when guarding an objective with your team. 
+	* They will actively target players that are in bad positions, reloading, swapping weapons, or otherwise distracted. 
+	* This was done to further emphasize how dangerous these flanking units are and promote covering every entry way and corner when guarding an objective with your team. This also further bridges the gap with Death Sentence where this behavior is very common. 
 
 # Misc Fixes and Improvements
 * Fixed a crash when firing the Repeater 1874. 
