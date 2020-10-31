@@ -1,3 +1,7 @@
+# If you already have version 10 installed, you can extract this zip file into your restoration-mod folder to update. Replace all files.
+
+[Dropbox Mirror](https://www.dropbox.com/s/7dlcv244y6udeql/restoration-mod-10.0.1%20Patch.zip?dl=1)
+
 # Balance
 * Ex-Presidents no longer stores health from kills made by other players.
 	* We've received extremely inconsistent feedback about the power level of the deck. Typically players that use it in coop report that it is too strong, while solo players tend to state otherwise. This should remedy that inconsistency, and generally bring it more in line with other decks.
