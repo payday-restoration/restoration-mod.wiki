@@ -17,6 +17,7 @@
 * Fixed saws being able to pierce Winter's shield while using the Rip and Tear skill.
 * Fixed a loading screen hint regarding Captain Winters being outdated.
 * Fixed a crash related to challenges.  
+* Fixed Heavy SWAT having incorrect tactic presets on the Death Sentence difficulty. 
 * Potentially fixed another bow related crash.
 * Cops can no longer pick up meth ingredients on Lab Rats.
 	* This should help make the heist less frustrating as the 'loot drop off zones' were right next to large enemy spawns and out of the way areas.
