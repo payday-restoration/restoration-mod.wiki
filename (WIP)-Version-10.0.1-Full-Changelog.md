@@ -14,5 +14,7 @@
 * Fixed a loading screen hint regarding Captain Winters being outdated.
 * Fixed a crash related to challenges.  
 * Potentially fixed another bow related crash.
+* Cops can no longer pick up meth ingredients on Lab Rats.
+	* This should help make the heist less frustrating as the 'loot drop off zones' were right next to large enemy spawns and out of the way areas.
 * Potentially fixed Halloween Titan Cloaker sometimes having bugged textures. 
 * Dozers will no longer use shields as cover.
