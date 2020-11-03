@@ -10,6 +10,8 @@
 * Flanking Light and Heavy Riflemen on the Deathwish difficulty will now actively harass players.
 	* They will actively target players that are in bad positions, reloading, swapping weapons, or otherwise distracted. 
 	* This was done to further emphasize how dangerous these flanking units are and promote covering every entry way and corner when guarding an objective with your team. This also further bridges the gap with Death Sentence where this behavior is very common. 
+* Dozers will no longer use shields as cover.
+	* I AM THE FUCKING WALL!
 
 # Misc Fixes and Improvements
 * Fixed a crash when firing the Repeater 1874. 
@@ -27,4 +29,3 @@
 * Cops can no longer pick up meth ingredients on Lab Rats.
 	* This should help make the heist less frustrating as the 'loot drop off zones' were right next to large enemy spawns and out of the way areas.
 * Potentially fixed Halloween Titan Cloaker sometimes having bugged textures. 
-* Dozers will no longer use shields as cover.
