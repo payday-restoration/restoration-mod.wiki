@@ -26,21 +26,20 @@
 	* The Reinfeld 88 is a quick swapping, quick firing pump shotgun with middling stability and fewer shells than the alternatives.
 * Added support for the Frenchman Model 87.
 	* The Frenchman Model 87 combines the above average firing speed of the Matever and the quick reloads of the Bronco at the cost of worse handling characteristics and concealment than either.
-* Increased the swing speed of the Ice Pick and Mining Pick. Reduced Ice Pick range by 5.
+* Increased the swing speed of the Ice Pick and Mining Pick. Reduced Ice Pick range to 180 from 185.
 	* This should help keep these weapons in check by punishing missed swings slightly more heavily.
 * Buffed the damage on the Buzzer and Electric Brass Knuckles to 10(20) from 5(10).
 	* They have been at an awkward place. This should help nudge them closer to usability.
-* The Jackpot now has a 5% chance to deal 10x damage and knockdown. To compensate, its overall speed has been reduced by around 10%, and its knockdown was reduced to 105(244) from 132(276).
+* The Jackpot now has a 5% chance to deal 10x damage and knockdown. To compensate, its overall speed has been slightly reduced, and its knockdown was reduced to 105(244) from 132(276).
 	* Combine with damage skills to *very* rarely get the chance to deal over 4000 damage if you have 1hp, roll its 5% chance to super crit, and also roll a normal crit on a fully charged swing.
 	* Of course, you're more likely to win the actual lottery.
-* Specialist Knives, Talons, Knuckle Daggers, Push Daggers damage reduced by 1 tier, but deal double damage for every hit after the first while drawn.
-	* Good if you plan on staying in melee, bad if you want to use your gun.
+* Specialist Knives, Talons, Knuckle Daggers, and Push Daggers damage reduced by 1 tier, but deal double damage for every hit after the first while drawn.
+	* Just adding a bit more variety to melee. These are good if you plan on staying in melee, but bad if you want to use your gun.
 * Adjusted weapons that deal damage while charging.
-	* Reduced chainsaw damage when out by 10 per tick, increased delay between ticks by 0.05 seconds.
-	* Reduced Kazaguruma damage when out by 2 per tick, increased delay between ticks by 0.05 seconds, reduced time before it does charging damage by 0.4 seconds.
-Made the Chainsaw and Kazaguruma descriptions actually accurate.
-		* These melee weapons were a bit too strong when combined with Infiltrator, and the Chainsaw generally outclassed the Kazaguruma.
-		* This should even things out, and help better define their niches.
+	* Reduced Chainsaw damage when charging to 30 every 0.25 seconds from 40 every 0.2 seconds.
+	* Reduced Kazaguruma damage when charging to 18 every 0.25 seconds from 20 every 0.2 seconds. Reduced delay before it does charging damage to 0.4 seconds from 0.8 seconds.
+		* These melee weapons were a bit too strong when combined with Infiltrator.
+		* The faster draw speed on the Kazaguruma stops it from being a weaker chainsaw in most situations.
 
 # Misc Bug Fixes and Improvements
 * Fixed compatibility with Update 200.
@@ -49,3 +48,4 @@ Made the Chainsaw and Kazaguruma descriptions actually accurate.
 * Adjusted default heist environment replacement.
 	* The sky should now better match the lighting in heists using this environment (mostly early ones).
 * Headshot kills give a more satisfying quelching noise and unique particles, most noticeable on enemies without glass visors.
+* The descriptions of the Chainsaw and Kazaguruma now accurately reflect the damage they deal while charging.
