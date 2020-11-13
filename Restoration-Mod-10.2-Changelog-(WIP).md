@@ -1,0 +1,51 @@
+# Loud Gameplay
+* Generally updated enemy AI overall.
+* Added an *extremely* tiny preset. This is to be used exclusively for 'hallway' heists like Cursed Kill Room or Biker Day 2. Also put Goats day 2 and Lab Rats there as a temporary measure to combat their absurdity until we do proper edits.
+* Added a 'large' preset that actually increases spawns. Added as an option for extremely large heists, empty right now.
+* Bravos are now 20% more resistant to intimidation attempts.
+* Swat Turrets now take 120 seconds to repair, from 30.
+	* Maybe this will get y'all to shoot the fuckers for once.
+* Added a 45 second cooldown between Bulldozer spawns.
+	* Dozer RNG often lead to very inconsistent difficulty on smaller heists. Adding more consistency should reduce that.
+
+# Stealth
+* Guard type now scales with difficulty in stealth. Higher difficulties mean you face tougher guards with stronger weapons.
+* Civilians that are pacified in stealth will now be marked with a green exclamation point, it will change to red when they are no longer pacified and can sound the alarm.
+* Pagers will no longer increase suspicion when they are activated. Increased the suspicion gain from killing a pager guard to make up for this.
+* Toned down suspicion gain from a camera spotting you to 0.1 (from 0.2)
+* Toned down suspicion gain from a dead civilian to 0.05 (from 0.1)
+
+# Weapons and Equipment
+* Moved the Gecko Rifle to the 90 damage tier, and adjusted stats to match.
+	* It currently sits as the big magazine option in the tier, but loses out on overall handling and concealment.
+	* This should make the gun a more accurate representation, and even out the lopsidedness of the assault rifle linup (pls stop making 5.56 rifles aaaaaaa).
+* Added support for the Bernetti Rangehitter.
+	* The Rangehitter is a 240 damage lever action sniper rifle with extremely high damage but extremely poor handling.
+	* Also, we gave it the iron sights it deserved.
+* Added support for the Reinfeld 88
+	* The Reinfeld 88 is a quick swapping, quick firing pump shotgun with middling stability and fewer shells than the alternatives.
+* Added support for the Frenchman Model 87.
+	* The Frenchman Model 87 combines the above average firing speed of the Matever and the quick reloads of the Bronco at the cost of worse handling characteristics and concealment than either.
+* Increased the swing speed of the Ice Pick and Mining Pick. Reduced Ice Pick range by 5.
+	* This should help keep these weapons in check by punishing missed swings slightly more heavily.
+* Buffed the damage on the Buzzer and Electric Brass Knuckles to 10(20) from 5(10).
+	* They have been at an awkward place. This should help nudge them closer to usability.
+* The Jackpot now has a 5% chance to deal 10x damage and knockdown. To compensate, its overall speed has been reduced by around 10%, and its knockdown was reduced to 105(244) from 132(276).
+	* Combine with damage skills to *very* rarely get the chance to deal over 4000 damage if you have 1hp, roll its 5% chance to super crit, and also roll a normal crit on a fully charged swing.
+	* Of course, you're more likely to win the actual lottery.
+* Specialist Knives, Talons, Knuckle Daggers, Push Daggers damage reduced by 1 tier, but deal double damage for every hit after the first while drawn.
+	* Good if you plan on staying in melee, bad if you want to use your gun.
+* Adjusted weapons that deal damage while charging.
+	* Reduced chainsaw damage when out by 10 per tick, increased delay between ticks by 0.05 seconds.
+	* Reduced Kazaguruma damage when out by 2 per tick, increased delay between ticks by 0.05 seconds, reduced time before it does charging damage by 0.4 seconds.
+Made the Chainsaw and Kazaguruma descriptions actually accurate.
+		* These melee weapons were a bit too strong when combined with Infiltrator, and the Chainsaw generally outclassed the Kazaguruma.
+		* This should even things out, and help better define their niches.
+
+# Misc Bug Fixes and Improvements
+* Fixed compatibility with Update 200.
+* Fixed a crash that could occur on some maps when using Scavenger Ace or Professional Ace
+* Implemented Difficulty Check Fallback Fix.
+* Adjusted default heist environment replacement.
+	* The sky should now better match the lighting in heists using this environment (mostly early ones).
+* Headshot kills give a more satisfying quelching noise and unique particles, most noticeable on enemies without glass visors.
