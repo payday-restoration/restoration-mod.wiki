@@ -1,7 +1,6 @@
 # Loud Gameplay
 * Generally updated enemy AI overall.
-* Added an *extremely* tiny preset. This is to be used exclusively for 'hallway' heists like Cursed Kill Room or Biker Day 2. Also put Goats day 2 and Lab Rats there as a temporary measure to combat their absurdity until we do proper edits.
-* Added a 'large' preset that actually increases spawns. Added as an option for extremely large heists, empty right now.
+* Reduced the spawn caps on Cursed Kill Room, Biker Heist Day 2, Lab Rats, and Goat Sim Day 2.
 * Bravos are now 20% more resistant to intimidation attempts.
 * Swat Turrets now take 120 seconds to repair, from 30.
 	* Maybe this will get y'all to shoot the fuckers for once.
