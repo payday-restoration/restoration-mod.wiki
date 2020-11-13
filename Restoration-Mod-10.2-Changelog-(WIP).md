@@ -15,6 +15,9 @@
 * Toned down suspicion gain from a camera spotting you to 0.1 (from 0.2)
 * Toned down suspicion gain from a dead civilian to 0.05 (from 0.1)
 
+# Perk Decks
+* Grinder now gains stacks from *direct* fire damage, but not the fire DOT effect.
+
 # Weapons and Equipment
 * Moved the Gecko Rifle to the 90 damage tier, and adjusted stats to match.
 	* It currently sits as the big magazine option in the tier, but loses out on overall handling and concealment.
@@ -49,3 +52,6 @@
 	* The sky should now better match the lighting in heists using this environment (mostly early ones).
 * Headshot kills give a more satisfying quelching noise and unique particles, most noticeable on enemies without glass visors.
 * The descriptions of the Chainsaw and Kazaguruma now accurately reflect the damage they deal while charging.
+* Fixed a typo in the description for Unseen Strike.
+* Fixed a typo in the description for Rip and Tear.
+* Enemies inflicted with bleed (IE: With Lucille or the Alabama Razor) now periodically spawn blood particles.
