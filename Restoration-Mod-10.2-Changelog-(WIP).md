@@ -37,7 +37,7 @@
 * The Jackpot now has a 5% chance to deal 10x damage and knockdown. To compensate, its overall speed has been slightly reduced, and its knockdown was reduced to 105(244) from 132(276).
 	* Combine with damage skills to *very* rarely get the chance to deal over 4000 damage if you have 1hp, roll its 5% chance to super crit, and also roll a normal crit on a fully charged swing.
 	* Of course, you're more likely to win the actual lottery.
-* Specialist Knives, Talons, Knuckle Daggers, and Push Daggers damage reduced by 1 tier, but deal double damage for every hit after the first while drawn.
+* Specialist Knives, Talons, Knuckle Daggers, and Push Daggers stats adjusted and damage reduced, but they now deal double damage for every hit after the first while drawn.
 	* Just adding a bit more variety to melee. These are good if you plan on staying in melee, but bad if you want to use your gun.
 * Adjusted weapons that deal damage while charging.
 	* Reduced Chainsaw damage when charging to 30 every 0.25 seconds from 40 every 0.2 seconds.
