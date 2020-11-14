@@ -61,3 +61,4 @@
 	* Don't even try your luck.
 * Removed the infinite assault from Hoxton Breakout Day 1
 	* The lack of a break and constant pouring in of enemies made it a very miserable experience. This should help remedy this. 
+* Fixed the Breakfast in Tijuana heist having incorrect risk assets. 
