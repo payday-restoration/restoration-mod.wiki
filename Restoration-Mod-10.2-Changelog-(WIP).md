@@ -8,9 +8,7 @@
 	* Maybe this will get y'all to shoot the fuckers for once.
 * Added a 45 second cooldown between Bulldozer spawns.
 	* Dozer RNG often lead to very inconsistent difficulty on smaller heists. Adding more consistency should reduce that.
-* Secret Service on White House will now use 1911s.
-	* Don't even try your luck. 
-
+ 
 # Stealth
 * Guard type now scales with difficulty in stealth. Higher difficulties mean you face tougher guards with stronger weapons.
 * Civilians that are pacified in stealth will now be marked with a green exclamation point, it will change to red when they are no longer pacified and can sound the alarm.
@@ -58,3 +56,7 @@
 * Fixed a typo in the description for Unseen Strike.
 * Fixed a typo in the description for Rip and Tear.
 * Enemies inflicted with bleed (IE: With Lucille or the Alabama Razor) now periodically spawn blood particles.
+* Secret Service on White House will now use 1911s.
+	* Don't even try your luck.
+* Removed the infinite assault from Hoxton Breakout Day 1
+	* The lack of a break and constant pouring in of enemies made it a very miserable experience. This should help remedy this. 
