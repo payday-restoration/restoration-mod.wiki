@@ -1,5 +1,6 @@
 # Loud Gameplay
 * Generally updated enemy AI overall.
+	* Reinforce groups will be less likely to reinforce positions across the map and other weirdness.
 * Reduced the spawn caps on Cursed Kill Room, Biker Heist Day 2, Lab Rats, and Goat Sim Day 2.
 * Reduced the spawn caps on Skirmish heists. 
 	* The lack of playable area combined with the massive jumps in difficulty of later waves made it feel very overwhelming even for experienced players.
