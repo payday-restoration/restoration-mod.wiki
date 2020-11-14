@@ -8,6 +8,8 @@
 	* Maybe this will get y'all to shoot the fuckers for once.
 * Added a 45 second cooldown between Bulldozer spawns.
 	* Dozer RNG often lead to very inconsistent difficulty on smaller heists. Adding more consistency should reduce that.
+* Secret Service on White House will now use 1911s.
+	* Don't even try your luck. 
 
 # Stealth
 * Guard type now scales with difficulty in stealth. Higher difficulties mean you face tougher guards with stronger weapons.
