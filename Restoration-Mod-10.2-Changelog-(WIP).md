@@ -1,6 +1,8 @@
 # Loud Gameplay
 * Generally updated enemy AI overall.
 * Reduced the spawn caps on Cursed Kill Room, Biker Heist Day 2, Lab Rats, and Goat Sim Day 2.
+* Reduced the spawn caps on Skirmish heists. 
+	* The lack of playable area combined with the massive jumps in difficulty of later waves made it feel very overwhelming even for experienced players.
 * Bravos are now 20% more resistant to intimidation attempts.
 * Swat Turrets now take 120 seconds to repair, from 30.
 	* Maybe this will get y'all to shoot the fuckers for once.
