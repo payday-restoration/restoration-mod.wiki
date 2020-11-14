@@ -47,6 +47,7 @@
 
 # Misc Bug Fixes and Improvements
 * Fixed compatibility with Update 200.
+* Fixed the "Pro-Job" text not properly showing up on the lobby menu.
 * Fixed a crash that could occur on some maps when using Scavenger Ace or Professional Ace
 * Implemented Difficulty Check Fallback Fix.
 * Adjusted default heist environment replacement.
