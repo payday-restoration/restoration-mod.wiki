@@ -31,7 +31,7 @@
 	* The Reinfeld 88 is a quick swapping, quick firing pump shotgun with middling stability and fewer shells than the alternatives.
 * Added support for the Frenchman Model 87.
 	* The Frenchman Model 87 combines the above average firing speed of the Matever and the quick reloads of the Bronco at the cost of worse handling characteristics and concealment than either.
-* Increased the swing speed of the Ice Pick and Mining Pick. Reduced Ice Pick range to 180 from 185.
+* Decreased the swing speed of the Ice Pick and Mining Pick. Reduced Ice Pick range to 180 from 185.
 	* This should help keep these weapons in check by punishing missed swings slightly more heavily.
 * Buffed the damage on the Buzzer and Electric Brass Knuckles to 10(20) from 5(10).
 	* They have been at an awkward place. This should help nudge them closer to usability.
