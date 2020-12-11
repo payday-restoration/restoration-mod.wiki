@@ -1,0 +1,88 @@
+# Difficulty Tweaks
+* Reworked diff scaling. Now starts at 0.1 and scales by 0.3 each wave (from 0.5 with +0.16667 each wave).
+	* This prevents first assault captains in *most* cases.
+	* This also adds a stronger element of progression to police assaults, and gives players space to ease into the level more.
+* Grenadier tear gas damage per tick normalized to 6 damage for all difficulties.
+	* Grenadier gas will feel properly threatening on low difficulties, but slightly less punishing on Death Sentence.
+* Slightly increased bot HP. They now have 200 HP per difficulty increase (previously 175). They felt a *bit* too squishy to be reliable.
+
+# Heists
+* Re-introduced a mildly updated version of our Firestarter edits.
+* Hoxout day 1 infinite assaults restored. Spawn caps adjusted instead.
+	* Whoops
+* Reduced spawn caps on No Mercy.
+	* The meat grinder should be slightly less meat grindery.
+* Doghouse now takes place in Mexico.
+
+# Visuals
+* Brightened the lighting on the Bomb: Dockyard night time of day.
+	* While Restoration does have stronger flashlights, having an RNG dark environment notably increases difficulty in a less than intended manner.
+* Added an option to restore the hit flash effect from earlier versions of the game- for masochists.
+* Upscaled many low resolution hud textures.
+* Reworked lighting on Doghouse.
+
+# Audio
+
+
+# Skills and Perk Decks
+* Grinder
+	* Armor penalty increased to -80 from -70.
+		* This means that your armor will only eat 1 rifle shot at close range, rather than 2, assuming no other survivability skills.
+		* Grinder was getting a tad too consistent relative to its raw sustain.
+* Stoic
+	* Health regen reduced to 250% of DOT from 300% of DOT.
+		* The perk deck was still a bit overtuned with decent flask usage.
+* Ex Presidents
+	* Max Stored Health Values Adjusted
+		* Very slightly increased on heavier armors (up to +10 in ICTV), while decreased on lighter armors (down to -20 with the suit).
+	* Health stored per kill decreased to 8 from 10.
+		* This is to compensate for the next change.
+	* Only stored health that actually heals you is consumed.
+		* While the previous changes addressed the desired problems, it left the deck feeling a little too weak. It also made wasted healing feel excessively punishing.
+* Sixth Sense Ace
+	* No longer required for Bodybag Cases and Expert Driver.
+	* Now required for the Sniper asset.
+		* Snipers are often a very strong, thematically fitting, low cost option in many heists. This gives the skill more balanced utility between stealth and loud.
+
+# Weapons and Equipment
+* Increased the damage of fire pools (left by Incendiary Grenades, Fire Trap enhanced Trip Mines, and Molotovs).
+	* They previously felt a bit too underwhelming, requiring far more effort than a normal grenade for questionably better rewards.
+* Dragan's Cleaver and Cleaver Knife:
+	* Damage and knockdown increased by 1.5x.
+	* Overall speed increased by 25%.
+	* Headshot damage reduced by 50%.
+		* Think of cleavers as inverse picks. They offer consistent body shot damage, but limited benefits from the head.
+* Chainsaw and Kazaguruma
+	* Can no longer parry enemy melee attacks.
+		* It felt awkward when this occurred, since that was rarely the intent when these were drawn.
+		* Also serves as a bit of a nerf since they're still a tad nutty. Mostly with Infiltrator.
+* The Protector bot boost now grants 10% bonus armor, rather than a flat 15 bonus armor.
+	* No longer turns the suit in a dodge build into being absolutely insane.
+	* It makes more intuitive sense that the armor bot boosts benefits armor builds more (ICTV gets 20 armor now, armorer ICTV gets 25!).
+* The Invigorator bot boost now grants 15 stamina from 25.
+	* Brings it more in line with other options. It now ranges from a 30%-50% bonus instead of a 25-83% bonus.
+*The Concealer bot boost now grants 2 concealment from 1.
+	* Temporary bump up until a better replacement can be worked out.
+
+# Bug Fixes
+* Fixed angled sights on Bernetti Rangehitter.
+* Captain death lines now play correctly.
+* Shooting patrol caps or other non-metal hats no longer generates metal hit effects.
+* Fixed the loading screen tip for dozers dealing more damage when their visors are broken to now say the correct % increase.
+* Added a fallback to english if users are using an unsupported language to avoid error string spam.
+* Fixed a crash relating to statistics manager.
+* Fixed incorrect reload timers with the Benelli.
+* Fixed spawns on the Harvest and Trustee South Branch custom heist.
+* Fixed difficulty skulls being cut off in the lobby screen and Crimenet.
+* Removed the 'producing fdasfdsfasdffasdfsa' logspam.
+* Fixed the upgrade_value crash.
+* Fixed Titan Snipers still having normal VO.
+* Fixed Titan Shields still having normal VO.
+* Fixed Titan Snipers not entering their panic spam fire behavior when in close range on high difficulties.
+* Fixed a missing package on the Skirmish edit of Heat Street that would cause instant crashes.
+* Fixed a jobmanager related crash.
+* Fixed friendly AI (such as Hoxton on Hoxton breakout) sometime acting in a bizarre manner.
+* Fixed issues with the Armor Flash Fix option when using the alpha hud.
+* Implemented the ambient cubemap fix by Fuglore.
+* Fixed Deflection reducing damage from Tear Gas.
+	* Tear Gas is intended to ignore all forms of damage reduction.
