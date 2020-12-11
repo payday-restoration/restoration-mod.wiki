@@ -21,9 +21,6 @@
 * Upscaled many low resolution hud textures.
 * Reworked lighting on Doghouse.
 
-# Audio
-
-
 # Skills and Perk Decks
 * Grinder
 	* Armor penalty increased to -80 from -70.
