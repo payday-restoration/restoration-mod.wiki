@@ -5,7 +5,7 @@
 * Grenadier tear gas damage per tick normalized to 6 damage for all difficulties.
 	* Grenadier gas will feel properly threatening on low difficulties, but slightly less punishing on Death Sentence.
 * Slightly increased bot HP. They now have 200 HP per difficulty increase (previously 175). They felt a *bit* too squishy to be reliable.
-* Normalized multiplayer scaling between difficulties. All difficulties will now scale in equal amounts between 1-4 heisters.
+* Normalized multiplayer scaling between difficulties.
 * Blue SWATs will now spawn with M4s (or their faction equivalent.) 
 	* This was an idea presented to give them some much needed firepower on Hard and Very Hard. They will still use Mp5s on Normal.
 * Lowered the damage grace values on Normal and Hard to 0.4 (from 0.45). 
