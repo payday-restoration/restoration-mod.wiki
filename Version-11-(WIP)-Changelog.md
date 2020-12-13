@@ -5,6 +5,7 @@
 * Grenadier tear gas damage per tick normalized to 6 damage for all difficulties.
 	* Grenadier gas will feel properly threatening on low difficulties, but slightly less punishing on Death Sentence.
 * Slightly increased bot HP. They now have 200 HP per difficulty increase (previously 175). They felt a *bit* too squishy to be reliable.
+* Normalized multiplayer scaling between difficulties. All difficulties will now scale in equal amounts between 1-4 heisters.
 * Blue SWATs will now spawn with M4s (or their faction equivalent.) 
 	* This was an idea presented to give them some much needed firepower on Hard and Very Hard. They will still use Mp5s on Normal.
 * Lowered the damage grace values on Normal and Hard to 0.4 (from 0.45). 
@@ -43,6 +44,8 @@
 		* This is to compensate for the next change.
 	* Only stored health that actually heals you is consumed.
 		* While the previous changes addressed the desired problems, it left the deck feeling a little too weak. It also made wasted healing feel excessively punishing.
+* Inspire
+	* Now usable in stealth.
 * Sixth Sense Ace
 	* No longer required for Bodybag Cases and Expert Driver.
 	* Now required for Vault Keys on Bank Heist variants. 
@@ -91,4 +94,5 @@
 * Implemented the ambient cubemap fix by Fuglore.
 * Fixed Deflection reducing damage from Tear Gas.
 	* Tear Gas is intended to ignore all forms of damage reduction.
-* Fixed the Halloween dozer sword being unlocked at level 0. It will now properly unlock at level 50. 
+* Fixed the Halloween dozer sword being unlocked at level 0. It will now properly unlock at level 50.
+* Fixed clients crashing in CrimeSpree at the end of heists.
