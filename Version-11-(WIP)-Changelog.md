@@ -26,7 +26,7 @@
 * Brightened the lighting on the Bomb: Dockyard night time of day.
 	* While Restoration does have stronger flashlights, having an RNG dark environment notably increases difficulty in a less than intended manner.
 * Added an option to restore the hit flash effect from earlier versions of the game- for masochists.
-* Upscaled many low resolution hud textures.
+* Replaced certain low resolution textures in the Alpha Hud with higher resolution ones.
 * Reworked lighting on Doghouse.
 
 # Skills and Perk Decks
