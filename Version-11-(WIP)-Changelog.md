@@ -91,3 +91,4 @@
 * Implemented the ambient cubemap fix by Fuglore.
 * Fixed Deflection reducing damage from Tear Gas.
 	* Tear Gas is intended to ignore all forms of damage reduction.
+* Fixed the Halloween dozer sword being unlocked at level 0. It will now properly unlock at level 50. 
