@@ -17,6 +17,7 @@
 * Reduced spawn caps on No Mercy.
 	* The meat grinder should be slightly less meat grindery.
 * Doghouse now takes place in Mexico.
+* Reduced the favor cost of the Sniper Vantage Point asset in preplanning to 1. (from 3)
 
 # Visuals
 * Brightened the lighting on the Bomb: Dockyard night time of day.
@@ -42,6 +43,7 @@
 		* While the previous changes addressed the desired problems, it left the deck feeling a little too weak. It also made wasted healing feel excessively punishing.
 * Sixth Sense Ace
 	* No longer required for Bodybag Cases and Expert Driver.
+	* Now required for Vault Keys on Bank Heist variants. 
 	* Now required for the Sniper asset.
 		* Snipers are often a very strong, thematically fitting, low cost option in many heists. This gives the skill more balanced utility between stealth and loud.
 
