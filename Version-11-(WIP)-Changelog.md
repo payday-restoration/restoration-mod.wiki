@@ -9,6 +9,8 @@
 	* This was an idea presented to give them some much needed firepower on Hard and Very Hard. They will still use Mp5s on Normal.
 * Lowered the damage grace values on Normal and Hard to 0.4 (from 0.45). 
 * Lowered the damage grace on Very Hard to 0.35 (from 0.4).
+* Increased the Taser tase delay to 0.75 (from 0.5).
+	* This was done to not only allow it to be better communicated as it now syncs with the taser charge sound, but also allow a reasonable amount of time for a player to react to a Taser. 
 
 # Heists
 * Re-introduced a mildly updated version of our Firestarter edits.
