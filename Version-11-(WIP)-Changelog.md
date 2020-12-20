@@ -1,6 +1,3 @@
-# General
-* Updated Russian localization. 
-
 # Difficulty Tweaks
 * Reworked diff scaling. Now starts at 0.1 and scales by 0.3 each wave (from 0.5 with +0.16667 each wave).
 	* This prevents first assault captains in *most* cases.
