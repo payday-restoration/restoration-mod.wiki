@@ -18,8 +18,10 @@
 	* It felt a bit counter-intuitive and often caught players off guard. It feels better as a properly defined modifier in a crazy gamemode. 
 
 # Skirmish
-* Implemented the Skirmish rework.
+* Implemented part one of the Skirmish rework.
 	* Anyone going into custody will no longer be an instant failure state. 
+	* HRTs are now the only unit that will actively go for the hostage. The hostage being rescued is still an instant failure state.
+		* This was done to allow HRTs to have a properly defined role in the gamemode and make defending the hostage a bit less frustrating.
 	* Enemy health and damage will slowly grow to Death Sentence values from Wave 1 up to Wave 6. 
 	* Enemy types will now scale as you progress through the waves:
 		* FBI will spawn on waves 1 and 2.
@@ -27,6 +29,9 @@
 		* Zeals will spawn on waves 5 and 6.
 		* Zeals will spawn with Bravo on waves 7, and be completely replaced on Wave 8.
 		* Wave 9 will spawn a random Captain with appropriate support. 
+	* Special and other enemy types will slowly be introduced as waves progress. 
+		* Wave 1 will consist of just Light and Heavy SWATs with Shield support.
+		* Wave 2 introduces Medics, Tasers, Grenadiers, and HRTs.
 
 # Crime Spree
 * Added a new mid-tier modifier 
