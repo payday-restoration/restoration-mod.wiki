@@ -18,6 +18,10 @@
 * Changed the tactics for Reinforce groups on all difficulties. 
 	* This was done so that they properly behave defensively and act as a buffer zone for besiege groups during assaults. 
 
+# Crime Spree
+* Added a new mid-tier modifier 
+	* Snipers will now aim their rifles 100% faster.
+
 # Heists
 * Re-introduced a mildly updated version of our Firestarter edits.
 * Hoxout day 1 infinite assaults restored. Spawn caps adjusted instead.
