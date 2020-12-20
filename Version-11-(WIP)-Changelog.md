@@ -35,7 +35,7 @@
 * Removed the +Titan Shotgunner modifier.
 	* Replaced with allowing Titan Snipers to fire their rifles on full auto at close range.
 * Reduced the effect of the +Dozer modifier to be +1 per tier (from +2).
-* Reduced the effect of the +Dozer modifier to be +1 per tier (from +2).
+* Reduced the effect of the +Medic modifier to be +1 per tier (from +2).
 	* These ended up making both of these caps for these units at a _massive_ 7 each. This should make it feel more reasonable.
 
 # Heists
