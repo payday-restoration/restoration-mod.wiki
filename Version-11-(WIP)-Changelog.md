@@ -27,8 +27,8 @@
 		* GenSec will spawn on waves 3 and 4.
 		* Zeals will spawn on waves 5 and onward.
 	* Special and other enemy types will slowly be introduced as waves progress. 
-		* Wave 1 will consist of just Light and Heavy SWATs with Shield support.
-		* Wave 2 introduces Medics, Tasers, Grenadiers, and HRTs.
+		* Wave 1 will consist of just Light and Heavy SWATs with Shield and HRT support.
+		* Wave 2 introduces Medics, Tasers, and Grenadiers
 		* Wave 4 introduces Black Bulldozers.
 		* Wave 5 introduces Green Bulldozers and Cloakers.
 		* Wave 6 has the full unit composition and behaviors as normal Death Sentence. 
