@@ -22,6 +22,12 @@
 
 # Skirmish
 * Implemented the Skirmish rework.
+	* Enemy types will now scale as you progress through the waves:
+		* FBI will spawn on waves 1 and 2.
+		* GenSec will spawn on waves 3 and 4.
+		* Zeals will spawn on waves 5 and 6.
+		* Zeals will spawn with Bravo on waves 7, and be completely replaced on Wave 8.
+		* Wave 9 will spawn a random Captain with appropriate support. 
 
 # Crime Spree
 * Added a new mid-tier modifier 
