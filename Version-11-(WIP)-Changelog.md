@@ -1,7 +1,5 @@
 # Difficulty Tweaks
-* Reworked diff scaling. Now starts at 0.1 and scales by 0.3 each wave (from 0.5 with +0.16667 each wave).
-	* This prevents first assault captains in *most* cases.
-	* This also adds a stronger element of progression to police assaults, and gives players space to ease into the level more.
+* Reworked assault progression.
 * Grenadier tear gas damage per tick normalized to 6 damage for all difficulties.
 	* Grenadier gas will feel properly threatening on low difficulties, but slightly less punishing on Death Sentence.
 * Slightly increased bot HP. They now have 200 HP per difficulty increase (previously 175). They felt a *bit* too squishy to be reliable.
@@ -21,9 +19,9 @@
 * Implemented part one of the Skirmish rework.
 	* Anyone going into custody will no longer be an instant failure state. 
 	* HRTs are now the only unit that will actively go for the hostage. The hostage being rescued is still an instant failure state.
-		* This was done to allow HRTs to have a properly defined role in the gamemode and make defending the hostage a bit less frustrating.
+		* This was done to allow HRTs to have a properly defined role in the gamemode and improve overall clarity.
 	* Waves now end based on the number of kills. This value grows with the number of players and as you progress through the waves. 
-	* Enemy health and damage will slowly grow to Death Sentence values from Wave 1 up to Wave 6. 
+	* Enemy health and damage will slowly grow to Death Sentence values from Wave 1 up to Wave 6.
 	* Enemy types will now scale as you progress through the waves:
 		* FBI will spawn on waves 1 and 2.
 		* GenSec will spawn on waves 3 and 4.
