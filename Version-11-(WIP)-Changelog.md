@@ -76,6 +76,8 @@
 	* Brings it more in line with other options. It now ranges from a 30%-50% bonus instead of a 25-83% bonus.
 *The Concealer bot boost now grants 2 concealment from 1.
 	* Temporary bump up until a better replacement can be worked out.
+*Enabled tactical reloading (+1 in the chamber) on the Repeater 1874 and Bernetti Rangehitter. 
+        * Felt like something was missing from these. 
 
 # Bug Fixes
 * Fixed angled sights on Bernetti Rangehitter.
