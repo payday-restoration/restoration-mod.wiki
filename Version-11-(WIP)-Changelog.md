@@ -110,3 +110,4 @@
 * Fixed the Halloween dozer sword being unlocked at level 0. It will now properly unlock at level 50.
 * Fixed clients crashing in CrimeSpree at the end of heists.
 * Fixed enemies equipped with buzzers not actually tasing players. 
+* Fixed Saws and Throwables not correctly piercing Veteran Cop's dodge ability. 
