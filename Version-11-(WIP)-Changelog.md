@@ -22,6 +22,8 @@
 
 # Skirmish
 * Implemented the Skirmish rework.
+	* Anyone going into custody will no longer be an instant failure state. 
+	* Enemy health and damage will slowly grow to Death Sentence values from Wave 1 up to Wave 6. 
 	* Enemy types will now scale as you progress through the waves:
 		* FBI will spawn on waves 1 and 2.
 		* GenSec will spawn on waves 3 and 4.
