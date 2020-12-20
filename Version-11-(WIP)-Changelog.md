@@ -26,13 +26,16 @@
 	* Enemy types will now scale as you progress through the waves:
 		* FBI will spawn on waves 1 and 2.
 		* GenSec will spawn on waves 3 and 4.
-		* Zeals will spawn on waves 5 and 6.
-		* Zeals will spawn with Bravo on waves 7, and be completely replaced on Wave 8.
-		* Wave 9 will spawn a random Captain with appropriate support. 
+		* Zeals will spawn on waves 5 and onward.
 	* Special and other enemy types will slowly be introduced as waves progress. 
 		* Wave 1 will consist of just Light and Heavy SWATs with Shield support.
 		* Wave 2 introduces Medics, Tasers, Grenadiers, and HRTs.
-
+		* Wave 4 introduces Black Bulldozers.
+		* Wave 5 introduces Green Bulldozers and Cloakers.
+		* Wave 6 has the full unit composition and behaviors as normal Death Sentence. 
+		* Wave 7 allows a 50% chance for Bravo units to replace regular Zeal Units. 
+		* Wave 8 has Bravos completely replacing their Zeal counterparts. 
+		* Wave 9 will spawn a random Captain with appropriate support.
 # Crime Spree
 * Added a new mid-tier modifier 
 	* Snipers will now aim their rifles 100% faster.
