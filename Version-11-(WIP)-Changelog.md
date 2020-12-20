@@ -88,7 +88,6 @@
 * Fixed the upgrade_value crash.
 * Fixed Titan Snipers still having normal VO.
 * Fixed Titan Shields still having normal VO.
-* Fixed Titan Snipers not entering their panic spam fire behavior when in close range on high difficulties.
 * Fixed a missing package on the Skirmish edit of Heat Street that would cause instant crashes.
 * Fixed a jobmanager related crash.
 * Fixed friendly AI (such as Hoxton on Hoxton breakout) sometime acting in a bizarre manner.
