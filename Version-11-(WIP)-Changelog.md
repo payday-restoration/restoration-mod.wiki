@@ -21,6 +21,8 @@
 # Crime Spree
 * Added a new mid-tier modifier 
 	* Snipers will now aim their rifles 100% faster.
+* Removed the +Titancloaker modifier. 
+	* Replaced with having Cloakers now having a chance to drop a flashbang when they dodge.
 
 # Heists
 * Re-introduced a mildly updated version of our Firestarter edits.
