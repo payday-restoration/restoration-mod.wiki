@@ -23,8 +23,12 @@
 # Crime Spree
 * Added a new mid-tier modifier 
 	* Snipers will now aim their rifles 100% faster.
+* Removed the modifier that allowed Cloakers downing players on a jump kick (instead of cuffing).
+	* Replaced with Cloakers being able to cuff players on a melee strike.
 * Removed the +Titancloaker modifier. 
 	* Replaced with having Cloakers now having a chance to drop a flashbang when they dodge.
+* Removed the +Titan Shotgunner modifier.
+	* Replaced with allowing Titan Snipers to fire their rifles on full auto at close range.
 
 # Heists
 * Re-introduced a mildly updated version of our Firestarter edits.
