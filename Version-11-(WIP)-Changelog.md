@@ -20,6 +20,9 @@
 * Removed Titan Snipers having the ability to fire full auto at close range on Death Sentence. Moved to Crime Spree as a mid-tier modifier.
 	* It felt a bit counter-intuitive and often caught players off guard. It feels better as a properly defined modifier in a crazy gamemode. 
 
+# Skirmish
+* Implemented the Skirmish rework.
+
 # Crime Spree
 * Added a new mid-tier modifier 
 	* Snipers will now aim their rifles 100% faster.
@@ -29,6 +32,11 @@
 	* Replaced with having Cloakers now having a chance to drop a flashbang when they dodge.
 * Removed the +Titan Shotgunner modifier.
 	* Replaced with allowing Titan Snipers to fire their rifles on full auto at close range.
+* Removed the +Titan Shotgunner modifier.
+	* Replaced with allowing Titan Snipers to fire their rifles on full auto at close range.
+* Reduced the effect of the +Dozer modifier to be +1 per tier (from +2).
+* Reduced the effect of the +Dozer modifier to be +1 per tier (from +2).
+	* These ended up making both of these caps for these units at a _massive_ 7 each. This should make it feel more reasonable.
 
 # Heists
 * Re-introduced a mildly updated version of our Firestarter edits.
