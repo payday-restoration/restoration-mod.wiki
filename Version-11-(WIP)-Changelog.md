@@ -78,6 +78,7 @@
 	* Temporary bump up until a better replacement can be worked out.
 * Enabled tactical reloading (+1 in the chamber) on the Repeater 1874 and Bernetti Rangehitter. 
 	* Felt like something was missing from these. 
+* Added support for the optics added with U201.
 
 # Bug Fixes
 * Fixed angled sights on Bernetti Rangehitter.
@@ -102,3 +103,4 @@
 	* Tear Gas is intended to ignore all forms of damage reduction.
 * Fixed the Halloween dozer sword being unlocked at level 0. It will now properly unlock at level 50.
 * Fixed clients crashing in CrimeSpree at the end of heists.
+* Fixed enemies equipped with buzzers not actually tasing players. 
