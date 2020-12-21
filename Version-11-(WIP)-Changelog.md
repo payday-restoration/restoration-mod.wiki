@@ -35,6 +35,11 @@
 		* Wave 7 allows a 50% chance for Bravo units to replace regular Zeal Units. 
 		* Wave 8 has Bravos completely replacing their Zeal counterparts. 
 		* Wave 9 will spawn a random Captain with appropriate support.
+	* Certain waves will introduce modifiers to increase difficulty
+		* Wave 2 makes enemies 50% resistant to stagger effects. 
+		* Wave 4 increases the heal speed of Medics by 50%. 
+		* Wave 6 increases the aim speed of Snipers by 100%. 
+		* Wave 8 increases the chance of a Titanshield spawning by 15%. 
 # Crime Spree
 * Added a new mid-tier modifier 
 	* Snipers will now aim their rifles 100% faster.
