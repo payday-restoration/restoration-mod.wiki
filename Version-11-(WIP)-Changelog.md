@@ -12,8 +12,6 @@
 	* This was done to not only allow it to be better communicated as it now syncs with the taser charge sound, but also allow a reasonable amount of time for a player to react to a Taser. 
 * Changed the tactics for Reinforce groups on all difficulties. 
 	* This was done so that they properly behave defensively and act as a buffer zone for besiege groups during assaults. 
-* Removed Titan Snipers having the ability to fire full auto at close range on Death Sentence. Moved to Crime Spree as a mid-tier modifier.
-	* It felt a bit counter-intuitive and often caught players off guard. It feels better as a properly defined modifier in a crazy gamemode. 
 
 # Skirmish
 * Implemented part one of the Skirmish rework.
