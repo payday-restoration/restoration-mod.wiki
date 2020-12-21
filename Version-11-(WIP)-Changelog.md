@@ -37,7 +37,9 @@
 		* Wave 2 makes enemies 50% resistant to stagger effects. 
 		* Wave 4 increases the heal speed of Medics by 50%. 
 		* Wave 6 increases the aim speed of Snipers by 100%. 
-		* Wave 8 increases the chance of a Titanshield spawning by 15%. 
+		* Wave 8 increases the chance of a Titanshield spawning by 15%.
+	* Heisters can now enter custody in a skirmish without triggering an instant fail state, but cannot be traded.
+
 # Crime Spree
 * Added a new mid-tier modifier 
 	* Snipers will now aim their rifles 100% faster.
