@@ -85,7 +85,7 @@
 	* Health stored per kill decreased to 8 from 10.
 		* This is to compensate for the next change.
 	* Only stored health that actually heals you is consumed.
-		* While the previous changes addressed the desired problems, it left the deck feeling a little too weak. It also made wasted healing feel excessively punishing.
+		* The last set of adjustments to the deck left it on the weak side, and made wasted healing feel excessively punishing.
 * Inspire
 	* Now usable in stealth.
 * Sixth Sense Ace
@@ -93,6 +93,13 @@
 	* Now required for Vault Keys on Bank Heist variants. 
 	* Now required for the Sniper asset.
 		* Snipers are often a very strong, thematically fitting, low cost option in many heists. This gives the skill more balanced utility between stealth and loud.
+* The Protector bot boost now grants 10% bonus armor, rather than a flat 15 bonus armor.
+	* No longer turns the suit in a dodge build into being absolutely insane.
+	* It makes more intuitive sense that the armor bot boosts benefits armor builds more (ICTV gets 20 armor now, armorer ICTV gets 25!).
+* The Invigorator bot boost now grants 15 stamina from 25.
+	* Brings it more in line with other options. It now ranges from a 30%-50% bonus instead of a 25-83% bonus.
+* The Concealer bot boost now grants 2 concealment from 1.
+	* Temporary bump up until a better replacement can be worked out.
 
 # Weapons and Equipment
 * Increased the damage of fire pools (left by Incendiary Grenades, Fire Trap enhanced Trip Mines, and Molotovs).
@@ -106,13 +113,6 @@
 	* Can no longer parry enemy melee attacks.
 		* It felt awkward when this occurred, since that was rarely the intent when these were drawn.
 		* Also serves as a bit of a nerf since they're still a tad nutty. Mostly with Infiltrator.
-* The Protector bot boost now grants 10% bonus armor, rather than a flat 15 bonus armor.
-	* No longer turns the suit in a dodge build into being absolutely insane.
-	* It makes more intuitive sense that the armor bot boosts benefits armor builds more (ICTV gets 20 armor now, armorer ICTV gets 25!).
-* The Invigorator bot boost now grants 15 stamina from 25.
-	* Brings it more in line with other options. It now ranges from a 30%-50% bonus instead of a 25-83% bonus.
-* The Concealer bot boost now grants 2 concealment from 1.
-	* Temporary bump up until a better replacement can be worked out.
 * Enabled tactical reloading (+1 in the chamber) on the Repeater 1874 and Bernetti Rangehitter. 
 	* Felt like something was missing from these. 
 * Added support for the optics added with U201.
