@@ -15,7 +15,6 @@
 
 # Skirmish
 * Implemented part one of the Skirmish rework.
-	* Anyone going into custody will no longer be an instant failure state. 
 	* HRTs are now the only unit that will actively go for the hostage. The hostage being rescued is still an instant failure state.
 		* This was done to allow HRTs to have a properly defined role in the gamemode and improve overall clarity.
 	* Waves now end based on the number of kills. This value grows with the number of players and as you progress through the waves. 
