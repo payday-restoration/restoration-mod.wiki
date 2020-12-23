@@ -96,7 +96,7 @@
 	* No longer turns the suit in a dodge build into being absolutely insane.
 	* It makes more intuitive sense that the armor bot boosts benefits armor builds more (ICTV gets 20 armor now, armorer ICTV gets 25!).
 * The Invigorator bot boost now grants 15 stamina from 25.
-	* Brings it more in line with other options. It now ranges from a 30%-50% bonus instead of a 25-83% bonus.
+	* Brings it more in line with other options. It now ranges from a 30%-50% bonus instead of a 55-83% bonus.
 * The Concealer bot boost now grants 2 concealment from 1.
 	* Temporary bump up until a better replacement can be worked out.
 
