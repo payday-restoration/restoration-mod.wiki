@@ -154,3 +154,4 @@
 * Fixed enemies equipped with buzzers not actually tasing players. 
 * Fixed Saws and Throwables not correctly piercing Veteran Cop's dodge ability. 
 * Fixed the Breaker 12g, Mosconi, and Joceline having less stability than intended.
+* Now defaults to english localization when unsupported languages are selected.
