@@ -18,6 +18,8 @@
 	* This was done to allow a bit more leniency in stealth as the former 2 and 1 values felt too mean.
 * Removed Noise Radius as a concept. All silenced guns now have 0 noise radius when firing and all loud guns will have a fixed 25 meter noise range when in stealth. Restored threat being displayed. 
 	* Cute idea but ultimately confusing and frustrating to deal with.
+* Increased the headshot multiplier of the GenSec FTSU agent to have roughly the same head health as GenSec reds. 
+	* This was done to make have them properly serve the role of punishing bodyshots in stealth as was intended.
 
 # Skirmish
 * Implemented part one of the Skirmish rework.
