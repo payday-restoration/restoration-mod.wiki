@@ -59,6 +59,10 @@
 * Reduced the effect of the +Dozer modifier to be +1 per tier (from +2).
 * Reduced the effect of the +Medic modifier to be +1 per tier (from +2).
 	* These ended up making both of these caps for these units at a _massive_ 7 each. This should make it feel more reasonable.
+* Removed the changes to the stealth modifiers and reverted them to a near vanilla like state as the changes were never finished to be in a working state.
+	* Set the Less Concealment modifier to only work in stealth as to not destroy dodge builds in loud.
+* Removed the changes to the Dozer rage modifier. Instead it now adds 10% extra damage to a dozer with a broken visor. Stacks with Dozer Rage from playing on the Death Sentence difficulty.
+	* Never finished or worked properly. 
 
 # Heists
 * Re-introduced a mildly updated version of our Firestarter edits.
