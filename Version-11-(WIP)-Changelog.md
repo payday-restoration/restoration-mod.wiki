@@ -12,6 +12,10 @@
 	* This was done to not only allow it to be better communicated as it now syncs with the taser charge sound, but also allow a reasonable amount of time for a player to react to a Taser. 
 * Changed the tactics for Reinforce groups on all difficulties. 
 	* This was done so that they properly behave defensively and act as a buffer zone for besiege groups during assaults. 
+* Changed the Stealth silent alarm thresholds to change between difficulties in increments of .05 vs .1. 
+	* This led to difficulty in stealth being incredibly difficult quickly as you scaled up but also incredibly easy on lower ones.
+* Increased pager counts on DW and DS to 3 and 2 respectively. 
+	* This was done to allow a bit more leniency in stealth as the former 2 and 1 values felt too mean.
 
 # Skirmish
 * Implemented part one of the Skirmish rework.
