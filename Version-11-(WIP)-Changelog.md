@@ -80,6 +80,9 @@
 * Replaced certain low resolution textures in the Alpha Hud with higher resolution ones.
 * Reworked lighting on Doghouse.
 
+# Restoration HUD
+* Improved Big Lobby compatibility. 
+
 # Skills and Perk Decks
 * Grinder
 	* Armor penalty increased to -80 from -70.
@@ -154,4 +157,3 @@
 * Fixed enemies equipped with buzzers not actually tasing players. 
 * Fixed Saws and Throwables not correctly piercing Veteran Cop's dodge ability. 
 * Fixed the Breaker 12g, Mosconi, and Joceline having less stability than intended.
-* Now defaults to english localization when unsupported languages are selected.
