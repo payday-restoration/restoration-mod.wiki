@@ -127,6 +127,8 @@
 * Enabled tactical reloading (+1 in the chamber) on the Repeater 1874 and Bernetti Rangehitter. 
 	* Felt like something was missing from these. 
 * Added support for the optics added with U201.
+* Updated VMP2 support. 
+	* Added stats for the Hammer 23.
 
 # Bug Fixes
 * Fixed angled sights on Bernetti Rangehitter.
@@ -153,3 +155,4 @@
 * Fixed clients crashing in CrimeSpree at the end of heists.
 * Fixed enemies equipped with buzzers not actually tasing players. 
 * Fixed Saws and Throwables not correctly piercing Veteran Cop's dodge ability. 
+* Fixed the Breaker 12g, Mosconi, and Joceline having less stability than intended.
