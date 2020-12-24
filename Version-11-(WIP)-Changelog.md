@@ -16,7 +16,7 @@
 	* This led to difficulty in stealth being incredibly difficult quickly as you scaled up but also incredibly easy on lower ones.
 * Increased pager counts on DW and DS to 3 and 2 respectively. 
 	* This was done to allow a bit more leniency in stealth as the former 2 and 1 values felt too mean.
-* Removed Noise Radius as a concept. All silenced guns now have 0 noise radius when firing and all loud guns will have a fixed 25 meter noise range. (Stealth only)
+* Removed Noise Radius as a concept. All silenced guns now have 0 noise radius when firing and all loud guns will have a fixed 25 meter noise range when in stealth. Restored threat being displayed. 
 	* Cute idea but ultimately confusing and frustrating to deal with.
 
 # Skirmish
