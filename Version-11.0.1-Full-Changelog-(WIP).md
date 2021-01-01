@@ -6,6 +6,7 @@
 * Slightly lowered the sprint speeds of most enemy types and made strafing speeds consistent for enemies.
 	* Enemies felt a bit oppressive and were significantly faster than players to the point that even heavy units such as Tans could keep up with dodge suit players with ease. This should help any claustrophobic feelings caused during assault waves and give more breathing room between clearing squads. 
 * Flank teams will now act more passive and prioritize giving ranged fire support to assault teams before closing distance with the player. 
+	* It felt a bit silly that these units would blindly charge at you with assault teams when their strengths lie at range. 
 
 # Enemy Assets
 * Added Federales Bravo unit VO. 
@@ -25,6 +26,8 @@ Desperado still does not increase shotgun range, however.
 	* Flechettes and Dragon's breath now come down to user preference between raw damage or being able to lock down assault teams. 
 
 # Bug Fixes
+* Fixed a _critical_ bug that effectively had enemy shots hitting the player when they weren't supposed to. 
+	* Excellent find and fix by Hoxi. All props to her!
 * Fixed Locke still mentioning vanilla Skirmish modifiers that no longer apply to the Skirmish rework. 
 * Fixed a crash with some scripted spawns when playing on Death Sentence. 
 * Fixed a few loading screen hints regarding stealth being outdated.
