@@ -3,6 +3,9 @@
 	* This allows enemies that are resistant to molotov fire pools to not also be resistant to Flamethrowers or Dragon's Breath shotguns.
 * Slightly lowered Grenadier and Autumn gas shoot chance.
 	* This should make them feel much less oppressive. 
+* Slightly lowered the sprint speeds of most enemy types and made strafing speeds consistent for enemies.
+	* Enemies felt a bit oppressive and were significantly faster than players to the point that even heavy units such as Tans could keep up with dodge suit players with ease. This should help any claustrophobic feelings caused during assault waves and give more breathing room between clearing squads. 
+* Flank teams will now act more passive and prioritize giving ranged fire support to assault teams before closing distance with the player. 
 
 # Enemy Assets
 * Added Federales Bravo unit VO. 
