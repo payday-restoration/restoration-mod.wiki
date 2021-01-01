@@ -16,8 +16,13 @@ Desperado still does not increase shotgun range, however.
 * Shotgun falloff now matches spread more closely. Numbers tuned to feel similar to before on the average gun.
 	* Accuracy still influences falloff (less so than before), and stability now influences falloff (but only while moving).
 * Slugs now grant a consistent +40 acc/-8 stab, from a variable bonus usually hovering around +60 acc -8 stab. Slugs also now pierce armor/shields/enemies on all shotguns.
+* Flechettes have been changed to now lower Shotgun damage by 1 tier, they now add a bleed effect with 100% proc chance that deals 200% of the shotgun's damage over 3 seconds and now pierce body armor. Bleed effect does not stun enemies. 
+	* Flechettes felt too plain and almost a no brainer as all they did before was increase range with a slight stability penalty. This should help them fill a unique niche as a sidegrade to Dragon's Breath. 
+* Slightly tweaked Dragon's Breath rounds to lower shotgun damage by 1 tier like Flechettes, but increased their fire DoT effect to be 200% of the shotgun's damage over 3 seconds. While the fire DoT effect only has a 50% chance to proc, unlike bleed, fire _does_ stumble enemies allowing it to be very effective at crowd control. 
+	* Flechettes and Dragon's breath now come down to user preference between raw damage or being able to lock down assault teams. 
 
 # Bug Fixes
 * Fixed Locke still mentioning vanilla Skirmish modifiers that no longer apply to the Skirmish rework. 
 * Fixed a crash with some scripted spawns when playing on Death Sentence. 
 * Fixed a few loading screen hints regarding stealth being outdated.
+* Fixed a crash when staggering a shield with a bleed weapon. 
