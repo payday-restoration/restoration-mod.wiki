@@ -32,3 +32,4 @@ Desperado still does not increase shotgun range, however.
 * Fixed a crash with some scripted spawns when playing on Death Sentence. 
 * Fixed a few loading screen hints regarding stealth being outdated.
 * Fixed a crash when staggering a shield with a bleed weapon. 
+* Fixed the ASVAL prototype barrel not properly removing the silencer as intended. 
