@@ -23,6 +23,8 @@
 # Skills and Perk Decks
 * The Far Away aced now increases range by 40% from 50%, to match other changes and the general ethos of spread roughly == falloff.
 Desperado still does not increase shotgun range, however.
+* Messiah's extra down has been moved to the basic effect from the skill. 
+	* Should make basic more enticing. Aced is powerful as it is. 
 
 # Weapons and Equipment
 * Shotgun falloff now matches spread more closely. Numbers tuned to feel similar to before on the average gun.
@@ -41,3 +43,4 @@ Desperado still does not increase shotgun range, however.
 * Fixed a few loading screen hints regarding stealth being outdated.
 * Fixed a crash when staggering a shield with a bleed weapon. 
 * Fixed the ASVAL prototype barrel not properly removing the silencer as intended. 
+* Fixed Messiah not properly giving an extra down. 
