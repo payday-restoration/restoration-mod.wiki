@@ -34,6 +34,16 @@ Desperado still does not increase shotgun range, however.
 	* Flechettes felt too plain and almost a no brainer as all they did before was increase range with a slight stability penalty. This should help them fill a unique niche as a sidegrade to Dragon's Breath. 
 * Slightly tweaked Dragon's Breath rounds to lower shotgun damage by 1 tier like Flechettes, but increased their fire DoT effect to be 200% of the shotgun's damage over 3 seconds. While the fire DoT effect only has a 50% chance to proc, unlike bleed, fire _does_ stumble enemies allowing it to be very effective at crowd control. 
 	* Flechettes and Dragon's breath now come down to user preference between raw damage or being able to lock down assault teams. 
+* Increased base reload speeds of the Grimm 12G, Izhma, and AMR-12G by 25%.
+* Increased reload speed penalties on extended and drum magazines for Grimm 12G, Izhma, AMR-12G, and Steakout 12G.
+* Added accuracy penalties to shotgun drum magazines.
+	* These changes are aimed at improving the viability of running light shotguns with non-drum mags, to make the decision of which mag to use more involved.
+	* Also mildly nerfs the steakout, since it has extremely strong scaling with skills + drum mag.
+* Buck/Flechettes no longer change accuracy or stability.
+* Buck/Flechettes reduce/increase range by 25% respectively.
+	* Flechettes still seemed a tad underwhelming. Giving them a stronger range buff should help cement their role better.
+	* Changes to the shotgun range system over time have indirectly buffed buckshot, this should reverse that trend and bring them more back into their role of powerful close range damage.
+	* These changes also give players more direct control over the handling of their shotguns.
 
 # Bug Fixes
 * Fixed a _critical_ bug that effectively had enemy shots hitting the player when they weren't supposed to. 
