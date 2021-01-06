@@ -10,6 +10,8 @@
 * Tweaked the smoke/flash cooldowns and Cloaker SO timers to be a less dramatic change as difficulty climbs. 
 	* Should help make difficulty jumps not feel so huge and be more gradual.
 * Set up Civilians to allow fire damage 'grace period' similar to bullet damage. Now you get one free shot with a DB shotgun as an example on a civ without killing them.
+* Slightly increased the cooldown on Cloaker attacks to four seconds. (from 3). 
+	* Felt a bit much, this might help a wee bit.
 
 # Enemy Assets
 * Added Federales Bravo unit VO. 
