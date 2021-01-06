@@ -13,6 +13,9 @@
 * Slightly increased the cooldown on Cloaker attacks to four seconds. (from 3). 
 	* Felt a bit much, this might help a wee bit.
 
+# Heists
+* Fixed an area trigger bug on the Resmod No Mercy edit. 
+
 # Enemy Assets
 * Added Federales Bravo unit VO. 
 * Updated GenSec unit assets. 
