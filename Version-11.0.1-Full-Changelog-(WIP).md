@@ -25,6 +25,7 @@
 Desperado still does not increase shotgun range, however.
 * Messiah's extra down has been moved to the basic effect from the skill. 
 	* Should make basic more enticing. Aced is powerful as it is. 
+* Disabled Inspire and shouting in general during stealth. 
 
 # Weapons and Equipment
 * Shotgun falloff now matches spread more closely. Numbers tuned to feel similar to before on the average gun.
