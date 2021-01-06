@@ -7,6 +7,9 @@
 	* Enemies felt a bit oppressive and were significantly faster than players to the point that even heavy units such as Tans could keep up with dodge suit players with ease. This should help any claustrophobic feelings caused during assault waves and give more breathing room between clearing squads. 
 * Flank teams will now act more passive and prioritize giving ranged fire support to assault teams before closing distance with the player. 
 	* It felt a bit silly that these units would blindly charge at you with assault teams when their strengths lie at range. 
+* Tweaked the smoke/flash cooldowns and Cloaker SO timers to be a less dramatic change as difficulty climbs. 
+	* Should help make difficulty jumps not feel so huge and be more gradual.
+* Set up Civilians to allow fire damage 'grace period' similar to bullet damage. Now you get one free shot with a DB shotgun as an example on a civ without killing them.
 
 # Enemy Assets
 * Added Federales Bravo unit VO. 
