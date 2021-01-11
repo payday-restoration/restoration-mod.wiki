@@ -29,6 +29,7 @@
 	* Accuracy still influences falloff (less so than before), and stability now influences falloff (but only while moving).
 	* Serves as a mild buff to light shotguns, but a nerf to heavy shotguns.
 * Slugs now grant a consistent +40 acc/-8 stab, from a variable bonus usually hovering around +60 acc -8 stab. Slugs also now pierce armor/shields/enemies on all shotguns.
+	* The variability of slugs between different shotguns previously made them difficult to understand.
 * 00 Buck now reduces range by 25%, but no longer reduces accuracy.
 	* This clarifies their role as close range raw damage tools, and removes edge cases where they would have greater effective range due to higher damage.
 * Flechettes have been changed to now lower Shotgun damage by 1 tier, but deals bleed damage equal to 400% of the shotgun's base damage over 3 seconds. Also now pierce body armor and grant 25% increased range. No longer increase shotgun accuracy.
