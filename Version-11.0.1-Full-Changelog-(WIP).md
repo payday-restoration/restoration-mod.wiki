@@ -34,7 +34,7 @@
 * Flechettes have been changed to now lower Shotgun damage by 1 tier, but deals bleed damage equal to 400% of the shotgun's base damage over 3 seconds. Also now pierce body armor and grant 25% increased range. No longer increase shotgun accuracy.
 	* Flechettes previously acted like a DLC-locked accuracy attachment that was objectively stronger than other accuracy boosting attachments since they had no concealment penalty, rather than a unique ammo type with unique upsides and downsides.
 	* Now serve as a means to increase the effective range of a shotgun and efficiency vs commons and veteran cops, at the expense of raw DPS and time to kill.
-* Slightly tweaked Dragon's Breath rounds to lower shotgun damage by 1 tier like Flechettes, but increased their fire DoT effect to be 200% of the shotgun's damage over 3 seconds. Fire DOT chance scales with damage falloff.
+* Slightly tweaked Dragon's Breath rounds to lower shotgun damage by 1 tier like Flechettes, but increased their fire DoT effect to be 200% of the shotgun's damage over 3 seconds. Fire DOT chance is higher at closer ranges, but falls off at longer ranges (based on the range of your shotgun).
 	* These changes are intended to the reduce role overlap Dragons Breath had with HE Rounds and Flechettes. Dragon's breath now offers considerable control effects in close range, but falls off at longer range compared to the alternatives.
 	* Flamethrowers were also changed to correspond to this (-2 damage, +6 fire DOT damage per tick, dot chance scales with damage falloff).
 * Increased base reload speeds of the Grimm 12G, Izhma, and AMR-12G by 25%.
