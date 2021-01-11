@@ -45,7 +45,7 @@ Desperado still does not increase shotgun range, however.
 	* Flechettes still seemed a tad underwhelming. Giving them a stronger range buff should help cement their role better.
 	* Changes to the shotgun range system over time have indirectly buffed buckshot, this should reverse that trend and bring them more back into their role of powerful close range damage.
 	* These changes also give players more direct control over the handling of their shotguns.
-* Reduced the stability on the Steakout 12g by 8. 
+* Reduced the stability on the Steakout 12g by 4. 
 
 # Bug Fixes
 * Fixed a _critical_ bug that effectively had enemy shots hitting the player when they weren't supposed to. 
