@@ -1,4 +1,27 @@
 # Difficulty Tweaks
+* Special spawn rates scale per map, overall spawns generally increased on smaller maps.
+	* Previously, maps with low spawn presets would keep special caps the same, causing them to crowd out normal units. Now, they scale with map preset. To compensate, the overall spawncap has increased.
+* Reworked spawn groups on Very Hard and up.
+	* Dozers now spawn with more synergistic assault teams.
+	* Shields are considerably less common. Other specials are slightly more common.
+	* Assault scaling is now more noticeable.
+	* These changes are generally aimed at cleaning up some messiness with the old spawn groups, and improving the variety of challenges you may find yourself facing.
+* Reduced the maximum number of shields to 4, from 5, on higher difficulties.
+	* Shields often made maps feel extremely cluttered, and their frequency made anti-shield tools near mandatory. This should help address that.
+	* Note that this cap does not apply to all types of enemy spawning, so in certain cases there may be more than 4 medics active at once.
+* Increased the maximum number of medics to 4, from 3, on higher difficulties.
+	* This is to help assault teams push in, since they now have considerably less shield cover.
+	* Note that this cap does not apply to all types of enemy spawning, so in certain cases there may be more than 4 medics active at once.
+* Medic healing cooldowns halved across the board.
+	* This should make Medics a higher priority target, since they are more likely to heal units multiple times.
+	* _Especially_ in Crimespree.
+* Shields are no longer immune to concussion grenades on DS
+* Titan Tasers are no longer immune to concussion grenades on all difficulties.
+	* Addressing some inconsistencies, and giving Concussion Grenades a slight buff since they are still often weaker than frags.
+* Titan Shields now have a fixed 75% resistance to explosive damage, rather than one that scaled with difficulty.
+	* Generally, we aim for weapons to maintain similar effectiveness as you move up in difficulty. This broke that norm.
+* Heavy Swats no longer react to their body armor being shot (without piercing). Increased knockdown resistance.
+	* Big boys.
 * Separated Fire/Fire pool damage multipliers. 
 	* This makes it feasible to kill Titan Shields and similar enemies using Flamethrowers or Dragon's Breath Shotguns without being able to easily kill them without flanking or build investment by tossing Molotovs at their feet.
 * Slightly lowered Grenadier and Autumn gas shoot chance.
@@ -13,16 +36,44 @@
 * Slightly increased the cooldown on Cloaker attacks to four seconds. (from 3). 
 	* Felt a bit much, this might help a wee bit.
 
+# Heists
+* Heat Street
+	* Reduced load times and memory usage.
+	* Adjusted scripted spawns.
+	* Improved lighting quality.
+
+# HUD
+* Added voice chat indicator to alpha hud.
+* Moved the alpha chat box higher up to prevent overlapping with team panels.
+
 # Enemy Assets
 * Added Federales Bravo unit VO. 
 * Updated GenSec unit assets. 
 
 # Skills and Perk Decks
+* Tag Team Adjustments
+	* Self healing increased to 16 per kill, from 15.
+	* Tagged unit healing increased to 10 per kill, from 7.5.
+	 	* This compensates for the changes to duration below. Allowing for individual activations to still feel impactful, especially when healing other heisters.
+	* Healing halved until card 7 is unlocked.
+	 	* Consistency change to make its healing more closely match other perk decks as they progress.
+	* Damage Reduction (Absorption) cap reduced to 8 from 20.
+	 	* Generally, perk decks with healing are less durable. Creating a tradeoff between short term and long term survivability. This perk deck violated that, by having both extremely strong healing and more damage absorption than Maniac.
+	* Duration reduced to 11 seconds from 12.
+	* Gas Dispenser duration increase on kill now decreases by 0.2s each time it triggers.
+	 	* Also now locked behind card 3.
+	 	* This places an effective duration cap of 22 seconds, meaning that 100% uptime is now far more difficult to achieve.
+	* Duration increase on kill always increases duration (until the bonus is decreased to 0 by above), rather than being cut off by the max base duration.
+	 	* This mechanic wasn't explained, and mixes poorly with the changes to how the duration increase now works.
+	* Reduced cooldown reduction on kill to 1 second from 2.
+	* Increased cooldown reduction on tagged unit kill to 3 seconds from 2.
+	 	* Further reduces the effective uptime of Tag Team in most cases, while also rewarding good teamplay more strongly.
+ 	* Tag Team's power flew under the radar due to the relative unpopularity of the DLC. These changes aim to bring it somewhat more in line with other perk decks, while further solidifying its niche in single target healing.
 * The Far Away ace now increases range by 40% from 50%
 	* To match other changes and the general ethos of spread roughly roughly corresponds to falloff.
 * Messiah's extra down has been moved to the basic effect from the skill. 
 	* While the skill felt fine when aced, basic was often a poor choice on its own. This should introduce more variety, especially with its natural synergy with the right side of the Revenant Tree.
-* Disabled Inspire and shouting in general during stealth. 
+* Disabled Inspire and shouting in general during stealth.
 
 # Weapons and Equipment
 * Shotgun falloff now generally corresponds to spread (without stance and % skill modifiers), rather than accuracy alone.
@@ -48,10 +99,13 @@
 # Bug Fixes
 * Implemented Hoxi's fixes to cop accuracy behavior.
 	* See https://knockout.chat/thread/775/46#post-661882
-* Fixed Locke still mentioning vanilla Skirmish modifiers that no longer apply to the Skirmish rework. 
-* Fixed a crash with some scripted spawns when playing on Death Sentence. 
+* Fixed Locke still mentioning vanilla Skirmish modifiers that no longer apply to the Skirmish rework.
+* Fixed a crash with some scripted spawns when playing on Death Sentence.
 * Fixed a few loading screen hints regarding stealth being outdated.
-* Fixed a crash when staggering a shield with a bleed melee weapon. 
+* Fixed a crash when staggering a shield with a bleed melee weapon.
 * Fixed the ASVAL prototype barrel not removing the default barrel.
 * Fixed Messiah not giving an extra down.
-* Fixed an area trigger bug on the Resmod No Mercy edit. 
+* Fixed a crash that occurred when OMNIA Medic Dozers received healing.
+* Fixed an area trigger bug on the Resmod No Mercy edit.
+* Fixed weapon stat modifiers appearing in card screens.
+* Fixed elevator floor indicator on No Mercy being inaccurate.
