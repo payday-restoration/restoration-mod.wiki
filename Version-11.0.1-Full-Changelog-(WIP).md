@@ -36,6 +36,10 @@
 * Slightly increased the cooldown on Cloaker attacks to four seconds. (from 3). 
 	* Felt a bit much, this might help a wee bit.
 
+# Crime Spree
+* Increased rank increase from many heists.
+	 * This should lead to faster scaling up the ladder, while also making choices between heists less of a no brainer between your options.
+
 # Heists
 * Heat Street
 	* Reduced load times and memory usage.
