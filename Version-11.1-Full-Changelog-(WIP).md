@@ -69,9 +69,8 @@
 	 	* This places an effective duration cap of 22 seconds, meaning that 100% uptime is now far more difficult to achieve.
 	* Duration increase on kill always increases duration (until the bonus is decreased to 0 by above), rather than being cut off by the max base duration.
 	 	* This mechanic wasn't explained, and mixes poorly with the changes to how the duration increase now works.
-	* Reduced cooldown reduction on kill to 1 second from 2.
-	* Increased cooldown reduction on tagged unit kill to 3 seconds from 2.
-	 	* Further reduces the effective uptime of Tag Team in most cases, while also rewarding good teamplay more strongly.
+	* Increased cooldown to 80 seconds from 60.
+	 	* Further reduces the effective uptime of Tag Team, bringing it to a more even level.
  	* Tag Team's power flew under the radar due to the relative unpopularity of the DLC. These changes aim to bring it somewhat more in line with other perk decks, while further solidifying its niche in single target healing.
 * The Far Away ace now increases range by 40% from 50%
 	* To match other changes and the general ethos of spread roughly roughly corresponds to falloff.
