@@ -111,3 +111,5 @@
 * Fixed a crash that occurred when OMNIA Medic Dozers received healing.
 * Fixed an area trigger bug on the Resmod No Mercy edit.
 * Fixed weapon stat modifiers appearing in card screens.
+* Fixed Shockproof Basic not working at all.
+* Fixed Shockproof Ace not playing sound when used.
