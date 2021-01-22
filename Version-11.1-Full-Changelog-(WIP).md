@@ -68,7 +68,7 @@
 	 	* Also now locked behind card 3.
 	 	* This places an effective duration cap of 22 seconds, meaning that 100% uptime is now far more difficult to achieve.
 	* Duration increase on kill always increases duration (until the bonus is decreased to 0 by above), rather than being cut off by the max base duration.
-	 	* This mechanic wasn't explained, and mixes poorly with the changes to how the duration increase now works.
+	 	* This mechanic wasn't explained, and mixed poorly with the changes to how the duration increase now works.
 	* Increased cooldown to 80 seconds from 60.
 	 	* Further reduces the effective uptime of Tag Team, bringing it to a more even level.
  	* Tag Team's power flew under the radar due to the relative unpopularity of the DLC, but holy shit it was busted!
