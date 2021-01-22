@@ -61,7 +61,7 @@
 	 	* This compensates for the changes to duration below. Allowing for individual activations to still feel impactful, especially when healing other heisters.
 	* Healing halved until card 7 is unlocked.
 	 	* Consistency change to make its healing more closely match other perk decks as they progress.
-	* Damage Reduction (Absorption) cap reduced to 8 from 20.
+	* Damage Reduction (Absorption) cap reduced to 8 from 20. Kills only grant 0.5 from 1.
 	 	* Generally, perk decks with healing are less durable. Creating a tradeoff between short term and long term survivability. This perk deck violated that, by having both extremely strong healing and more damage absorption than Maniac.
 	* Duration reduced to 11 seconds from 12.
 	* Gas Dispenser duration increase on kill now decreases by 0.2s each time it triggers.
@@ -71,7 +71,12 @@
 	 	* This mechanic wasn't explained, and mixes poorly with the changes to how the duration increase now works.
 	* Increased cooldown to 80 seconds from 60.
 	 	* Further reduces the effective uptime of Tag Team, bringing it to a more even level.
- 	* Tag Team's power flew under the radar due to the relative unpopularity of the DLC. These changes aim to bring it somewhat more in line with other perk decks, while further solidifying its niche in single target healing.
+ 	* Tag Team's power flew under the radar due to the relative unpopularity of the DLC, but holy shit it was busted!
+* Maniac
+	* Stacks required for 1DA and decay speed increased to 300/400 from 300/240.
+	* Stack self bonus increased to 100% from 50%.
+		* Works out to nerf coop synergy (-2 max DA), but buff self durability (+1 DA).
+		* These changes are aimed at mitigating very specific min/max strategies in regards to stacking DR/DA.
 * The Far Away ace now increases range by 40% from 50%
 	* To match other changes and the general ethos of spread roughly roughly corresponds to falloff.
 * Messiah's extra down has been moved to the basic effect from the skill. 
