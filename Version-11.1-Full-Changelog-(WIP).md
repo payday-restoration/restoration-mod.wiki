@@ -118,3 +118,4 @@
 * Fixed weapon stat modifiers appearing in card screens.
 * Fixed Shockproof Basic not working at all.
 * Fixed Shockproof Ace not playing sound when used.
+* Fixed the Bernetti Rangehitter having 28 concealment instead of 18 concealment.
