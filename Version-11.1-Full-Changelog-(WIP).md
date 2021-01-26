@@ -56,6 +56,7 @@
 * Updated DC Taser assets. 
 * Updated GenSec unit assets. 
 * Updated Zeal unit assets. 
+* Updated TitanDozer assets. 
 
 # Skills and Perk Decks
 * Tag Team Adjustments
@@ -106,6 +107,8 @@
 	* These changes are aimed at ensuring that all magazines are viable options on magazine fed shotguns, rather than the Drum Mag being the obvious best choice.
 * Steakout stability reduced by 4.
 	* Mildly nerfs the steakout to compensate for various indirect buffs it has received as a result of ammo, range, and skill tree changes.
+* The Macro barrel no longer changes the magazine model on the G3.
+	* Added the Präzision magazine mod. It increases reload speed and concealment at the cost of magazine capacity.
 
 # Bug Fixes
 * Implemented Hoxi's fixes to cop accuracy behavior.
@@ -123,3 +126,4 @@
 * Fixed Shockproof Ace not playing sound when used.
 * Fixed the Bernetti Rangehitter having 28 concealment instead of 18 concealment.
 * Fixed Bulldozers having their head hitbox enabled at all times. 
+* Fixed issues when marking some Federales units. 
