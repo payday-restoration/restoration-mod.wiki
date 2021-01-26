@@ -45,6 +45,7 @@
 	* Reduced load times and memory usage.
 	* Adjusted scripted spawns.
 	* Improved lighting quality.
+* Border Crystals now properly uses the Federales variant of the Blackhawk instead of the Murkywater one.
 
 # HUD
 * Added voice chat indicator to alpha hud.
@@ -52,7 +53,9 @@
 
 # Enemy Assets
 * Added Federales Bravo unit VO. 
+* Updated DC Taser assets. 
 * Updated GenSec unit assets. 
+* Updated Zeal unit assets. 
 
 # Skills and Perk Decks
 * Tag Team Adjustments
@@ -119,3 +122,4 @@
 * Fixed Shockproof Basic not working at all.
 * Fixed Shockproof Ace not playing sound when used.
 * Fixed the Bernetti Rangehitter having 28 concealment instead of 18 concealment.
+* Fixed Bulldozers having their head hitbox enabled at all times. 
