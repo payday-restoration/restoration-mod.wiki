@@ -1,6 +1,10 @@
 # Difficulty Tweaks
-* Special spawn rates scale per map, overall spawns generally increased on smaller maps.
-	* Previously, maps with low spawn presets would keep special caps the same, causing them to crowd out normal units. Now, they scale with map preset. To compensate, the overall spawncap has increased.
+* Reduced aggressiveness of enemy AI for certain foes.
+	* While enemies such as shotgunners should attempt to rush down players, others such as rifle heavies should stay in the back more.
+* Special spawn rates scale per map.
+	* Previously, maps with low spawn presets would keep special caps the same, causing them to crowd out normal units. Now, they scale with map preset.
+* Generally increased enemy spawn cap, and made enemy spawns scale more linearly with difficulty.
+	* This is to compensate for the less aggressive enemy AI, and adjustments to special spawn rates.
 * Reworked spawn groups on Very Hard and up.
 	* Dozers now spawn with more synergistic assault teams.
 	* Shields are considerably less common. Other specials are slightly more common.
@@ -15,26 +19,24 @@
 * Medic healing cooldowns halved across the board.
 	* This should make Medics a higher priority target, since they are more likely to heal units multiple times.
 	* _Especially_ in Crimespree.
-* Shields are no longer immune to concussion grenades on DS
+* Shields are no longer immune to concussion grenades on DS.
 * Titan Tasers are no longer immune to concussion grenades on all difficulties.
-	* Addressing some inconsistencies, and giving Concussion Grenades a slight buff since they are still often weaker than frags.
+	* Addressing some poorly-conveyed inconsistencies, and giving Concussion Grenades a slight buff since they are still often weaker than frags.
 * Titan Shields now have a fixed 75% resistance to explosive damage, rather than one that scaled with difficulty.
-	* Generally, we aim for weapons to maintain similar effectiveness as you move up in difficulty. This broke that norm.
+	* Generally, we aim for different weapons to maintain similar effectiveness as you move up in difficulty. This broke that norm.
 * Heavy Swats no longer react to their body armor being shot (without piercing). Increased knockdown resistance.
 	* Big boys.
 * Separated Fire/Fire pool damage multipliers. 
-	* This makes it feasible to kill Titan Shields and similar enemies using Flamethrowers or Dragon's Breath Shotguns without being able to easily kill them without flanking or build investment by tossing Molotovs at their feet.
+	* This makes it feasible to kill Titan Shields and similar enemies using Flamethrowers or Dragon's Breath Shotguns without being trivial to quickly kill them without flanking by tossing Molotovs or Incendiary Grenades at their feet.
 * Slightly lowered Grenadier and Autumn gas shoot chance.
-	* This should make them feel much less oppressive when together on smaller maps, and in high level Crime Sprees.
-* Slightly lowered the sprint speeds of most enemy types and made strafing speeds consistent for enemies.
-	* Enemies felt a bit oppressive and were significantly faster than players to the point that even heavy units such as Tans could keep up with dodge suit players with ease. This should help any claustrophobic feelings caused during assault waves and give more breathing room between clearing squads. 
+	* This should make them feel much less constrictive when together on smaller maps, and in high level Crime Sprees.
 * Flank teams will now act more passive and prioritize giving ranged fire support to assault teams before closing distance with the player. 
 	* It felt a bit silly that these units would blindly charge at you with assault teams when their strengths lie at range. 
 * Tweaked the smoke/flash cooldowns and Cloaker SO timers to be a less dramatic change as difficulty climbs. 
 	* Should help make difficulty jumps not feel so huge and be more gradual.
 * Set up Civilians to allow fire damage 'grace period' similar to bullet damage. Now you get one free shot with a DB shotgun as an example on a civ without killing them.
-* Slightly increased the cooldown on Cloaker attacks to four seconds. (from 3). 
-	* Felt a bit much, this might help a wee bit.
+* Slightly increased the cooldown on Cloaker attacks to 4 seconds from 3.
+	* This is primarily aimed at reducing the frequency of bots getting chain downed.
 
 # Crime Spree
 * Increased rank increase from many heists.
@@ -109,6 +111,7 @@
 	* Mildly nerfs the steakout to compensate for various indirect buffs it has received as a result of ammo, range, and skill tree changes.
 * The Macro barrel no longer changes the magazine model on the G3.
 	* Added the Präzision magazine mod. It increases reload speed and concealment at the cost of magazine capacity.
+* Bipods now dramatically reduce recoil instead of removing it entirely.
 
 # Bug Fixes
 * Implemented Hoxi's fixes to cop accuracy behavior.
@@ -126,4 +129,5 @@
 * Fixed Shockproof Ace not playing sound when used.
 * Fixed the Bernetti Rangehitter having 28 concealment instead of 18 concealment.
 * Fixed Bulldozers having their head hitbox enabled at all times. 
-* Fixed issues when marking some Federales units. 
+* Fixed issues when marking some Federales units.
+* Fixed an issue where cops would ignore delay delays on certain SOs.
