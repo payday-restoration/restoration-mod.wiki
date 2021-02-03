@@ -16,9 +16,9 @@
 * Increased the maximum number of medics to 4, from 3, on higher difficulties.
 	* This is to help assault teams push in, since they now have considerably less shield cover.
 	* Note that this cap does not apply to all types of enemy spawning, so in certain cases there may be more than 4 medics active at once.
+* Medic health increased to Taser tier.
 * Medic healing cooldowns halved across the board.
-	* This should make Medics a higher priority target, since they are more likely to heal units multiple times.
-	* _Especially_ in Crimespree.
+	* Medics were a bit lacking as a special before.
 * Shields are no longer immune to concussion grenades on DS.
 * Titan Tasers are no longer immune to concussion grenades on all difficulties.
 	* Addressing some poorly-conveyed inconsistencies, and giving Concussion Grenades a slight buff since they are still often weaker than frags.
