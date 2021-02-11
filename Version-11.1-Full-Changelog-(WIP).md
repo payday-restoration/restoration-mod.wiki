@@ -37,10 +37,12 @@
 * Set up Civilians to allow fire damage 'grace period' similar to bullet damage. Now you get one free shot with a DB shotgun as an example on a civ without killing them.
 * Slightly increased the cooldown on Cloaker attacks to 4 seconds from 3.
 	* This is primarily aimed at reducing the frequency of bots getting chain downed.
+* Captains no longer spawn outside of the sustain phase. 
+	* This should help alleviate them spawning right at the start of assaults. 
 
 # Crime Spree
 * Increased rank increase from many heists.
-	 * This should lead to faster scaling up the ladder, while also making choices between heists less of a no brainer between your options.
+	* This should lead to faster scaling up the ladder, while also making choices between heists less of a no brainer between your options.
 
 # Heists
 * Heat Street
