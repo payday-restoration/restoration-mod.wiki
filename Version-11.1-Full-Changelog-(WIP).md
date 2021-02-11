@@ -1,6 +1,4 @@
 # Difficulty Tweaks
-* Reduced aggressiveness of enemy AI for certain foes.
-	* While enemies such as shotgunners should attempt to rush down players, others such as rifle heavies should stay in the back more.
 * Special spawn rates scale per map.
 	* Previously, maps with low spawn presets would keep special caps the same, causing them to crowd out normal units. Now, they scale with map preset.
 * Generally increased enemy spawn cap, and made enemy spawns scale more linearly with difficulty.
@@ -85,11 +83,20 @@
 	* Stack self bonus increased to 100% from 50%.
 		* Works out to nerf coop synergy (-2 max DA), but buff self durability (+1 DA).
 		* These changes are aimed at mitigating very specific min/max strategies in regards to stacking DR/DA.
+* Crew Chief
+	* Health per hostage increased to 5% from 2.5%.
+	* Baseline armor increase reduced to 10%, and is no longer shared with the team.
+	 	* Should make the playstyle of Crew Chief a bit more distinct from Muscle, since hostages are a far larger portion of your durability.
 * The Far Away ace now increases range by 40% from 50%
 	* To match other changes and the general ethos of spread roughly roughly corresponds to falloff.
 * Messiah's extra down has been moved to the basic effect from the skill. 
 	* While the skill felt fine when aced, basic was often a poor choice on its own. This should introduce more variety, especially with its natural synergy with the right side of the Revenant Tree.
 * Disabled Inspire and shouting in general during stealth.
+* Partners in Crime now scales off of number of hostages, rather than number of converts, up to 4 times.
+	* Bonuses reduced to 3% movespeed (from 5%) and 10% health (from 15%).
+	* No longer grants converts durability.
+* Joker now grants 60%/80% damage reduction to converts. Ace no longer increases damage.
+	* These changes mean that Joker is no longer a near-mandatory skill tax to get value off of this tree. Not that they're bad to have of course.
 
 # Weapons and Equipment
 * Shotgun falloff now generally corresponds to spread (without stance and % skill modifiers), rather than accuracy alone.
@@ -133,3 +140,10 @@
 * Fixed Bulldozers having their head hitbox enabled at all times. 
 * Fixed issues when marking some Federales units.
 * Fixed an issue where cops would ignore delay delays on certain SOs.
+* Fixed bug where converts didn't count towards Hostage Taker ace doubling health regen.
+* Converts owned by other players now count as hostages for skills (at least they should).
+* Fixed bug where Dragon's Breath shotguns wouldn't trigger Iron Man Ace.
+* Fixed Iron Man ace knockdown chance scaling inversely to the intended amount.
+* Fixed Bots not prioritizing Tasers that are using their ability.
+* Fixed various issues with bot pathing.
+* Fixed bots reviving players from long distances.
