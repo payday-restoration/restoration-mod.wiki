@@ -139,7 +139,7 @@
 * Fixed the Bernetti Rangehitter having 28 concealment instead of 18 concealment.
 * Fixed Bulldozers having their head hitbox enabled at all times. 
 * Fixed issues when marking some Federales units.
-* Fixed an issue where cops would ignore delay delays on certain SOs.
+* Fixed an issue where cops would ignore delays on certain SOs.
 * Fixed bug where converts didn't count towards Hostage Taker ace doubling health regen.
 * Converts owned by other players now count as hostages for skills (at least they should).
 * Fixed bug where Dragon's Breath shotguns wouldn't trigger Iron Man Ace.
@@ -147,3 +147,4 @@
 * Fixed Bots not prioritizing Tasers that are using their ability.
 * Fixed various issues with bot pathing.
 * Fixed bots reviving players from long distances.
+* Fixed various AMR-16 skins causing issues with their magazines. 
