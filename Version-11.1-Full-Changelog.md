@@ -58,6 +58,7 @@
 * Updated GenSec unit assets. 
 * Updated Zeal unit assets. 
 * Updated TitanDozer assets. 
+* Added a unique "City" tier of enemies for LAPD. 
 
 # Skills and Perk Decks
 * Tag Team Adjustments
