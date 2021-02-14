@@ -149,3 +149,4 @@
 * Fixed bots reviving players from long distances.
 * Fixed various AMR-16 skins causing issues with their magazines. 
 * Fixed the AK5 having obscene ammo pickup.
+* Fixed cops sometimes not spawning on Wave 9 of Skirmish.
