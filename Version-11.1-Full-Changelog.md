@@ -148,3 +148,4 @@
 * Fixed various issues with bot pathing.
 * Fixed bots reviving players from long distances.
 * Fixed various AMR-16 skins causing issues with their magazines. 
+* Fixed the AK5 having obscene ammo pickup.
