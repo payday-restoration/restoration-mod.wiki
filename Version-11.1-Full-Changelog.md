@@ -2,7 +2,6 @@
 * Special spawn rates scale per map.
 	* Previously, maps with low spawn presets would keep special caps the same, causing them to crowd out normal units. Now, they scale with map preset.
 * Generally increased enemy spawn cap, and made enemy spawns scale more linearly with difficulty.
-	* This is to compensate for the less aggressive enemy AI, and adjustments to special spawn rates.
 * Reworked spawn groups on Very Hard and up.
 	* Dozers now spawn with more synergistic assault teams.
 	* Shields are considerably less common. Other specials are slightly more common.
