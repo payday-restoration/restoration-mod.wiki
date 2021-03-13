@@ -24,6 +24,8 @@
 	* It still felt a bit too powerful. Should bring it in line. 
 * Increased stability on the MP40 by 4. 
 * Removed hidden falloff decrease on Dynamite compared to Frag grenades. 
+* Reduced pickup on multi-pellet shotguns by 20%.
+	* This is mainly to compensate for how easy it is to maintain these sort of shotguns at close ranges and with multikills. 
 
 # Bug Fixes
 * Fixed Grenade Cases giving fake Dynamite.
