@@ -19,7 +19,7 @@
 
 # Weapons and Equipment
 * Added support for the Jiu Feng Smuggler Pack.
-	* Mosconi Tactical Shotgun set to a 120 damage shotgun.
+	* Mosconi Tactical Shotgun set to a 120 damage primary shotgun.
 	* AK Gen 21 set to a **primary** 48 damage SMG. 
 	* Crosskill Chunky set to a 90 damage secondary pistol.
 	* Removed the Akimbo weapons included with this pack. 
