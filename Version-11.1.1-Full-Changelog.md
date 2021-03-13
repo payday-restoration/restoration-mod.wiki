@@ -14,7 +14,7 @@
 # Skills and Perk Decks
 * Gambler now grants 10 dodge, and fills your dodge meter by 100% of your dodge stat every time its healing effect procs.
 	* This should open up some interesting play styles with dodge builds that want a more supporting role. 
-* Reduced the duration on Desperado and Trigger Happy basic by 1. Aced no longer refreshes duration on bodyshots. 
+* Reduced the duration on Desperado and Trigger Happy basic to 4 seconds from 5 seconds. Aced no longer refreshes duration on bodyshots. 
 	* It felt too easy to maintain these. 
 
 # Weapons and Equipment
