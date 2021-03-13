@@ -18,3 +18,7 @@
 * Buckshot range penalty increased to 35%, pellets reduced to 5.
 	* It still felt a bit too powerful. Should bring it in line. 
 * Increased stability on the MP40 by 4. 
+* Removed hidden falloff decrease on Dynamite compared to Frag grenades. 
+
+# Bug Fixes
+* Fixed Grenade Cases giving fake Dynamite.
