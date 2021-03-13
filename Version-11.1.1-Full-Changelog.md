@@ -6,7 +6,7 @@
 
 # Skills and Perk Decks
 * Gambler now grants 10 dodge, and fills your dodge meter by 100% of your dodge stat every time its healing effect procs.
-	* This should open up some interesting play styles with dodge builds that want a more supporting position. 
+	* This should open up some interesting play styles with dodge builds that want a more supporting role. 
 
 # Weapons and Equipment
 * Added support for the Jiu Feng Smuggler Pack.
