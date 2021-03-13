@@ -1,3 +1,7 @@
+# Difficulty Tweaks
+* HRTs are now the only unit that will actively go for hostages and unattended loot. 
+	* This is to allow them to fulfill a unique role during assaults besides the glass cannon enemies and enforce some consistency with unit recognition.
+
 # HUD
 * Added buff trackers for Yakuza card 9 and Doctor Bags.
 
@@ -31,3 +35,5 @@
 * Fixed Grenade Cases giving fake Dynamite.
 * Fixed Inspire Basic's morale buff not granting reload speed. 
 * Fixed a crash involving projectilebase. 
+* Fixed LAPD FBI Elites not being properly replaced by Bravos during a PONR.
+* Fixed a somewhat infrequent crash when using the 'extra ammo box' skills. 
