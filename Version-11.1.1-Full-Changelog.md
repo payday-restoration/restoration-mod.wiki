@@ -1,3 +1,6 @@
+# HUD
+* Added buff trackers for Yakuza card 9 and Doctor Bags.
+
 # Enemy Assets
 * Updated Taser Assets. 
 * Updated NPC SABR weapon asset.
@@ -7,6 +10,8 @@
 # Skills and Perk Decks
 * Gambler now grants 10 dodge, and fills your dodge meter by 100% of your dodge stat every time its healing effect procs.
 	* This should open up some interesting play styles with dodge builds that want a more supporting role. 
+* Reduced the duration on Desperado and Trigger Happy basic by 1. Aced no longer refreshes duration on bodyshots. 
+	* It felt too easy to maintain these. 
 
 # Weapons and Equipment
 * Added support for the Jiu Feng Smuggler Pack.
@@ -22,3 +27,5 @@
 
 # Bug Fixes
 * Fixed Grenade Cases giving fake Dynamite.
+* Fixed Inspire Basic's morale buff not granting reload speed. 
+* Fixed a crash involving projectilebase. 
