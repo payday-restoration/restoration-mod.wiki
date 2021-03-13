@@ -5,6 +5,11 @@
 # HUD
 * Added buff trackers for Yakuza card 9 and Doctor Bags.
 
+# Localization
+* Added Chinese localization. 
+	* Still a WIP. Courtesy of LR_Daring.
+* Updated Russian localization. 
+
 # Enemy Assets
 * Updated Taser Assets. 
 * Updated NPC SABR weapon asset.
