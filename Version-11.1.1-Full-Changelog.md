@@ -4,6 +4,10 @@
 * Updated LAPD enemy assets.
 * Updated Federales assets. 
 
+# Skills and Perk Decks
+* Gambler now grants 10 dodge, and fills your dodge meter by 100% of your dodge stat every time its healing effect procs.
+	* This should open up some interesting play styles with dodge builds that want a more supporting position. 
+
 # Weapons and Equipment
 * Added support for the Jiu Feng Smuggler Pack.
 	* Mosconi Tactical Shotgun set to a 120 damage shotgun.
@@ -11,3 +15,6 @@
 	* Crosskill Chunky set to a 90 damage secondary pistol.
 	* Removed the Akimbo weapons included with this pack. 
 		* They unfortunately didn't meet our standard of quality for how weapons behaved and looked. 
+* Buckshot range penalty increased to 35%, pellets reduced to 5.
+	* It still felt a bit too powerful. Should bring it in line. 
+* Increased stability on the MP40 by 4. 
