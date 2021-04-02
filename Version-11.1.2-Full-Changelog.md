@@ -15,7 +15,11 @@
 	* Makes basic less of a dead skill, and provides another means of working around the inefficiency of Akimbo weapons at range by just having more boolet.
 
 # Weapons and Equipment
-* Implemented falloff on all player weapons. 
+* Implemented falloff on all player weapons similar to how it is calculated for player Shotguns. 
+* Added Range as a displayed stat on the weapon info screen.  
+* Added Ammo Pickup as a displayed stat on the weapon info screen. 
+* Removed Threat as a displayed stat on the weapon info screen. 
+	* Seemed unnecessary and just a waste of screen space. Most players will probably assume that non-silenced weapons will be more effective at suppressing enemies. 
 
 # Bug Fixes
 * Fixed more "Filepath not found" errors appearing in the BLT log. 
