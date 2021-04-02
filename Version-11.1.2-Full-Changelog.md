@@ -17,6 +17,9 @@
 
 # Weapons and Equipment
 * Implemented falloff on all player weapons similar to how it is calculated for player Shotguns. 
+	* Specific weapon categories have different effective range multipliers:
+		* Pistols and SMGs (Both single and akimbo) have a 20% penalty to range, but also offer a 10% increase in ammo pickup to compensate.
+		* Sniper Rifles offer a 25% increase in range, emphasizing their role in long range roles. 
 * Added Range as a displayed stat on the weapon info screen.  
 * Added Ammo Pickup as a displayed stat on the weapon info screen. 
 * Removed Threat as a displayed stat on the weapon info screen. 
