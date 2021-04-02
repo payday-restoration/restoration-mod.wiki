@@ -1,6 +1,15 @@
 # General
 * Updated for the Dragon Pack and April Fools' Day updates. 
 
+# Difficulty Tweaks
+* Lowered Sniper health by half. 
+	* This was done to make them about the same durability when accounting for the new falloff system.
+* Removed legday from Shotgunners on Death Sentence. 
+	* It proved to be a bit much and just lead to armies of City SWATs bumrushing the player.
+* Shotgunners are no longer guaranteed to spawn in Rifle squads on DW. 
+	* This was done mainly to allow a more gradual increase in squad firepower from Mayhem>DW>DS. They still have a very high chance of spawning, however.
+* Tweaked the weight on Loot Bags to be a more gradual increase between weight tiers. Also removed redundant weight tiers that only added even more confusion as to how heavy a bag is.
+
 # Enemy Assets
 * Updated Enemy assets. 
 * Updated US Grenadier assets. 
