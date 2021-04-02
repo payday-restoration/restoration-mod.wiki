@@ -13,6 +13,7 @@
 * Desperado accuracy buff per stack reduced to 8% from 10%, now grants range proportional to accuracy buff.
 * Akimbo basic now increases stability by 16, from 8. Aced no longer increases stability. Now also increases ammo pickup.
 	* Makes basic less of a dead skill, and provides another means of working around the inefficiency of Akimbo weapons at range by just having more boolet.
+* Walk in Closet's ammo pickup increase has been made baseline. 
 
 # Weapons and Equipment
 * Implemented falloff on all player weapons similar to how it is calculated for player Shotguns. 
