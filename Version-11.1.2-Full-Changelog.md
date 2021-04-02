@@ -10,6 +10,9 @@
 * Pigeon Shooter basic now increases movement speed by 60% while in steelsight. Aced now grants 30% increased range and accuracy while in steelsight.
 * Rifleman aced now also increases range by 30% while in steelsight.
 	* Allows rifles to secure their role as the easiest weapon to get range on.
+* Desperado accuracy buff per stack reduced to 8% from 10%, now grants range proportional to accuracy buff.
+* Akimbo basic now increases stability by 16, from 8. Aced no longer increases stability. Now also increases ammo pickup.
+	* Makes basic less of a dead skill, and provides another means of working around the inefficiency of Akimbo weapons at range by just having more boolet.
 
 # Weapons and Equipment
 * Implemented falloff on all player weapons. 
