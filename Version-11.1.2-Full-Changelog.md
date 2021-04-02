@@ -10,6 +10,12 @@
 	* This was done mainly to allow a more gradual increase in squad firepower from Mayhem>DW>DS. They still have a very high chance of spawning, however.
 * Tweaked the weight on Loot Bags to be a more gradual increase between weight tiers. Also removed redundant weight tiers that only added even more confusion as to how heavy a bag is.
 
+# Heists
+* Disabled PONR timer on FWB if you are not playing a Pro Job.
+
+# Localization
+* Updated Russian Locale. 
+
 # Enemy Assets
 * Updated Enemy assets. 
 * Updated US Grenadier assets. 
