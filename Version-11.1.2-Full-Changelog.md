@@ -12,6 +12,11 @@
 
 # Heists
 * Disabled PONR timer on FWB if you are not playing a Pro Job.
+* Implemented a few fixes courtesy of RedFlame for Framing Frame Day 3. 
+	* Fixed Bain playing incorrect lines regarding the vault. 
+	* Fixed an instance where you could restart the computer hack in loud even if power is off.
+	* Fixed oddities with cops spawning on the Vantage point balcony. 
+	* Improved navigation links for both enemies and player bots. 
 
 # Localization
 * Updated Russian Locale. 
