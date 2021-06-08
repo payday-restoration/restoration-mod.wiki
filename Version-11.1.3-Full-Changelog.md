@@ -16,6 +16,11 @@
 # Skills and Perks
 * Piercing crew ability shield stagger chance doubled.
 
+# Heists
+* Dragon Heist
+	* Faction set to LAPD.
+	* Added a PONR timer on Pro Jobs.
+
 # Enemy Assets
 * Updated Sniper, Taser, and Medic assets for the Federales faction. 
 * Updated Taser and Shield assets for the NYPD faction.
@@ -31,5 +36,7 @@
 * Fixed a potential softlock on Framing Frame 3.
 * Fixed free buckshot not having an ammo pickup penalty.
 * Fixed LAPD FBI Elites not properly being replaced by Bravos during a PONR on Pro Jobs. 
+* Fixed LAPD FBI Elites having incorrect voices prefixes. 
 * Fixed a crash where LAPD would try to spawn the incorrect faction. 
 * Fixed GenSec snipers not being highlighted when marked. 
+* Fixed Triads not having death lines. 
