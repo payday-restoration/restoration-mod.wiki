@@ -3,6 +3,7 @@
 	* Removed 'Charge' behavior. They should now be less likely to charge in a suicidal manner into the players.
 	* Added 'hit and run' and 'elite ranged fire' behavior, this allows them to move in to attack at range for a duration then pull back allowing the player to counter-attack them. 
 * Removed Ranged Fire behaviors from Heavy SWATs on all difficulties. They'll now attempt to engage the player at closer ranges which better suits their roles as a heavier unit. 
+	* Summers crew (especially Doc) should now be much less likely to get stuck. 
 
 # Weapons and Equipment
 * Updated for the Jiu Feng Smuggler Pack 2
