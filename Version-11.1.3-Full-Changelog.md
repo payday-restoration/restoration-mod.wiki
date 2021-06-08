@@ -16,6 +16,12 @@
 # Skills and Perks
 * Piercing crew ability shield stagger chance doubled.
 
+# Enemy Assets
+* Updated Sniper, Taser, and Medic assets for the Federales faction. 
+* Updated Taser and Shield assets for the NYPD faction.
+	* Additionally, added gore for special kill animations on the NYPD Taser. 
+* Updated assets for FBI Ready Teams (FBI units on Hoxton Revenge).
+
 # Bug Fixes
 * The firing animation of the Repeater 1874 is now properly synced to the rate of fire.
 * Fixed Sniper Rifles not penetrating body armor.
