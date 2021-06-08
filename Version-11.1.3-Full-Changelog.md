@@ -1,3 +1,9 @@
+# Difficulty Tweaks
+* Overhauled the AI behavior for Captain Summers and his crew.
+	* Removed 'Charge' behavior. They should now be less likely to charge in a suicidal manner into the players.
+	* Added 'hit and run' and 'elite ranged fire' behavior, this allows them to move in to attack at range for a duration then pull back allowing the player to counter-attack them. 
+* Removed Ranged Fire behaviors from Heavy SWATs on all difficulties. They'll now attempt to engage the player at closer ranges which better suits their roles as a heavier unit. 
+
 # Weapons and Equipment
 * Updated for the Jiu Feng Smuggler Pack 2
 	* Káng Arms X1 Sniper Rifle: A fast firing but comparatively inaccurate light sniper rifle.
@@ -17,3 +23,6 @@
 	* New: shield(0.5x)->some other enemy(0.5x)->shield(0.25x)->some other enemy(0.25).
 * Fixed a potential softlock on Framing Frame 3.
 * Fixed free buckshot not having an ammo pickup penalty.
+* Fixed LAPD FBI Elites not properly being replaced by Bravos during a PONR on Pro Jobs. 
+* Fixed a crash where LAPD would try to spawn the incorrect faction. 
+* Fixed GenSec snipers not being highlighted when marked. 
