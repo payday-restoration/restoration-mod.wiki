@@ -4,6 +4,10 @@
 	* Added 'hit and run' and 'elite ranged fire' behavior, this allows them to move in to attack at range for a duration then pull back allowing the player to counter-attack them. 
 * Removed Ranged Fire behaviors from Heavy SWATs on all difficulties. They'll now attempt to engage the player at closer ranges which better suits their roles as a heavier unit. 
 	* Summers crew (especially Doc) should now be much less likely to get stuck. 
+* Mayhem will now introduce _all_ GenSec units as the heist progresses and FBI units slowly fade out completely.
+	* Before, only light GenSec SWATs would spawn near the end. This should help give a feeling of escalation.
+* Lowered Sniper health to 20 (from 30).
+	* They felt a bit tanky still, making lower damage/low range guns difficult to use against them. This should feel better when accounting for spawns that are significantly far away from the play area such as Goat Simulator. 
 
 # Weapons and Equipment
 * Updated for the Jiu Feng Smuggler Pack 2
