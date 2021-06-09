@@ -8,6 +8,8 @@
 	* Before, only light GenSec SWATs would spawn near the end. This should help give a feeling of escalation.
 * Lowered Sniper health to 20 (from 30).
 	* They felt a bit tanky still, making lower damage/low range guns difficult to use against them. This should feel better when accounting for spawns that are significantly far away from the play area such as Goat Simulator. 
+* Increased the diff increase when killing a civilian to 0.1 (from 0.05).
+	* This means that killing a civilian is much more punishing and can make the heist substantially harder at a faster pace if you keep doing it. 
 
 # Weapons and Equipment
 * Updated for the Jiu Feng Smuggler Pack 2
