@@ -16,6 +16,10 @@ it.
 * HVH now spawns with a single Titandozer on Mayhem and Deathwish.
 * Winters now has slowing bullets similar to HVH to make it substantially harder to try and flank him on higher difficulties with a direct approach. He also spawns with four Titan Snipers on DS.
 * Captain Spring now spawns with Benelli Dozers on Mayhem and Deathwish (instead of Titan dozers). He now also spawns with Titan Tasers on DS.
+* Major overhaul to the way player damage is handled:
+	* Friendly fire can no longer be *easily* used to proc many perk deck effects (IE: Kingpin, Stoic, Ex-Pres, SB ace, Rogue).
+	* Deflection now applies in bleedout.
+	* Fall damage now scales linearly using % armor then % health + slow.
 
 # Weapons and Equipment
 * Updated for the Jiu Feng Smuggler Pack 2
