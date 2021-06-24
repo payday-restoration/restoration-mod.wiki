@@ -42,7 +42,6 @@ it.
 * Ukrainian Prisoner Heist
 	* Faction set to LAPD.
 	* Added a PONR timer on Pro Jobs.
-	* Added a PONR timer on Pro Jobs.
 
 # Enemy Assets
 * Updated Sniper, Taser, Dozer, and Medic assets for the Federales faction. 
