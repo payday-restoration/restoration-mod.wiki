@@ -46,6 +46,7 @@ it.
 	* Additionally, added gore for special kill animations on the NYPD Taser. 
 * Updated assets for FBI Ready Teams (FBI units on Hoxton Revenge).
 * Updated assets for enemy Shotgun models. 
+* Updated assets for enemy UMP models. 
 
 # Bug Fixes
 * The firing animation of the Repeater 1874 is now properly synced to the rate of fire.
