@@ -27,9 +27,9 @@ it.
 
 # Skills and Perks
 * Piercing crew ability shield stagger chance doubled.
-* Stoic: 
-		* Heal increased to 300% of DOT, from 250%.
-		* Deflection is no longer disabled.
+* Stoic 
+	* Heal increased to 300% of DOT, from 250%.
+	* Deflection is no longer disabled.
 
 # Holdout
 * Renamed Skirmish back to Holdout. Removed unused content.
