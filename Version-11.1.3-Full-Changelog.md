@@ -27,6 +27,7 @@ it.
 
 # Skills and Perks
 * Piercing crew ability shield stagger chance doubled.
+* Perk Deck Descriptions now summarizes all the collected benefits of a full perk deck. This should make it easier to understand what a perk deck does without needing to look at each individual card. 
 * Stoic 
 	* Heal increased to 300% of DOT, from 250%.
 	* Deflection is no longer disabled.
