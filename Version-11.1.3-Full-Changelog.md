@@ -9,7 +9,13 @@
 * Lowered Sniper health to 20 (from 30).
 	* They felt a bit tanky still, making lower damage/low range guns difficult to use against them. This should feel better when accounting for spawns that are significantly far away from the play area such as Goat Simulator. 
 * Increased the diff increase when killing a civilian to 0.1 (from 0.05).
-	* This means that killing a civilian is much more punishing and can make the heist substantially harder at a faster pace if you keep doing it. 
+	* This means that killing a civilian is much more punishing and can make the heist substantially harder at a faster pace if you keep doing 
+it. 
+* Lowered the damage of Autumn's SMG to 25 base (from 35). 
+	* This reduces his direct combat ability to further emphasize his main role in indirectly sabotaging the player.
+* HVH now spawns with a single Titandozer on Mayhem and Deathwish.
+* Winters now has slowing bullets similar to HVH to make it substantially harder to try and flank him on higher difficulties with a direct approach. He also spawns with four Titan Snipers on DS.
+* Captain Spring now spawns with Benelli Dozers on Mayhem and Deathwish (instead of Titan dozers). He now also spawns with Titan Tasers on DS.
 
 # Weapons and Equipment
 * Updated for the Jiu Feng Smuggler Pack 2
@@ -22,9 +28,16 @@
 # Skills and Perks
 * Piercing crew ability shield stagger chance doubled.
 
+# Holdout
+* Renamed Skirmish back to Holdout. Removed unused content.
+
 # Heists
 * Dragon Heist
 	* Faction set to LAPD.
+	* Added a PONR timer on Pro Jobs.
+* Ukrainian Prisoner Heist
+	* Faction set to LAPD.
+	* Added a PONR timer on Pro Jobs.
 	* Added a PONR timer on Pro Jobs.
 
 # Enemy Assets
@@ -32,6 +45,7 @@
 * Updated Taser and Shield assets for the NYPD faction.
 	* Additionally, added gore for special kill animations on the NYPD Taser. 
 * Updated assets for FBI Ready Teams (FBI units on Hoxton Revenge).
+* Updated assets for enemy Shotgun models. 
 
 # Bug Fixes
 * The firing animation of the Repeater 1874 is now properly synced to the rate of fire.
@@ -46,3 +60,5 @@
 * Fixed a crash where LAPD would try to spawn the incorrect faction. 
 * Fixed GenSec snipers not being highlighted when marked. 
 * Fixed Triads not having death lines. 
+* Fixed a crash when using Dragon's Breath. 
+* Fixed the Judge not having DoT when using Dragon's Breath. 
