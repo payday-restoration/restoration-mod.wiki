@@ -66,3 +66,4 @@ it.
 * Fixed Triads not having death lines. 
 * Fixed a crash when using Dragon's Breath. 
 * Fixed the Judge not having DoT when using Dragon's Breath. 
+* Fixed iron sights being incorrect on a few sniper rifles.
