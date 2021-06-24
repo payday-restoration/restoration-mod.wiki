@@ -44,9 +44,10 @@ it.
 	* Added a PONR timer on Pro Jobs.
 
 # Enemy Assets
-* Updated Sniper, Taser, and Medic assets for the Federales faction. 
+* Updated Sniper, Taser, Dozer, and Medic assets for the Federales faction. 
 * Updated Taser and Shield assets for the NYPD faction.
 	* Additionally, added gore for special kill animations on the NYPD Taser. 
+* Updated assets for OMNIA Dozers for the Murkywater faction. 
 * Updated assets for FBI Ready Teams (FBI units on Hoxton Revenge).
 * Updated assets for enemy Shotgun models. 
 * Updated assets for enemy UMP models. 
