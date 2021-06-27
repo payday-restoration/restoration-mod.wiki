@@ -28,6 +28,15 @@ it.
 	* Ketchnov Byk-1 Assault Rifle: A Little Friend sidegrade with additional concealment but reduced handling.
 	* X1-ZAPper electric grenade: An electric grenade that deals half the damage of its explosive cousins, but tases enemies in the radius.
 		* Its usage of electric rather than explosive damage makes it surprisingly effective against Titan Shields.
+* Locked the Bernetti Auto to Burst/Semi only, increased stability by 8 to compensate.
+* Added the Bernetti OVERKILL kit that reduces stability and replaces burst with Auto mode to the Bernetti Auto.
+* Added the AMR-16B3 kit that trades autofire mode for burst and increases ROF by 200.
+* Moved the Deagle to the Primary slot. Disabled the Akimbo Deagles.
+* Moved the Famas to the secondary slot.
+* Moved the C96 to the Primary slot.
+* Moved the Jackal to the Primary slot.
+* Moved the Bizon to the Primary slot.
+* Moved the Hornet .300 (From VMP2) to the secondary slot.
 
 # Skills and Perks
 * Piercing crew ability shield stagger chance doubled.
