@@ -71,5 +71,5 @@ it.
 * Fixed a crash when using Dragon's Breath. 
 * Fixed the Judge not having DoT when using Dragon's Breath. 
 * Fixed iron sights being incorrect on a few sniper rifles.
-* Fixed Ex-Presidents healing now accounting for healing reduction effects from abilities like Frenzy.
+* Fixed Ex-Presidents healing not accounting for healing reduction effects from abilities like Frenzy.
 	* Vanilla issue, but definitely should be fixed regardless. 
