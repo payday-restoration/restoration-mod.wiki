@@ -44,6 +44,7 @@ it.
 * Stoic 
 	* Heal increased to 300% of DOT, from 250%.
 	* Deflection is no longer disabled.
+	* Now calculates damage->dot after all damage reduction effects.
 
 # Holdout
 * Renamed Skirmish back to Holdout. Removed unused content.
