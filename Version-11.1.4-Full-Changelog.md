@@ -7,6 +7,8 @@
 # Heists
 * Made tweaks to the 8th Anniversary event for Payday 2, removed the requirements to get the statues on Firestarter, Rats, and Watchdogs.
 	* It was impossible to get these because of the level edits Restoration Mod does, and it seemed silly to edit those heists for an event that will likely be removed by next week. 
+* Added the Old Safehouse to the tutorial heists menu.
+	* It was sad to see it get removed, and it did offer a decent introduction to basic mechanics so we felt it'd be fitting to keep access to it in the Tutorial section on the Crime.net menu. This also allows players to access the level 100 case Restoration offers. 
 
 # Difficulty Tweaks
 * Titandozers now use Railguns. They function similar to Sniper enemies where they 'lock on' to the player for a few moments before firing a high damage shot. 
