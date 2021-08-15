@@ -5,6 +5,8 @@
 # Difficulty Tweaks
 * Titandozers now use Railguns. They function similar to Sniper enemies where they 'lock on' to the player for a few moments before firing a high damage shot. 
 	* This was done to allow Titandozers to fill a more unique role compared to Skulldozers.
+* Enemies killed by bots will now have their chance to drop ammo based on how much damage they received from a player. 
+	* This should make it less likely to have all the effort from a player be wasted for an ammo drop if a player gets a kill stolen from a bot at the last second. 
 
 # Bug Fixes
 * Fixed the Headless Dozer Sword causing infinite loading screens due to unloaded assets.
