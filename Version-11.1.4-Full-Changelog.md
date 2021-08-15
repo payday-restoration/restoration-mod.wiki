@@ -1,6 +1,8 @@
 # Visuals and Audio
 * Removed cube map post processing tweaks.
 	* This generally made a lot of heists look way too shiny and offered very little visual improvements. 
+* Increased the volume on Veteran Cop voicelines.
+	* He was a little too quiet. 
 
 # Difficulty Tweaks
 * Titandozers now use Railguns. They function similar to Sniper enemies where they 'lock on' to the player for a few moments before firing a high damage shot. 
