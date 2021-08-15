@@ -18,6 +18,8 @@
 	* This was done to allow Titandozers to fill a more unique role compared to Skulldozers.
 * Enemies killed by bots will now have their chance to drop ammo based on how much damage they received from a player. 
 	* This should make it less likely to have all the effort from a player be wasted for an ammo drop if a player gets a kill stolen from a bot at the last second. 
+* Enemies that throw grenades now throw them better, they'll now adjust for strength based on how far away the target is from them. They also now have a minimum range from which they'll try to throw a grenade. 
+	* Should help stop the weird moments enemies either over shoot a throw or short arm a grenade. 
 
 # Bug Fixes
 * Fixed the Headless Dozer Sword causing infinite loading screens due to unloaded assets.
