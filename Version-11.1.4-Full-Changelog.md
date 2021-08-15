@@ -4,6 +4,10 @@
 * Increased the volume on Veteran Cop voicelines.
 	* He was a little too quiet. 
 
+# Heists
+* Made tweaks to the 8th Anniversary event for Payday 2, removed the requirements to get the statues on Firestarter, Rats, and Watchdogs.
+	* It was impossible to get these because of the level edits Restoration Mod does, and it seemed silly to edit those heists for an event that will likely be removed by next week. 
+
 # Difficulty Tweaks
 * Titandozers now use Railguns. They function similar to Sniper enemies where they 'lock on' to the player for a few moments before firing a high damage shot. 
 	* This was done to allow Titandozers to fill a more unique role compared to Skulldozers.
