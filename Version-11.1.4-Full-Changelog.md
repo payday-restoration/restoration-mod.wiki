@@ -10,6 +10,9 @@
 * Added the Old Safehouse to the tutorial heists menu.
 	* It was sad to see it get removed, and it did offer a decent introduction to basic mechanics so we felt it'd be fitting to keep access to it in the Tutorial section on the Crime.net menu. This also allows players to access the level 100 case Restoration offers. 
 
+# Weapons and Equipment
+* Added stats to the Cash Blaster. It's simply a reskinned MA-17 flamethrower that shoots money instead. 
+
 # Difficulty Tweaks
 * Titandozers now use Railguns. They function similar to Sniper enemies where they 'lock on' to the player for a few moments before firing a high damage shot. 
 	* This was done to allow Titandozers to fill a more unique role compared to Skulldozers.
