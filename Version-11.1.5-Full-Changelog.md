@@ -7,3 +7,5 @@
 # Bug Fixes
 * Fixed an issue with Russian localization. 
 * Fixed errors filling up the BLT log.
+* (Potentially) Fixed a crash when entering the weapons menu. 
+* Fixed a few enemies missing the 'visor smash' sfx. 
