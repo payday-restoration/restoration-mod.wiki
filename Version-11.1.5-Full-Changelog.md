@@ -1,3 +1,6 @@
+# General
+* Updated Chinese Localization. 
+
 # Weapons and Equipment
 * Removed stats for the Cash Blaster (For now....).
 * Slightly increased the Breaker 12G's reload time. 
