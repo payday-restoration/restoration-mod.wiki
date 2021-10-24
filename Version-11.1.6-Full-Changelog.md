@@ -28,3 +28,6 @@
 * Fixed FBI SWATs not properly replacing LAPD SWATs during PONRs on Pro Jobs.
 * Fixed LAPD SWATs not having proper Voicelines.
 * Fixed a locale error in Gambler's fifth ability.
+* Fixed real ammo causing total ammo on coop partners to be displayed incorrectly.
+* Fixed a crash related to the Biker Dozer on biker heist. 
+* Fixed incorrect units spawning with Titandozers on higher difficulties. 
