@@ -9,6 +9,10 @@
 * Fixed charms not appearing for the SABR, Phoenix .500, and Anubis .45
 * Added a new custom animation set to the Pounder Nailgun to better reflect how it functions in Restoration Mod.
 
+# Heists
+* Disabled the Diamond Heist Edit.
+	* It has a few issues that need to be worked on. 
+
 # Bug Fixes
 * (Potentially) fixed an occasional crash when opening the inventory. 
 * Fixed the Commando 101 having incorrect falloff. 
@@ -23,3 +27,4 @@
 * Fixed the Christmas version of Hoxton Breakout Day 1 not having reduced spawn caps.
 * Fixed FBI SWATs not properly replacing LAPD SWATs during PONRs on Pro Jobs.
 * Fixed LAPD SWATs not having proper Voicelines.
+* Fixed a locale error in Gambler's fifth ability.
