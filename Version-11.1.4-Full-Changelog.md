@@ -27,7 +27,3 @@
 * Fixed a bug where some weapons would be level locked when they shouldn't be. 
 * Fixed the Buzzer not stunning enemies even when fully charged.
 * Fixed enemies with Buzzers not correctly stunning the player. 
-* Fixed Captain Spring not being able to spawn on the Xmas Version of Hoxton Breakout Day 2.
-* Fixed the Christmas version of Hoxton Breakout Day 1 not having reduced spawn caps.
-* Fixed FBI SWATs not properly replacing LAPD SWATs during PONRs on Pro Jobs.
-* Fixed LAPD SWATs not having proper Voicelines.
