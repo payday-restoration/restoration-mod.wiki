@@ -19,3 +19,7 @@
 * Fixed slightly desynced SABR reload.
 * Fixed Stun Resistance not functioning correctly. 
 * Fixed the cooldown on enemies that use smoke grenades when dodging not functioning correctly. 
+* Fixed Captain Spring not being able to spawn on the Xmas Version of Hoxton Breakout Day 2.
+* Fixed the Christmas version of Hoxton Breakout Day 1 not having reduced spawn caps.
+* Fixed FBI SWATs not properly replacing LAPD SWATs during PONRs on Pro Jobs.
+* Fixed LAPD SWATs not having proper Voicelines.
