@@ -31,3 +31,6 @@
 * Fixed real ammo causing total ammo on coop partners to be displayed incorrectly.
 * Fixed a crash related to the Biker Dozer on biker heist. 
 * Fixed incorrect units spawning with Titandozers on higher difficulties. 
+* Fixed damage grace occasionally not working correctly. 
+* Fixed Bain's 'civ kill' lines not working correctly. 
+* Fixed an infinite loading screen related to the Headless Bulldozer's sword. 
