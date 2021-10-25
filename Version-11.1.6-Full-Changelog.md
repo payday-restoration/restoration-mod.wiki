@@ -27,6 +27,7 @@
 * Fixed the Christmas version of Hoxton Breakout Day 1 not having reduced spawn caps.
 * Fixed FBI SWATs not properly replacing LAPD SWATs during PONRs on Pro Jobs.
 * Fixed LAPD SWATs not having proper Voicelines.
+* Fixed FTSU security guards not having proper voicelines for clients. 
 * Fixed a locale error in Gambler's fifth ability.
 * Fixed real ammo causing total ammo on coop partners to be displayed incorrectly.
 * Fixed a crash related to the Biker Dozer on biker heist. 
