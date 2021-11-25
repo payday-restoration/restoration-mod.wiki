@@ -1,5 +1,6 @@
 # Localization
 * Updated Russian Localization. 
+* Updated Chinese Localization. 
 
 # Bug Fixes
 * Fixed a crash when using throwables against enemies with armored plates.
