@@ -1,4 +1,4 @@
-# Perk Decks
+# Skills and Perks
 * Added support for the Leech perk deck. 
 
 # Bug Fixes
