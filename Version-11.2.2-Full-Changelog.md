@@ -1,5 +1,6 @@
 # Localization
 * Updated Korean Locale. 
+* Updated Chinese fonts. 
 
 # Weapons and Equipment
 * Temporarily disabled the Longbore Exclusive Weapon Set.
