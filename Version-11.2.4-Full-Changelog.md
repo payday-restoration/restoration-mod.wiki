@@ -1,6 +1,6 @@
 # Localization
-* Updated Korean Locale. 
-* Added Ukrainian Locale. 
+* Updated Korean locale. 
+* Updated Russian locale. 
 
 # Restoration HUD
 * Fixed text scaling on the Mission briefing screen.
