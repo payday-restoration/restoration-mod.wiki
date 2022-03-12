@@ -1,6 +1,8 @@
 # Localization
+* Fixed a typo in English locale for the Akimbo skill. 
 * Updated Korean locale. 
-* Updated Russian locale. 
+* Added Ukrainian Locale.
+	* В связи  с последними событиями, русская локализация мода будет заменена на украинскую, пока Украина снова не обретёт независимость. Слава Україні!
 
 # Restoration HUD
 * Fixed text scaling on the Mission briefing screen.
