@@ -1,5 +1,5 @@
 # Localization
-* Fixed a typo in English locale for the Akimbo skill. 
+* Fixed a typo in the English locale for the Akimbo skill. 
 * Updated Korean locale. 
 * Added Ukrainian Locale.
 	* Due to solidarity with our fellow Ukrainians which were attacked by the government we didn't vote for, Russian localization of the mod will be replaced with a Ukrainian one until Ukraine regains its sovereignty. Glory to Ukraine!
