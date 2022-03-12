@@ -5,5 +5,11 @@
 # Weapons and Equipment
 * Added stats to the Argos III shotgun. Moved to primary slot.
 * Added stats to the Wasp-DS. Moved to primary slot and made a Machine-Pistol that benefits from pistol skills.
+* Added stats to the Gecko M2. It's a small caliber pistol that fires tranquilizer darts that have a potent toxin that stuns and does damage over time. 
 * Removed stats besides the spread changes on the Duck Bill extension for Shotguns. 
 	* It really didn't need any gimmick besides changing spread.
+
+# Bug Fixes
+* Fixed a crash when using Pawcio's Winchester 1894 custom weapon.
+* Fixed the Valkyria having a larger mag size than intended.
+* Fixed the Eagle Heavy having a larger mag size than intended.
