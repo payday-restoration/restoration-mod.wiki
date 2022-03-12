@@ -6,6 +6,9 @@
 * Fixed text scaling on the Mission briefing screen.
 * Improved spacing on teammate revive panels on the main HUD. 
 
+# Difficulty Tweaks
+* Added a larger of variety of weaponry available to all Triad gang members and Black Cat security on all relevant heists. 
+
 # Weapons and Equipment
 * Added stats to the Argos III shotgun. Moved to primary slot.
 * Added stats to the Wasp-DS. Moved to primary slot and made a Machine-Pistol that benefits from pistol skills.
