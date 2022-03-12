@@ -1,6 +1,10 @@
 # Localization
 * Updated Korean Locale. 
-* Updated Russian Locale. 
+* Added Ukrainian Locale. 
+
+# Restoration HUD
+* Fixed text scaling on the Mission briefing screen.
+* Improved spacing on teammate revive panels on the main HUD. 
 
 # Weapons and Equipment
 * Added stats to the Argos III shotgun. Moved to primary slot.
@@ -13,3 +17,4 @@
 * Fixed a crash when using Pawcio's Winchester 1894 custom weapon.
 * Fixed the Valkyria having a larger mag size than intended.
 * Fixed the Eagle Heavy having a larger mag size than intended.
+* Fixed Mind Blown chaining off of hostages. 
