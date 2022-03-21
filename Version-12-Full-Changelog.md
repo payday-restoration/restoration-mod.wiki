@@ -8,6 +8,8 @@
 	* This should help alleviate the issue of some maps being flooded in no time.
 * Increased the head health of most common units on all difficulties. 
 	* This goes hand in hand with the other changes made, police force is primarily smaller but each unit has more survivability. 
+* Made the jump on Recon force (HRTs) size more gradual. Now the recon size is initially bigger before getting to the final size at diff 1.
+	* Less crazy spikes in difficulty are always good. 
 * Increased the presence of Reinforce units, they will now spawn more frequently to cover more areas of most heists to slow down player movement. 
 * Added more variety to Reinforce group composition.
 * Completely overhauled assault force sizes to coincide with reinforce changes.  
