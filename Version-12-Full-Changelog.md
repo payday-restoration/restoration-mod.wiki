@@ -17,6 +17,7 @@
 * Re-enabled medics giving a damage bonus when healing units on Death Sentence.
 * Increased the base health of Titan Snipers to 195 and slowed them down to be the same as other SWAT units.
 * Ernesto Sosa (in loud) will now make use of his M203 launcher against the player.
+* OMNIA LPFs can now overheal Light SWATs by 50%, and Titan enemies by 25%. 
 
 # Holdout
 * Slightly lowered Holdout assault force size to account for the average smaller map sizes.
