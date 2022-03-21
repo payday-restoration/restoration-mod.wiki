@@ -4,6 +4,8 @@
 * Updated Korean Localization. 
 
 # Difficulty Tweaks
+* Reworked the majority of AI related code to be based on forked code of Streamlined Heisting by Hoppip, as well as some additional fixes provided by Redflame. This fixes a plethora of issues and bugs that stemmed from unmaintained and outdated code. 
+	* There are *way* too many fixes and improvements this brings to the table, those familiar with old code will see a substantial improvement at first glance in game. Thanks a bunch to Hoppip and Redflame!
 * Added original (pre-Jules) spawn delay intervals on maps that it applies to (Thanks Redflame!).
 	* This should help alleviate the issue of some maps being flooded in no time.
 * Increased the head health of most common units on all difficulties. 
