@@ -4,12 +4,20 @@
 * Updated Korean Localization. 
 
 # Difficulty Tweaks
+* Added original (pre-Jules) spawn delay intervals on maps that it applies to (Thanks Redflame!).
+	* This should help alleviate the issue of some maps being flooded in no time.
+* Increased the head health of most common units on all difficulties. 
+	* This goes hand in hand with the other changes made, police force is primarily smaller but each unit has more survivability. 
 * Increased the presence of Reinforce units, they will now spawn more frequently to cover more areas of most heists to slow down player movement. 
-* Completely overhauled assault force sizes to coincide with reinforce changes. 
+* Added more variety to Reinforce group composition.
+* Completely overhauled assault force sizes to coincide with reinforce changes.  
 	* This effectively means that the majority of enemy units will be populating the map space to make moving around harder for the players, while smaller and deadlier assault units besiege them. 
 * Re-enabled medics giving a damage bonus when healing units on Death Sentence.
 * Increased the base health of Titan Snipers to 195 and slowed them down to be the same as other SWAT units.
+* Ernesto Sosa (in loud) will now make use of his M203 launcher against the player.
 
+# Holdout
+* Slightly lowered Holdout assault force size to account for the average smaller map sizes.
 
 # Bug Fixes
 * Fixed Female enemy and civilian death lines not playing correctly. 
