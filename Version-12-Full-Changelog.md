@@ -21,6 +21,11 @@
 * Ernesto Sosa (in loud) will now make use of his M203 launcher against the player.
 * OMNIA LPFs can now overheal Light SWATs by 50%, and Titan enemies by 25%. 
 
+# Weapons and Equipment
+* Lowered ECM feedback active time to 10 seconds. (From 20 seconds.)
+	* It was way too easy to maintain a 100% uptime. This should help alleviate that.
+* Added the RPK Plastic Stock to the AK Rifle, AK 7.62, and Gold AK. 
+
 # Holdout
 * Slightly lowered Holdout assault force size to account for the average smaller map sizes.
 * Benelli Dozers will now spawn with the Bravo forces on their appropriate waves with a chance to replace Green Bulldozers. 
