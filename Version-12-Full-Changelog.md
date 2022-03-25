@@ -32,4 +32,5 @@
 * Fixed/Updated the Budget Cuts mutator.
 * Fixed Extraterrestrial Heisters not working correctly.
 * Fixed some bosses being able to sprint.
-* Fixed Winters having potential clones on Holdout. 
+* Fixed Winters having potential clones on Holdout.
+* Fixed the Galil having a larger mag size than intended. 
