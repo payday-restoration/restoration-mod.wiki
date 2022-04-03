@@ -18,6 +18,9 @@
 	* This effectively means that the majority of enemy units will be populating the map space to make moving around harder for the players, while smaller and deadlier assault units besiege them. 
 * Re-enabled medics giving a damage bonus when healing units on Death Sentence.
 * Increased the base health of Titan Snipers to 195 and slowed them down to be the same as other SWAT units.
+	* They liked to run ahead of their squad often and they were too squishy. This should bring them more in line. 
+* Lowered the damage of shields significantly and slowed their damage growth with difficulty increases. 
+	* Shields being very effective in combat was too much. They're meant to be a purely support role for pushing forward, not a source of significant damage output. 
 * Ernesto Sosa (in loud) will now make use of his M203 launcher against the player.
 * OMNIA LPFs can now overheal Light SWATs by 50%, and Titan enemies by 25%. 
 
@@ -25,6 +28,8 @@
 * Lowered ECM feedback active time to 10 seconds. (From 20 seconds.)
 	* It was way too easy to maintain a 100% uptime. This should help alleviate that.
 * Added the RPK Plastic Stock to the AK Rifle, AK 7.62, and Gold AK. 
+* You no longer receive "ADS spread" instantly when pressing your ADS key. The animation now must fully finish before your spread decreases. 
+	* This will make skills that increase ADS speed much more important. 
 
 # Holdout
 * Slightly lowered Holdout assault force size to account for the average smaller map sizes.
