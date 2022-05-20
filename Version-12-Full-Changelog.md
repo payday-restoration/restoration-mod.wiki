@@ -25,6 +25,7 @@
 * OMNIA LPFs can now overheal Light SWATs by 50%, and Titan enemies by 25%. 
 * Grenadiers are now 50% resistant to poison damage, and completely immune to poison stun effects.
 * Grenadiers are now 50% resistant to fire damage. 
+* Reworked the Titan HRT to now be the OMNIA Assault Unit. In addition to his previous abilities, he now confers a damage bonus to nearby non-special enemies indicated by a green laser gadget on buffed units. 
 
 # Weapons and Equipment
 * Lowered ECM feedback active time to 10 seconds. (From 20 seconds.)
