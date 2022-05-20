@@ -23,6 +23,8 @@
 	* Shields being very effective in combat was too much. They're meant to be a purely support role for pushing forward, not a source of significant damage output. 
 * Ernesto Sosa (in loud) will now make use of his M203 launcher against the player.
 * OMNIA LPFs can now overheal Light SWATs by 50%, and Titan enemies by 25%. 
+* Grenadiers are now 50% resistant to poison damage, and completely immune to poison stun effects.
+* Grenadiers are now 50% resistant to fire damage. 
 
 # Weapons and Equipment
 * Lowered ECM feedback active time to 10 seconds. (From 20 seconds.)
