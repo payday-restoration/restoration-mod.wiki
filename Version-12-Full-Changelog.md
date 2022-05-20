@@ -3,6 +3,9 @@
 * Updated Chinese Localization. 
 * Updated Korean Localization. 
 
+# Enemy Assets
+* Added a GenSec tier to the NYPD faction. 
+
 # Difficulty Tweaks
 * Reworked the majority of AI related code to be based on forked code of Streamlined Heisting by Hoppip, as well as some additional fixes provided by Redflame. This fixes a plethora of issues and bugs that stemmed from unmaintained and outdated code. 
 	* There are *way* too many fixes and improvements this brings to the table, those familiar with old code will see a substantial improvement at first glance in game. Thanks a bunch to Hoppip and Redflame!
