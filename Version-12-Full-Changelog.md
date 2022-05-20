@@ -46,6 +46,11 @@
 * Slightly lowered Holdout assault force size to account for the average smaller map sizes.
 * Benelli Dozers will now spawn with the Bravo forces on their appropriate waves with a chance to replace Green Bulldozers. 
 
+# Soundtrack
+* Updated early heist tracks to use proper rips from game files instead of YouTube videos. 
+* Added the alt assault version of Red Marks that uses Black Yellow Mobius elements.
+* Added the Alpha version of Tick Tock.
+
 # Bug Fixes
 * Fixed Female enemy and civilian death lines not playing correctly. 
 * Fixed enemies and bots being able to take bags outside level boundaries. 
