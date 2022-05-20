@@ -43,6 +43,10 @@
 	* This will make skills that increase ADS speed much more important. 
 
 # Holdout
+* Added more Holdout maps. 
+	* Boiling Point
+	* Ovengrill Heist
+	* The Yacht Heist
 * Slightly lowered Holdout assault force size to account for the average smaller map sizes.
 * Benelli Dozers will now spawn with the Bravo forces on their appropriate waves with a chance to replace Green Bulldozers. 
 
