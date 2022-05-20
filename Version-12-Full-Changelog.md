@@ -68,3 +68,5 @@
 * Fixed Winters having potential clones on Holdout.
 * Fixed the Galil having a larger mag size than intended. 
 * Fixed the Zombie Titan HRT having the wrong weapons.
+* Fixed Elektra not having a buzzer melee as intended.
+* Fixed the UARs default vertical grip affecting stats.
