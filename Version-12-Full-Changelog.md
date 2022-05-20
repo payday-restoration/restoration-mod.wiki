@@ -67,3 +67,4 @@
 * Fixed some bosses being able to sprint.
 * Fixed Winters having potential clones on Holdout.
 * Fixed the Galil having a larger mag size than intended. 
+* Fixed the Zombie Titan HRT having the wrong weapons.
