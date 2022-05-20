@@ -32,6 +32,8 @@
 * Grenadiers are now 50% resistant to poison damage, and completely immune to poison stun effects.
 * Grenadiers are now 50% resistant to fire damage. 
 * Reworked the Titan HRT to now be the OMNIA Assault Unit. In addition to his previous abilities, he now confers a damage bonus to nearby non-special enemies indicated by a green laser gadget on buffed units. 
+* Slightly lowered the head health of the Headless Saigadozer and enabled him to sprint.
+	* What could it mean....?
 
 # Weapons and Equipment
 * Completely overhauled every weapon and weapon attachment from the ground up courtesy of DeadMansChest. Weapon tiers are now much more diverse with weaponry that feels different from one another among countless mechanic changes. 
