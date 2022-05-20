@@ -28,6 +28,8 @@
 * Reworked the Titan HRT to now be the OMNIA Assault Unit. In addition to his previous abilities, he now confers a damage bonus to nearby non-special enemies indicated by a green laser gadget on buffed units. 
 
 # Weapons and Equipment
+* Completely overhauled every weapon and weapon attachment from the ground up courtesy of DeadMansChest. Weapon tiers are now much more diverse with weaponry that feels different from one another among countless mechanic changes. 
+	* DMCWO update anyone?
 * Lowered ECM feedback active time to 10 seconds. (From 20 seconds.)
 	* It was way too easy to maintain a 100% uptime. This should help alleviate that.
 * Added the RPK Plastic Stock to the AK Rifle, AK 7.62, and Gold AK. 
