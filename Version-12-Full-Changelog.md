@@ -44,6 +44,13 @@
 * You no longer receive "ADS spread" instantly when pressing your ADS key. The animation now must fully finish before your spread decreases. 
 	* This will make skills that increase ADS speed much more important. 
 
+# Skills and Perk Decks
+* Mastermind
+	* Assault
+		* Heavy Impact
+				* Basic now gives SMGs/LMGs a passive 20% chance to knock down enemies with gunfire. This gets doubled when using a bipod.
+				* Aced now offers a 12.5% damage resistance when crouching. Increases to 50% when using a bipod.
+
 # Holdout
 * Added more Holdout maps. 
 	* Boiling Point
