@@ -77,3 +77,4 @@
 * Fixed the Zombie Titan HRT having the wrong weapons.
 * Fixed Elektra not having a buzzer melee as intended.
 * Fixed the UARs default vertical grip affecting stats.
+* Fixed Pumping Iron not properly decreasing charge time for melee weapons. 
