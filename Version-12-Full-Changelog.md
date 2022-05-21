@@ -7,6 +7,7 @@
 * Overhauled the asset loading for Restoration Mod. Assets now only load when necessary for difficulties/factions present on a map and will properly unload when appropriate. 
 	* This should help with long load times, and help prevent running out of memory in game. 
 * Added a GenSec tier to the NYPD faction. 
+* Added new security guards to the NYPD faction. 
 
 # Difficulty Tweaks
 * Reworked the majority of AI related code to be based on forked code of Streamlined Heisting by Hoppip, as well as some additional fixes provided by Redflame. This fixes a plethora of issues and bugs that stemmed from unmaintained and outdated code. 
@@ -40,7 +41,6 @@
 	* DMCWO update anyone?
 * Lowered ECM feedback active time to 10 seconds. (From 20 seconds.)
 	* It was way too easy to maintain a 100% uptime. This should help alleviate that.
-* Added the RPK Plastic Stock to the AK Rifle, AK 7.62, and Gold AK. 
 * You no longer receive "ADS spread" instantly when pressing your ADS key. The animation now must fully finish before your spread decreases. 
 	* This will make skills that increase ADS speed much more important. 
 
