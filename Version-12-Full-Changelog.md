@@ -48,8 +48,8 @@
 * Mastermind
 	* Assault
 		* Heavy Impact
-		Basic now gives SMGs/LMGs a passive 20% chance to knock down enemies with gunfire. This gets doubled when using a bipod.
-		Aced now offers a 12.5% damage resistance when crouching. Increases to 50% when using a bipod.
+		* Basic now gives SMGs/LMGs a passive 20% chance to knock down enemies with gunfire. This gets doubled when using a bipod.
+		* Aced now offers a 12.5% damage resistance when crouching. Increases to 50% when using a bipod.
 
 # Holdout
 * Added more Holdout maps. 
