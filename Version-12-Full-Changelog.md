@@ -35,6 +35,7 @@
 * Reworked the Titan HRT to now be the OMNIA Assault Unit. In addition to his previous abilities, he now confers a damage bonus to nearby non-special enemies indicated by a green laser gadget on buffed units. 
 * Slightly lowered the head health of the Headless Saigadozer and enabled him to sprint.
 	* What could it mean....?
+* Enemy snipers are now immune to knock-down effects from Heavy Impact. 
 
 # Weapons and Equipment
 * Completely overhauled every weapon and weapon attachment from the ground up courtesy of DeadMansChest. Weapon tiers are now much more diverse with weaponry that feels different from one another among countless mechanic changes. 
@@ -61,7 +62,15 @@
 		* ### Spotter (Now capstone skill)
 		* Basic has marked enemies take 25% when further than 20 meters.
 		* Aced has enemies take 35% more damage from all sources at any range.
-
+	* ## Artful Dodger
+		* ### Duck and Cover
+		* Aced now generates dodge while crouched and increases movement speed while crouched.
+		* ### Moving Target
+		* Aced now generates dodge on sprinting and zipline states.
+	* ## Silent Killer
+		* ### Cleaner (Replaces Spotter)
+		* Basic increases damage against specials by 15%.
+		* Aced Generates dodge when killing an enemy from behind and further increases damage against specials by 10%.
 
 # Holdout
 * Added more Holdout maps. 
