@@ -36,6 +36,7 @@
 * Slightly lowered the head health of the Headless Saigadozer and enabled him to sprint.
 	* What could it mean....?
 * Enemy snipers are now immune to knock-down effects from Heavy Impact. 
+* Increased Titandozer base railgun damage to 180.
 
 # Weapons and Equipment
 * Completely overhauled every weapon and weapon attachment from the ground up courtesy of DeadMansChest. Weapon tiers are now much more diverse with weaponry that feels different from one another among countless mechanic changes. 
@@ -51,6 +52,11 @@
 		* ### Heavy Impact
 		* Basic now gives SMGs/LMGs a passive 20% chance to knock down enemies with gunfire. This gets doubled when using a bipod.
 		* Aced now offers a 12.5% damage resistance when crouching. Increases to 50% when using a bipod.
+* ## Technician
+	* ## Breacher
+		* ### Silent Drilling
+		* Basic makes your drill completely silent.
+		* Aced increases drill/saw interaction by 50%.
 * ## Ghost
 	* ## Shinobi
 		* ### Alert (Replaces Cleaner)
