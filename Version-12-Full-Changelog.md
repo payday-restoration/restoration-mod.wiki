@@ -72,6 +72,9 @@
 		* Basic increases damage against specials by 15%.
 		* Aced Generates dodge when killing an enemy from behind and further increases damage against specials by 10%.
 
+# HUD
+* Updated loading screen tips to account for updates and fix inaccuracies. 
+
 # Holdout
 * Added more Holdout maps. 
 	* Boiling Point
@@ -99,3 +102,4 @@
 * Fixed Elektra not having a buzzer melee as intended.
 * Fixed the UARs default vertical grip affecting stats.
 * Fixed Pumping Iron not properly decreasing charge time for melee weapons. 
+* Fixed wave started and wave end popup showing at the same time when using Restoration HUD on Holdout. 
