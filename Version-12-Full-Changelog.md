@@ -50,6 +50,11 @@
 		* Heavy Impact
 		* Basic now gives SMGs/LMGs a passive 20% chance to knock down enemies with gunfire. This gets doubled when using a bipod.
 		* Aced now offers a 12.5% damage resistance when crouching. Increases to 50% when using a bipod.
+* Ghost
+	* Shinobi
+		* Alert (Replaces Cleaner)
+		* Basic doubles mark time of specials and guards in stealth.
+		* Aced allows marking specials and guards in stealth by aiming at them (ignores shout limit).
 
 # Holdout
 * Added more Holdout maps. 
