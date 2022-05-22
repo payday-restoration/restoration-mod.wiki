@@ -45,19 +45,22 @@
 	* This will make skills that increase ADS speed much more important. 
 
 # Skills and Perk Decks
-* Mastermind
-	* Assault
+* ## Mastermind
+	* ## Assault
 		* ### Heavy Impact
 		* Basic now gives SMGs/LMGs a passive 20% chance to knock down enemies with gunfire. This gets doubled when using a bipod.
 		* Aced now offers a 12.5% damage resistance when crouching. Increases to 50% when using a bipod.
-* Ghost
-	* Shinobi
+* ## Ghost
+	* ## Shinobi
 		* ### Alert (Replaces Cleaner)
 		* Basic doubles mark time of specials and guards in stealth.
 		* Aced allows marking specials and guards in stealth by aiming at them (ignores shout limit).
 		* ### ECM Overdrive (Replaces Nimble)
 		* Basic allows ECMs breaking through electronic locks.
 		* Aced increases feedback active time and allows pagers to be delayed by the ECM.
+		* ### Spotter (Now capstone skill)
+		* Basic has marked enemies take 25% when further than 20 meters.
+		* Aced has enemies take 35% more damage from all sources at any range.
 
 
 # Holdout
