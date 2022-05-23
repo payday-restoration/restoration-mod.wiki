@@ -58,8 +58,10 @@
 		* Basic makes your drill completely silent.
 		* Aced increases drill/saw interaction by 50%.
 	* ## Combat Engineer
-		* ## Mind Blown, moved to T4 as capstone. 
-		* ## Aggressive reload, moved to T3 as left side.  
+		* ## Mind Blown
+		* Moved to T4 as capstone. 
+		* ## Aggressive reload 
+		* Moved to T3 on the left side.  
 * ## Ghost
 	* ## Shinobi
 		* ### Alert (Replaces Cleaner)
