@@ -70,6 +70,7 @@
 	* ## Combat Engineer
 		* ## Mind Blown
 		* Moved to T4 as capstone. 
+		* Aced now removes damage falloff for headshots when using rifles set to semi-auto mode. 
 		* ## Aggressive reload 
 		* Moved to T3 on the left side.  
 * ## Ghost
