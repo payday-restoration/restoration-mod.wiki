@@ -52,6 +52,9 @@
 		* ### Heavy Impact
 		* Basic now gives SMGs/LMGs a passive 20% chance to knock down enemies with gunfire. This gets doubled when using a bipod.
 		* Aced now offers a 12.5% damage resistance when crouching. Increases to 50% when using a bipod.
+		* ### Body Expertise
+		* Basic now has SMGs and LMGs fired in full auto apply 50% of the enemy's headshot damage multiplier to their body.
+		* Aced allows all weapons fired in full auto mode to gain the bonus and increases it to 125%. 
 	* ## Controller
 		* ### Stockholm Syndrome
 		* Basic now allows nearby civs to revive you and have a chance to give you ammo.
