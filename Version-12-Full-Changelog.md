@@ -53,10 +53,13 @@
 		* Basic now gives SMGs/LMGs a passive 20% chance to knock down enemies with gunfire. This gets doubled when using a bipod.
 		* Aced now offers a 12.5% damage resistance when crouching. Increases to 50% when using a bipod.
 * ## Technician
-	* ## Breacher (replaces Hardware Expertise)
-		* ### Silent Drilling
+	* ## Breacher
+		* ### Silent Drilling (replaces Hardware Expertise)
 		* Basic makes your drill completely silent.
 		* Aced increases drill/saw interaction by 50%.
+	* ## Combat Engineer
+		* ## Mind Blown, moved to T4 as capstone. 
+		* ## Aggressive reload, moved to T3 as left side.  
 * ## Ghost
 	* ## Shinobi
 		* ### Alert (Replaces Cleaner)
