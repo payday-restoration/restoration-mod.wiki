@@ -52,6 +52,13 @@
 		* ### Heavy Impact
 		* Basic now gives SMGs/LMGs a passive 20% chance to knock down enemies with gunfire. This gets doubled when using a bipod.
 		* Aced now offers a 12.5% damage resistance when crouching. Increases to 50% when using a bipod.
+	* ## Controller
+		* ### Stockholm Syndrome
+		* Basic now allows nearby civs to revive you and have a chance to give you ammo.
+		* Aced gives you and your crew 1 DA for each hostage up to 4 times.
+	* ## Controller
+		* ### Hostage Taker
+		* Aced now prevents hostages from fleeing and now once per heist a hostage will trade themselves to get you out of custody (even during assaults).
 * ## Technician
 	* ## Breacher
 		* ### Silent Drilling (replaces Hardware Expertise)
