@@ -115,3 +115,4 @@
 * Fixed Pumping Iron not properly decreasing charge time for melee weapons. 
 * Fixed wave started and wave end popup showing at the same time when using Restoration HUD on Holdout. 
 * Fixed Ammo Efficiency Aced crash (hopefully?). 
+* Compatibility checks for Offyerrocker's Tactical Leaning and Solo Queue Pixy's Advanced Movement Standalone.
