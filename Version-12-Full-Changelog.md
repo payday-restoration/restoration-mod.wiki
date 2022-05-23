@@ -114,3 +114,4 @@
 * Fixed the UARs default vertical grip affecting stats.
 * Fixed Pumping Iron not properly decreasing charge time for melee weapons. 
 * Fixed wave started and wave end popup showing at the same time when using Restoration HUD on Holdout. 
+* Fixed Ammo Efficiency Aced crash (hopefully?). 
