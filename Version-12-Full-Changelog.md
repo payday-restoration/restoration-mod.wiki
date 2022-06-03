@@ -67,6 +67,9 @@
 		* ### Silent Drilling (replaces Hardware Expertise)
 		* Basic makes your drill completely silent.
 		* Aced increases drill/saw interaction by 50%.
+		* ### Demoman (moved to T2 left side)
+		* Basic increases shaped charge amount and speeds up trip/charge deploy time.
+		* Aced further increases shaped charge quantity and increases explosion radius of trips.
 	* ## Combat Engineer
 		* ## Mind Blown
 		* Moved to T4 as capstone. 
