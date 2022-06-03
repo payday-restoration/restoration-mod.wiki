@@ -107,7 +107,8 @@
 		* Aced Generates dodge when killing an enemy from behind and further increases damage against specials by 10%.
 
 # Heists
-* Lowered the spawn caps on Biker Day 1 and 2, and The Ukrainian Prisoner.
+* Lowered the spawn caps on Biker Day 1 and 2.
+* Lowered the spawn caps on The Ukrainian Prisoner.
 
 # HUD
 * Updated loading screen tips to account for updates and fix inaccuracies. 
