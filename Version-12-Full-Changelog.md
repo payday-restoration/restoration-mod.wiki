@@ -106,6 +106,9 @@
 		* Basic increases damage against specials by 15%.
 		* Aced Generates dodge when killing an enemy from behind and further increases damage against specials by 10%.
 
+# Heists
+* Lowered the spawn caps on Biker Day 1 and 2, and The Ukrainian Prisoner.
+
 # HUD
 * Updated loading screen tips to account for updates and fix inaccuracies. 
 
@@ -139,3 +142,4 @@
 * Fixed wave started and wave end popup showing at the same time when using Restoration HUD on Holdout. 
 * Fixed Ammo Efficiency Aced crash (hopefully?). 
 * Compatibility checks for Offyerrocker's Tactical Leaning and Solo Queue Pixy's Advanced Movement Standalone.
+* Fixed the Phoenix .500 not having Stat Modifiers.
