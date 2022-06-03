@@ -70,6 +70,15 @@
 		* ### Demoman (moved to T2 left side)
 		* Basic increases shaped charge amount and speeds up trip/charge deploy time.
 		* Aced further increases shaped charge quantity and increases explosion radius of trips.
+		* ### Fire Trap (moved to T3 left side)
+		* Basic enables trip mines exploding to leave a fire pool behind. This fire no longer deals self damage or friendly fire.
+		* Aced increases trip total and increases trip damage.
+		* ### Expert Hardware (replaces Kick Starter T3 right side)
+		* Basic gives drills a 30% chance to auto restart.
+		* Aced increases auto restart chance to 50% and drills have a 50% chance to stun cops attempting to sabotage them.
+		* ### Kick Starter moved to T4 capstone skill.
+		* Basic gives melee strikes a chance to restart drills.
+		* Aced allows you to interact with things without putting away your weapons (allowing you to still fire and do all sorts of other stuff.)
 	* ## Combat Engineer
 		* ## Mind Blown
 		* Moved to T4 as capstone. 
