@@ -32,7 +32,7 @@
 * OMNIA LPFs can now overheal Light SWATs by 50%, and Titan enemies by 25%. 
 * Grenadiers are now 50% resistant to poison damage, and completely immune to poison stun effects.
 * Grenadiers are now 50% resistant to fire damage. 
-* Reworked the Titan HRT to now be the OMNIA Assault Unit. In addition to his previous abilities, he now confers a damage bonus to nearby non-special enemies indicated by a green laser gadget on buffed units. 
+* Reworked the Titan HRT to now be the OMNIA Assault Unit. In addition to his previous abilities, he now confers a damage bonus to nearby non-special enemies indicated by a yellow laser gadget on buffed units. 
 * Slightly lowered the head health of the Headless Saigadozer and enabled him to sprint.
 	* What could it mean....?
 * Enemy snipers are now immune to knock-down effects from Heavy Impact. 
@@ -45,6 +45,10 @@
 	* It was way too easy to maintain a 100% uptime. This should help alleviate that.
 * You no longer receive "ADS spread" instantly when pressing your ADS key. The animation now must fully finish before your spread decreases. 
 	* This will make skills that increase ADS speed much more important. 
+* Added new animations for weapons with specific mods attached. (Thanks Zdann!)
+	* RPK: Potassium Mag reload
+	* IZHMA 12G, Grimm 12G: Drum Mag reloads
+	* Compact-5: Drum Mag reload, Vertical Grip animations
 
 # Skills and Perk Decks
 * ## Mastermind
