@@ -157,6 +157,10 @@
 # HUD
 * Updated loading screen tips to account for updates and fix inaccuracies. 
 
+# Crimespree
+* Changed the description on the Taser Overdrive modifier for CrimeSpree to clarify what it actually does.
+* Changed the UMP guy modifier for CrimeSpree to instead be an overall increase for squad leader chance and allow additional squad leader units in a squad. Also fixed it crashing.
+
 # Holdout
 * Added more Holdout maps. 
 	* Boiling Point
@@ -206,3 +210,4 @@
 * Fixed inaccuracies with some perk deck summaries. 
 * Fixed the Hydra mutator not working correctly. 
 * Fixed Cable Ties quantity behaving incorrectly. Your maximum amount is properly account for now when replenishing via ammo pickups and bodybag cases, and Cable Guy aced now properly increases your carried amount.
+* Fixed certain units not being markable.
