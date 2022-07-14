@@ -42,6 +42,8 @@
 * Increased Titandozer base railgun damage to 180.
 * Slightly increased damage grace across the board based on feedback received. It now caps off at 0.3 on DS.
 	* Higher difficulties ended up being ridiculously hard because it was difficult for most people to even react to damage. This should remedy that. 
+* Grenadiers can now have a chance to pre-emptively use gas grenades in place of smoke grenades when players camp for awhile in one area on DW/DS.
+
 
 # Weapons and Equipment
 * Completely overhauled every weapon and weapon attachment from the ground up courtesy of DeadMansChest. Weapon tiers are now much more diverse with weaponry that feels different from one another among countless mechanic changes. 
@@ -114,6 +116,8 @@
 		* ### Cleaner (Replaces Spotter)
 		* Basic increases damage against specials by 15%.
 		* Aced Generates dodge when killing an enemy from behind and further increases damage against specials by 10%.
+* # Hacker
+	* Lowered the active time of the Pocket ECM jammer to bring it in line with the normal ECM jammer to 10 seconds (from 12).
 
 # Heists
 * Lowered the spawn caps on Biker Day 1 and 2.
@@ -166,3 +170,5 @@
 * Fixed an oddity with chromatic aberration when playing in VR. 
 * Fixed SAWs having a dryfire sound.
 	* It's not a gun, Overkill. 
+* Fixed Stale weapon alerts in stealth.
+	* Fixes cases where a new alert with a greater radius than previous alerts may be wrongfully discarded, leading to cases like firing in the air with a saw and then sawing something discarding the much larger sawing alert.
