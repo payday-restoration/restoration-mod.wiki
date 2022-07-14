@@ -33,6 +33,8 @@
 * Increased the base health of Titan Snipers to 195 and slowed them down to be the same as other SWAT units.
 	* They liked to run ahead of their squad often and they were too squishy. This should bring them more in line. 
 * Revamped the Titan Sniper to instead be a recurring spawn event similar to the US marshal in vanilla. They now prefer to spawn alone and keep their distance, and on higher difficulties will sometimes spawn in pairs.
+* Titan Snipers are now replaced by US Marshals on Texas heists.
+* Enabled head hitboxes on Yufu Wang.
 * Lowered the damage of shields significantly and slowed their damage growth with difficulty increases. 
 	* Shields being very effective in combat was too much. They're meant to be a purely support role for pushing forward, not a source of significant damage output. 
 * Ernesto Sosa (in loud) will now make use of his M203 launcher against the player.
