@@ -138,6 +138,8 @@
 * Slightly reduced spawncaps on Boiling Point. 
 	* Lab gets crowded fast.
 * Reduced the amount of Ambush Dozers on Reservoir Dogs Day 1.
+* Added reinforce points to Mountain Master.
+* Improved navlink animations on Prison Nightmare.
 
 # HUD
 * Updated loading screen tips to account for updates and fix inaccuracies. 
