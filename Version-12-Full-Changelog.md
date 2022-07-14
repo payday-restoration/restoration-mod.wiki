@@ -9,6 +9,8 @@
 * Added a GenSec tier to the NYPD faction. 
 * Added new security guards to the NYPD faction. 
 * Added new assets for the Russian Reaper faction.
+* Updated various NPC weapons. 
+* Enemy SWAT Vans will now change on heists depending on the faction you're currently fighting. 
 
 # Difficulty Tweaks
 * Reworked the majority of AI related code to be based on forked code of Streamlined Heisting by Hoppip, as well as some additional fixes provided by Redflame. This fixes a plethora of issues and bugs that stemmed from unmaintained and outdated code. 
@@ -38,6 +40,8 @@
 	* What could it mean....?
 * Enemy snipers are now immune to knock-down effects from Heavy Impact. 
 * Increased Titandozer base railgun damage to 180.
+* Slightly increased damage grace across the board based on feedback received. It now caps off at 0.3 on DS.
+	* Higher difficulties ended up being ridiculously hard because it was difficult for most people to even react to damage. This should remedy that. 
 
 # Weapons and Equipment
 * Completely overhauled every weapon and weapon attachment from the ground up courtesy of DeadMansChest. Weapon tiers are now much more diverse with weaponry that feels different from one another among countless mechanic changes. 
@@ -130,6 +134,8 @@
 # Mutators
 * Added the Amplified Response mutator. This can be used to increase assault spawn caps.
 	* For those that want to bring that vanilla experience to Resmod. 
+* Enabled use of mutators on Safehouse Raid. 
+	* Why the hell not?
 
 # Soundtrack
 * Updated early heist tracks to use proper rips from game files instead of YouTube videos. 
@@ -156,3 +162,4 @@
 * Fixed the Phoenix .500 not having Stat Modifiers.
 * Fixed the Megaphone Cop not properly syncing to clients.
 * Fixed Hacker's Pocket ECM not correctly procing multiple times as the description implied. 
+* Fixed invisible enemies having flashlights on certain heists. 
