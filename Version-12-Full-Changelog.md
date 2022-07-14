@@ -22,6 +22,8 @@
 	* This should help alleviate the issue of some maps being flooded in no time.
 * Increased the head health of most common units on all difficulties. 
 	* This goes hand in hand with the other changes made, police force is primarily smaller but each unit has more survivability. 
+* Implemented damage resistances for NPC enemies. Certain enemies are now resistant, or weak to certain damage types from specific weapons. These are indicated by a Blue (resist) or Green (weak) hitmarker. 
+	* This was done to allow certain weapon types to be strong against certain units but not against others.
 * Overhauled NPC damage tables. Base damage was increased slightly but now damage increases are more gradual before hitting the maximum tier of enemy weapon handling. This also includes range tweaks for NPC weapons to be closer to what a player would experience with the same weapon type. 
 * Made the jump on Recon force (HRTs) size more gradual. Now the recon size is initially bigger before getting to the final size at diff 1.
 	* Less crazy spikes in difficulty are always good. 
