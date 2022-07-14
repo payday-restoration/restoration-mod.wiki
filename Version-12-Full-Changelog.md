@@ -29,6 +29,7 @@
 * Re-enabled medics giving a damage bonus when healing units on Death Sentence.
 * Increased the base health of Titan Snipers to 195 and slowed them down to be the same as other SWAT units.
 	* They liked to run ahead of their squad often and they were too squishy. This should bring them more in line. 
+* Revamped the Titan Sniper to instead be a recurring spawn event similar to the US marshal in vanilla. They now prefer to spawn alone and keep their distance, and on higher difficulties will sometimes spawn in pairs.
 * Lowered the damage of shields significantly and slowed their damage growth with difficulty increases. 
 	* Shields being very effective in combat was too much. They're meant to be a purely support role for pushing forward, not a source of significant damage output. 
 * Ernesto Sosa (in loud) will now make use of his M203 launcher against the player.
@@ -120,6 +121,15 @@
 # Perk Decks
 * ## Hacker
 	* Lowered the active time of the Pocket ECM jammer to bring it in line with the normal ECM jammer to 10 seconds (from 12).
+* ## Leech
+	* Leech no longer gives an HP increase. This is to bring it in line with other decks with powerful sustain ability.
+	* Leech Ampule cooldown increased to 40 seconds (from 30). This is a tradeoff with it lasting longer than Kingpin.
+	* Leech no longer has a cheap version of Swan Song attached. Instead, you can still use the Leech ampule while downed to temporarily revive yourself, but at the cost of adding 30 additional seconds to the cooldown for the Ampule and you no longer have a way to stay up indefinitely.
+	* Leech now requires 3 kills (from 2) to gain a segment of health back. This is to slow down its snowballing effect.
+	* Activating the Leech ampule only heals 10% of your max HP (from 40%.)
+	* Teammate healing from Leech now caps out at 2%.
+	* Leech now divides pips into 5% increments, and pips can be restored by killing 3 enemies while the ampule is active.
+
 
 # Heists
 * Lowered the spawn caps on Biker Day 1 and 2.
@@ -174,3 +184,4 @@
 	* It's not a gun, Overkill. 
 * Fixed Stale weapon alerts in stealth.
 	* Fixes cases where a new alert with a greater radius than previous alerts may be wrongfully discarded, leading to cases like firing in the air with a saw and then sawing something discarding the much larger sawing alert.
+* Fixed inaccuracies with some perk deck summaries. 
