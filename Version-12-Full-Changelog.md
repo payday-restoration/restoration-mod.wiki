@@ -127,6 +127,10 @@
 * Slightly lowered Holdout assault force size to account for the average smaller map sizes.
 * Benelli Dozers will now spawn with the Bravo forces on their appropriate waves with a chance to replace Green Bulldozers. 
 
+# Mutators
+* Added the Amplified Response mutator. This can be used to increase assault spawn caps.
+	* For those that want to bring that vanilla experience to Resmod. 
+
 # Soundtrack
 * Updated early heist tracks to use proper rips from game files instead of YouTube videos. 
 * Added the alt assault version of Red Marks that uses Black Yellow Mobius elements.
