@@ -57,7 +57,7 @@
 	* IZHMA 12G, Grimm 12G: Drum Mag reloads
 	* Compact-5: Drum Mag reload, Vertical Grip animations
 
-# Skills and Perk Decks
+# Skills
 * ## Mastermind
 	* ## Assault
 		* ### Heavy Impact
@@ -116,7 +116,9 @@
 		* ### Cleaner (Replaces Spotter)
 		* Basic increases damage against specials by 15%.
 		* Aced Generates dodge when killing an enemy from behind and further increases damage against specials by 10%.
-* # Hacker
+
+# Perk Decks
+* ## Hacker
 	* Lowered the active time of the Pocket ECM jammer to bring it in line with the normal ECM jammer to 10 seconds (from 12).
 
 # Heists
