@@ -22,8 +22,18 @@
 	* This should help alleviate the issue of some maps being flooded in no time.
 * Increased the head health of most common units on all difficulties. 
 	* This goes hand in hand with the other changes made, police force is primarily smaller but each unit has more survivability. 
-* Implemented damage resistances for NPC enemies. Certain enemies are now resistant, or weak to certain damage types from specific weapons. These are indicated by a Blue (resist) or Green (weak) hitmarker. 
-	* This was done to allow certain weapon types to be strong against certain units but not against others.
+* Implemented damage resistances for NPC enemies. Certain enemies are now resistant, or weak to certain damage types from specific weapons. This was done to allow certain weapon types to be strong against certain units but not against others. A blue hitmarker lets you know a damage type is weak against a unit, whereas green shows they're weak against it. 
+	* HRTs and other light unarmored units: neutral to most damage types but resistant against armor piercing attacks and weak to slashing damage.
+	* Light SWATs: Resistant to assault rifles, shotguns, and light pistols (so head health is the same as before), but are now weak to sniper rifles and other armor piercing weapon types.
+	* Heavy SWATs are resistant to the same damage types as light SWATs but in addition are resistant to resistant to fire and explosives. They are weak to blunt and slightly weak to PDW damage.
+	* Medics are neutral to all damage types but resistant to poison, and weak to Anti Materiel.
+	* Snipers are neutral against everything.
+	* Boss enemies are neutral to everything but weak to Anti-Materiel in addition to any resistances they had before.
+	* Dozers are neutral to everything but weak to anti-materiel.
+	* Cloakers are neutral to everything but weak to anti-materiel.
+	* Shields are neutral to everything but weak to anti-materiel, and resistant against explosions.
+	* Tasers are neutral to everything but weak to anti-materiel, and resistant against explosions and fire.
+	* Grenadiers are very resistant to Explosives, fire, and poison. Weak to anti-materiel.
 * Overhauled NPC damage tables. Base damage was increased slightly but now damage increases are more gradual before hitting the maximum tier of enemy weapon handling. This also includes range tweaks for NPC weapons to be closer to what a player would experience with the same weapon type. 
 * Made the jump on Recon force (HRTs) size more gradual. Now the recon size is initially bigger before getting to the final size at diff 1.
 	* Less crazy spikes in difficulty are always good. 
@@ -158,6 +168,7 @@
 * Reduced the amount of Ambush Dozers on Reservoir Dogs Day 1.
 * Added reinforce points to Mountain Master.
 * Improved navlink animations on Prison Nightmare.
+* Temporarily disabled White House resmod edit until navsegment issues can be resolved.
 
 # HUD
 * Updated loading screen tips to account for updates and fix inaccuracies. 
