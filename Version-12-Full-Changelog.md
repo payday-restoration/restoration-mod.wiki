@@ -8,6 +8,7 @@
 	* This should help with long load times, and help prevent running out of memory in game. 
 * Added a GenSec tier to the NYPD faction. 
 * Added new security guards to the NYPD faction. 
+* Added new assets for the Russian Reaper faction.
 
 # Difficulty Tweaks
 * Reworked the majority of AI related code to be based on forked code of Streamlined Heisting by Hoppip, as well as some additional fixes provided by Redflame. This fixes a plethora of issues and bugs that stemmed from unmaintained and outdated code. 
