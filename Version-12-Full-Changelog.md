@@ -67,6 +67,7 @@
 	* IZHMA 12G, Grimm 12G: Drum Mag reloads
 	* Compact-5: Drum Mag reload, Vertical Grip animations
 * Base cable tie quantity has been increased to 3 (from 2). And Cable Guy basic and aced now increase your carried/maximum amount to 6/9 respectively.
+* Reduced the delay for Shaped Charges going off when placed to 2 seconds (from 5.)
 
 # Skills
 * ## Mastermind
