@@ -155,3 +155,4 @@
 * Compatibility checks for Offyerrocker's Tactical Leaning and Solo Queue Pixy's Advanced Movement Standalone.
 * Fixed the Phoenix .500 not having Stat Modifiers.
 * Fixed the Megaphone Cop not properly syncing to clients.
+* Fixed Hacker's Pocket ECM not correctly procing multiple times as the description implied. 
