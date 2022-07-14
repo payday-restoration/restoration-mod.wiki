@@ -140,6 +140,7 @@
 * Fixed Extraterrestrial Heisters not working correctly.
 * Fixed some bosses being able to sprint.
 * Fixed Winters having potential clones on Holdout.
+* Fixed the HVH boss having potential clones on Holdout.
 * Fixed the Galil having a larger mag size than intended. 
 * Fixed the Zombie Titan HRT having the wrong weapons.
 * Fixed Elektra not having a buzzer melee as intended.
