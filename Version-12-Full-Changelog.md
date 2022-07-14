@@ -61,6 +61,7 @@
 	* RPK: Potassium Mag reload
 	* IZHMA 12G, Grimm 12G: Drum Mag reloads
 	* Compact-5: Drum Mag reload, Vertical Grip animations
+* Base cable tie quantity has been increased to 3 (from 2). And Cable Guy basic and aced now increase your carried/maximum amount to 6/9 respectively.
 
 # Skills
 * ## Mastermind
@@ -73,6 +74,7 @@
 		* Aced allows all weapons fired in full auto mode to gain the bonus and increases it to 125%. 
 	* ## Controller
 		* ### Stockholm Syndrome
+		* Updated the skill description for Stockholm syndrome to better explain how it works. Pickup chance is guaranteed when calling over a civilian or a joker and they will guaranteed give you an ammo box upon reviving you.
 		* Basic now allows nearby civs to revive you and have a chance to give you ammo.
 		* Aced gives you and your crew 1 DA for each hostage up to 4 times.
 	* ## Controller
@@ -195,3 +197,4 @@
 	* Fixes cases where a new alert with a greater radius than previous alerts may be wrongfully discarded, leading to cases like firing in the air with a saw and then sawing something discarding the much larger sawing alert.
 * Fixed inaccuracies with some perk deck summaries. 
 * Fixed the Hydra mutator not working correctly. 
+* Fixed Cable Ties quantity behaving incorrectly. Your maximum amount is properly account for now when replenishing via ammo pickups and bodybag cases, and Cable Guy aced now properly increases your carried amount.
