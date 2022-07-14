@@ -130,6 +130,8 @@
 		* Aced Generates dodge when killing an enemy from behind and further increases damage against specials by 10%.
 
 # Perk Decks
+* Stealth bonuses from Burglar have been split up and divided amongst various perk decks. 
+	* This was done to try and remove the concept of dedicated stealth decks, to hopefully bridge the gap between stealth and loud.
 * ## Tabula Rasa and Innatae 
 * Renamed the Blank and Wild Card perk decks to Tabula Rasa and Innatae respectively.
 	* Added extra bonuses for using these decks when completing heists.
