@@ -163,3 +163,6 @@
 * Fixed the Megaphone Cop not properly syncing to clients.
 * Fixed Hacker's Pocket ECM not correctly procing multiple times as the description implied. 
 * Fixed invisible enemies having flashlights on certain heists. 
+* Fixed an oddity with chromatic aberration when playing in VR. 
+* Fixed SAWs having a dryfire sound.
+	* It's not a gun, Overkill. 
