@@ -46,6 +46,9 @@
 * Grenadiers can now have a chance to pre-emptively use gas grenades in place of smoke grenades when players camp for awhile in one area on DW/DS.
 * PONR timers can no longer trigger during stealth.
 * UMP units are now replaced by Bravo riflemen during a PONR.
+* Tweaked Mayhem squad sizes to be the same size as DW squad caps but still maintain Overkill composition. This is done so Mayhem serves as a better stop gap for Overkill to DW.
+* Fixed a few DW squads not correctly giving a squad size increase.
+* DS no longer increases assault force size compared to DW. +1 special cap has been added to most unit types, and assault pool is still the same so assaults are overall longer. Certain DS squads have also been given a few mean modifiers....
 
 # Weapons and Equipment
 * Completely overhauled every weapon and weapon attachment from the ground up courtesy of DeadMansChest. Weapon tiers are now much more diverse with weaponry that feels different from one another among countless mechanic changes. 
@@ -191,3 +194,4 @@
 * Fixed Stale weapon alerts in stealth.
 	* Fixes cases where a new alert with a greater radius than previous alerts may be wrongfully discarded, leading to cases like firing in the air with a saw and then sawing something discarding the much larger sawing alert.
 * Fixed inaccuracies with some perk deck summaries. 
+* Fixed the Hydra mutator not working correctly. 
