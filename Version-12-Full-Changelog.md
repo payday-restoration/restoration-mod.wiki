@@ -44,7 +44,8 @@
 * Slightly increased damage grace across the board based on feedback received. It now caps off at 0.3 on DS.
 	* Higher difficulties ended up being ridiculously hard because it was difficult for most people to even react to damage. This should remedy that. 
 * Grenadiers can now have a chance to pre-emptively use gas grenades in place of smoke grenades when players camp for awhile in one area on DW/DS.
-
+* PONR timers can no longer trigger during stealth.
+* UMP units are now replaced by Bravo riflemen during a PONR.
 
 # Weapons and Equipment
 * Completely overhauled every weapon and weapon attachment from the ground up courtesy of DeadMansChest. Weapon tiers are now much more diverse with weaponry that feels different from one another among countless mechanic changes. 
@@ -130,10 +131,13 @@
 	* Teammate healing from Leech now caps out at 2%.
 	* Leech now divides pips into 5% increments, and pips can be restored by killing 3 enemies while the ampule is active.
 
-
 # Heists
 * Lowered the spawn caps on Biker Day 1 and 2.
 * Lowered the spawn caps on The Ukrainian Prisoner.
+* Reverted Border Crystals to use Murkywater enemies.
+* Slightly reduced spawncaps on Boiling Point. 
+	* Lab gets crowded fast.
+* Reduced the amount of Ambush Dozers on Reservoir Dogs Day 1.
 
 # HUD
 * Updated loading screen tips to account for updates and fix inaccuracies. 
