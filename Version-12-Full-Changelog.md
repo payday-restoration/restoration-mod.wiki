@@ -3,6 +3,9 @@
 * Updated Chinese Localization. 
 * Updated Korean Localization. 
 
+# General Improvements
+* Added the ability to reset perk decks.
+
 # Enemy Assets
 * Overhauled the asset loading for Restoration Mod. Assets now only load when necessary for difficulties/factions present on a map and will properly unload when appropriate. 
 	* This should help with long load times, and help prevent running out of memory in game. 
@@ -125,6 +128,9 @@
 		* Aced Generates dodge when killing an enemy from behind and further increases damage against specials by 10%.
 
 # Perk Decks
+* ## Tabula Rasa and Innatae 
+* Renamed the Blank and Wild Card perk decks to Tabula Rasa and Innatae respectively.
+	* Added extra bonuses for using these decks when completing heists.
 * ## Hacker
 	* Lowered the active time of the Pocket ECM jammer to bring it in line with the normal ECM jammer to 10 seconds (from 12).
 * ## Leech
