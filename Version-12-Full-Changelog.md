@@ -88,8 +88,8 @@
 		* Basic now gives SMGs/LMGs a passive 20% chance to knock down enemies with gunfire. This gets doubled when using a bipod.
 		* Aced now offers a 12.5% damage resistance when crouching. Increases to 50% when using a bipod.
 		* ### Body Expertise
-		* Basic now has SMGs and LMGs fired in full auto apply 50% of the enemy's headshot damage multiplier to their body.
-		* Aced allows all weapons fired in full auto mode to gain the bonus and increases it to 125%. 
+		* Basic now has SMGs and LMGs fired in full auto apply 30% of the enemy's headshot damage multiplier to their body.
+		* Aced allows all weapons fired in full auto mode to gain the bonus and increases it to 60%. 
 	* ## Controller
 		* ### Stockholm Syndrome
 		* Updated the skill description for Stockholm syndrome to better explain how it works. Pickup chance is guaranteed when calling over a civilian or a joker and they will guaranteed give you an ammo box upon reviving you.
