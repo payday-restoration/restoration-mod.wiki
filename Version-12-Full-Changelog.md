@@ -46,8 +46,8 @@
 	* What could it mean....?
 * Enemy snipers are now immune to knock-down effects from Heavy Impact. 
 * Increased Titandozer base railgun damage to 180.
-* Slightly increased damage grace across the board based on feedback received. It now caps off at 0.3 on DS.
-	* Higher difficulties ended up being ridiculously hard because it was difficult for most people to even react to damage. This should remedy that. 
+* Slightly lowered damage grace across the board. It now caps off at 0.15 on Death Sentence.
+	* Channeling 145+ energy. 
 * Grenadiers can now have a chance to pre-emptively use gas grenades in place of smoke grenades when players camp for awhile in one area on DW/DS.
 * PONR timers can no longer trigger during stealth.
 * UMP units are now replaced by Bravo riflemen during a PONR.
