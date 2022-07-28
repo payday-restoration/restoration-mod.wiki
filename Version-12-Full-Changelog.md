@@ -22,7 +22,6 @@
 	* This should help alleviate the issue of some maps being flooded in no time.
 * Increased the head health of most common units on all difficulties. 
 	* This goes hand in hand with the other changes made, police force is primarily smaller but each unit has more survivability. 
-* Implemented damage resistances for NPC enemies. Certain enemies are now resistant, or weak to certain damage types from specific weapons. This was done to allow certain weapon types to be strong against certain units but not against others. A blue hitmarker lets you know a damage type is weak against a unit, whereas green shows they're weak against it. 
 	* HRTs and other light unarmored units: neutral to most damage types but resistant against armor piercing attacks and weak to slashing damage.
 	* Light SWATs: Resistant to assault rifles, shotguns, and light pistols (so head health is the same as before), but are now weak to sniper rifles and other armor piercing weapon types.
 	* Heavy SWATs are resistant to the same damage types as light SWATs but in addition are resistant to resistant to fire and explosives. They are weak to blunt and slightly weak to PDW damage.
