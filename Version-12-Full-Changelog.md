@@ -127,8 +127,8 @@
 		* Aced now generates dodge on sprinting and zipline states.
 	* ## Silent Killer
 		* ### Cleaner (Replaces Spotter)
-		* Basic increases damage against specials by 15%.
-		* Aced Generates dodge when killing an enemy from behind and further increases damage against specials by 10%.
+		* Basic increases damage against specials by 10%.
+		* Aced Generates dodge when killing an enemy from behind and further increases damage against specials by 15%.
 
 # Perk Decks
 * Stealth bonuses from Burglar have been split up and divided amongst various perk decks. 
@@ -138,6 +138,7 @@
 	* Added extra bonuses for using these decks when completing heists.
 * ## Hacker
 	* Lowered the active time of the Pocket ECM jammer to bring it in line with the normal ECM jammer to 10 seconds (from 12).
+	* Lowered healing amount to 5/2.5 for you and your crew respectively. 
 * ## Leech
 	* Leech no longer gives an HP increase. This is to bring it in line with other decks with powerful sustain ability.
 	* Leech Ampule cooldown increased to 40 seconds (from 30). This is a tradeoff with it lasting longer than Kingpin.
@@ -166,6 +167,7 @@
 * Changed the UMP guy modifier for CrimeSpree to instead be an overall increase for squad leader chance and allow additional squad leader units in a squad. Also fixed it crashing.
 
 # Holdout
+* Holdout now starts on the Deathwish difficulty in terms of base modifiers. This means innate Death Sentence modifiers are no longer present. Unit and stat composition is still roughly equivalent to Overkill on the first few waves. 
 * Added more Holdout maps. 
 	* Boiling Point
 	* Ovengrill Heist
