@@ -86,6 +86,7 @@
 	* ## Controller
 		* ### Hostage Taker
 		* Aced now prevents hostages from fleeing and now once per heist a hostage will trade themselves to get you out of custody (even during assaults).
+		* Lowered the aced effect of increased healing with 4 hostages to 50% (from 100%).
 * ## Technician
 	* ## Breacher
 		* ### Silent Drilling (replaces Hardware Expertise)
@@ -180,6 +181,8 @@
 * Benelli Dozers will now spawn with the Bravo forces on their appropriate waves with a chance to replace Green Bulldozers. 
 
 # Mutators
+* Added icons for mutators that were missing them. 
+* Added the Balloon Popper mutator from the 8th anniversary event as an event game mode to the mutators menu.
 * Added the Amplified Response mutator. This can be used to increase assault spawn caps.
 	* For those that want to bring that vanilla experience to Resmod. 
 * Enabled use of mutators on Safehouse Raid. 
