@@ -72,6 +72,7 @@
 * Reduced the delay for Shaped Charges going off when placed to 2 seconds (from 5.)
 
 # Skills
+* Skill ownership is color coded again w/ additional coloring for noteworthy info in actual skill descriptions
 * ## Mastermind
 	* ## Assault
 		* ### Heavy Impact
