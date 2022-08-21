@@ -134,8 +134,8 @@
 * ## Ghost
 	* ## Brawler
 		* ### Frenzy
-		* Basic now gives additional deflection up to 20% the closer you are to being downed, starting at 99% health. This also reduces healing the closer you are to full health by up to 20%.
-		* Aced increases these effects to 50%. 
+		* Basic now gives additional deflection up to 20% the closer you are to being downed, starting at 99% health. This also reduces healing the closer you are to full health by up to 30%.
+		* Aced increases these effects to 50% and 75%, respectively. 
 		* ### Berserker
 		* Basic melee damage now caps at 100% (from 250%) and damage will begin scaling with lower HP starting at 99% health. 
 		* Aced ranged damage increase capped at 50%. 
