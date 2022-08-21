@@ -136,6 +136,9 @@
 * ## Tabula Rasa and Innatae 
 * Renamed the Blank and Wild Card perk decks to Tabula Rasa and Innatae respectively.
 	* Added extra bonuses for using these decks when completing heists.
+* ## Grinder
+	* Lowered the armor penalty for Flak Jacket to 30 (from 70.)
+	* Increased base healing per tick to 2 (From 1, totals out to 20 health over five seconds at max).  
 * ## Hacker
 	* Lowered the active time of the Pocket ECM jammer to bring it in line with the normal ECM jammer to 10 seconds (from 12).
 	* Lowered healing amount to 5/2.5 for you and your crew respectively. 
