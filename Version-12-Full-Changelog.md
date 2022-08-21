@@ -130,6 +130,14 @@
 		* ### Cleaner (Replaces Spotter)
 		* Basic increases damage against specials by 10%.
 		* Aced Generates dodge when killing an enemy from behind and further increases damage against specials by 15%.
+* ## Ghost
+	* ## Brawler
+		* ### Frenzy
+		* Basic now gives additional deflection up to 20% the closer you are to being downed, starting at 99% health. This also reduces healing the closer you are to full health by up to 20%.
+		* Aced increases these effects to 50%. 
+		* ### Berserker
+		* Basic melee damage now caps at 100% (from 250%) and damage will begin scaling with lower HP starting at 99% health. 
+		* Aced ranged damage increase capped at 50%. 
 
 # Perk Decks
 * Stealth bonuses from Burglar have been split up and divided amongst various perk decks. 
