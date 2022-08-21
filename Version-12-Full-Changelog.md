@@ -59,6 +59,7 @@
 * Armor regen delay now scales between 2 to 4 seconds depending on how heavy the armor is, with the suit regenerating the fastest and ICTV being the slowest. 
 * Completely overhauled every weapon and weapon attachment from the ground up courtesy of DeadMansChest. Weapon tiers are now much more diverse with weaponry that feels different from one another among countless mechanic changes. 
 	* DMCWO update anyone?
+		* Never ever -DMC
 * Lowered ECM feedback active time to 10 seconds. (From 20 seconds.)
 	* It was way too easy to maintain a 100% uptime. This should help alleviate that.
 * You no longer receive "ADS spread" instantly when pressing your ADS key. The animation now must fully finish before your spread decreases. 
@@ -74,71 +75,79 @@
 * ## Mastermind
 	* ## Assault
 		* ### Heavy Impact
-		* Basic now gives SMGs/LMGs a passive 20% chance to knock down enemies with gunfire. This gets doubled when using a bipod.
-		* Aced now offers a 12.5% damage resistance when crouching. Increases to 50% when using a bipod.
+			* Basic now gives SMGs/LMGs a passive 20% chance to knock down enemies with gunfire. This gets doubled when using a bipod.
+			* Aced now offers a 12.5% damage resistance when crouching. Increases to 50% when using a bipod.
 		* ### Body Expertise
-		* Basic now has SMGs and LMGs fired in full auto apply 30% of the enemy's headshot damage multiplier to their body.
-		* Aced allows all weapons fired in full auto mode to gain the bonus and increases it to 60%. 
+			* Basic now has SMGs and LMGs fired in full auto apply 30% of the enemy's headshot damage multiplier to their body.
+			* Aced allows all weapons fired in full auto mode to gain the bonus and increases it to 60%. 
 	* ## Controller
 		* ### Stockholm Syndrome
-		* Updated the skill description for Stockholm syndrome to better explain how it works. Pickup chance is guaranteed when calling over a civilian or a joker and they will guaranteed give you an ammo box upon reviving you.
-		* Basic now allows nearby civs to revive you and have a chance to give you ammo.
-		* Aced gives you and your crew 1 DA for each hostage up to 4 times.
+			* Updated the skill description for Stockholm syndrome to better explain how it works. Pickup chance is guaranteed when calling over a civilian or a joker and they will guaranteed give you an ammo box upon reviving you.
+			* Basic now allows nearby civs to revive you and have a chance to give you ammo.
+			* Aced gives you and your crew 1 DA for each hostage up to 4 times.
 	* ## Controller
 		* ### Hostage Taker
-		* Aced now prevents hostages from fleeing and now once per heist a hostage will trade themselves to get you out of custody (even during assaults).
-		* Lowered the aced effect of increased healing with 4 hostages to 50% (from 100%).
+			* Aced now prevents hostages from fleeing and now once per heist a hostage will trade themselves to get you out of custody (even during assaults).
+			* Lowered the aced effect of increased healing with 4 hostages to 50% (from 100%).
 * ## Technician
 	* ## Breacher
 		* ### Silent Drilling (replaces Hardware Expertise)
-		* Basic makes your drill completely silent.
-		* Aced increases drill/saw interaction by 50%.
+			* Basic makes your drill completely silent.
+			* Aced increases drill/saw interaction by 50%.
 		* ### Demoman (moved to T2 left side)
-		* Basic increases shaped charge amount and speeds up trip/charge deploy time.
-		* Aced further increases shaped charge quantity and increases explosion radius of trips.
+			* Basic increases shaped charge amount and speeds up trip/charge deploy time.
+			* Aced further increases shaped charge quantity and increases explosion radius of trips.
 		* ### Fire Trap (moved to T3 left side)
-		* Basic enables trip mines exploding to leave a fire pool behind. This fire no longer deals self damage or friendly fire.
-		* Aced increases trip total and increases trip damage.
+			* Basic enables trip mines exploding to leave a fire pool behind. This fire no longer deals self damage or friendly fire.
+			* Aced increases trip total and increases trip damage.
 		* ### Expert Hardware (replaces Kick Starter T3 right side)
-		* Basic gives drills a 30% chance to auto restart.
-		* Aced increases auto restart chance to 50% and drills have a 50% chance to stun cops attempting to sabotage them.
+			* Basic gives drills a 30% chance to auto restart.
+			* Aced increases auto restart chance to 50% and drills have a 50% chance to stun cops attempting to sabotage them.
 		* ### Kick Starter moved to T4 capstone skill.
-		* Basic gives melee strikes a chance to restart drills.
-		* Aced allows you to interact with things without putting away your weapons (allowing you to still fire and do all sorts of other stuff.)
+			* Basic gives melee strikes a chance to restart drills.
+			* Aced allows you to interact with things without putting away your weapons (allowing you to still fire and do all sorts of other stuff.)
 	* ## Combat Engineer
 		* ## Mind Blown
-		* Moved to T4 as capstone. 
-		* Aced now removes damage falloff for headshots when using rifles set to semi-auto mode. 
+			* Moved to T4 as capstone. 
+			* Aced now removes damage falloff for headshots when using rifles set to semi-auto or burst-fire mode. 
 		* ## Aggressive reload 
-		* Moved to T3 on the left side.  
+			* Moved to T3 on the left side.  
 * ## Ghost
 	* ## Shinobi
 		* ### Alert (Replaces Cleaner)
-		* Basic doubles mark time of specials and guards in stealth.
-		* Aced allows marking specials and guards in stealth by aiming at them (ignores shout limit).
+			* Basic doubles mark time of specials and guards in stealth.
+			* Aced allows marking specials and guards in stealth by aiming at them (ignores shout limit).
 		* ### ECM Overdrive (Replaces Nimble)
-		* Basic allows ECMs breaking through electronic locks.
-		* Aced increases feedback active time and allows pagers to be delayed by the ECM.
+			* Basic allows ECMs breaking through electronic locks.
+			* Aced increases feedback active time and allows pagers to be delayed by the ECM.
 		* ### Spotter (Now capstone skill)
-		* Basic has marked enemies take 25% when further than 20 meters.
-		* Aced has enemies take 35% more damage from all sources at any range.
+			* Basic has marked enemies take 25% when further than 20 meters.
+			* Aced has enemies take 35% more damage from all sources at any range.
 	* ## Artful Dodger
 		* ### Duck and Cover
-		* Aced now generates dodge while crouched and increases movement speed while crouched.
+			* Aced now generates dodge while crouched and increases movement speed while crouched.
 		* ### Moving Target
-		* Aced now generates dodge on sprinting and zipline states.
+			* Aced now generates dodge on sprinting and zipline states.
 	* ## Silent Killer
+		* ### Optical Illusions
+			* Suppressor requirements were removed.
+			* Basic increases weapon swap speed by 15%.
+			* Aced increases weapon concealment by 2.
+		* ### The Professional
+			* Suppressor requirements were removed.
+			* Basic speeds up ADS and sprint-to-fire speeds by 5%.
+			* Ace speeds up ADS and sprint-to-fire speeds by and additional 15% and killing special units yields an extra ammo drop.
 		* ### Cleaner (Replaces Spotter)
-		* Basic increases damage against specials by 10%.
-		* Aced Generates dodge when killing an enemy from behind and further increases damage against specials by 15%.
-* ## Ghost
+			* Basic increases damage against specials by 10%.
+			* Aced Generates dodge when killing an enemy from behind and further increases damage against specials by 15%.
+* ## Fugitive
 	* ## Brawler
 		* ### Frenzy
-		* Basic now gives additional deflection up to 20% the closer you are to being downed, starting at 99% health. This also reduces healing the closer you are to full health by up to 30%.
-		* Aced increases these effects to 50% and 75%, respectively. 
+			* Basic now gives additional deflection up to 20% the closer you are to being downed, starting at 99% health. This also reduces healing the closer you are to full health by up to 30%.
+			* Aced increases these effects to 50% and 75%, respectively. 
 		* ### Berserker
-		* Basic melee damage now caps at 100% (from 250%) and damage will begin scaling with lower HP starting at 99% health. 
-		* Aced ranged damage increase capped at 50%. 
+			* Basic melee damage now caps at 100% (from 250%) and damage will begin scaling with lower HP, starting at 99% health. 
+			* Aced ranged damage increase capped at 50%. 
 
 # Perk Decks
 * The majority of Perk Decks have been given small dodge bonuses on top of other abilities.
