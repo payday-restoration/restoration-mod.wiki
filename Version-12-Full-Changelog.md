@@ -140,6 +140,8 @@
 		* Aced ranged damage increase capped at 50%. 
 
 # Perk Decks
+* The majority of Perk Decks have been given small dodge bonuses on top of other abilities.
+	* The idea here is to bridge the gap between Dodge and Armor builds being binary and open up more options for hybrid medium armor playstyles. Dodge focused decks will likely still be competitive as they still augment dodge abilities directly and will never truly be overshadowed. 
 * Stealth bonuses from Burglar have been split up and divided amongst various perk decks. 
 	* This was done to try and remove the concept of dedicated stealth decks, to hopefully bridge the gap between stealth and loud.
 * ## Tabula Rasa and Innatae 
