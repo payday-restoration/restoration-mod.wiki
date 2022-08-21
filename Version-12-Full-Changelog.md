@@ -56,6 +56,7 @@
 * DS no longer increases assault force size compared to DW. +1 special cap has been added to most unit types, and assault pool is still the same so assaults are overall longer. Certain DS squads have also been given a few mean modifiers....
 
 # Weapons and Equipment
+* Armor regen delay now scales between 2 to 4 seconds depending on how heavy the armor is, with the suit regenerating the fastest and ICTV being the slowest. 
 * Completely overhauled every weapon and weapon attachment from the ground up courtesy of DeadMansChest. Weapon tiers are now much more diverse with weaponry that feels different from one another among countless mechanic changes. 
 	* DMCWO update anyone?
 * Lowered ECM feedback active time to 10 seconds. (From 20 seconds.)
