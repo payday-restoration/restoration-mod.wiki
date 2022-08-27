@@ -191,6 +191,7 @@
 * Updated loading screen tips to account for updates and fix inaccuracies. 
 
 # Crimespree
+* Extra bags secured will now grant bonus CrimeSpree levels. This should help make extra loot worth it on CrimeSpree. 
 * Changed the description on the Taser Overdrive modifier for CrimeSpree to clarify what it actually does.
 * Changed the UMP guy modifier for CrimeSpree to instead be an overall increase for squad leader chance and allow additional squad leader units in a squad. Also fixed it crashing.
 
