@@ -56,7 +56,6 @@
 * UMP units are now replaced by Bravo riflemen during a PONR.
 * Tweaked Mayhem squad sizes to be the same size as DW squad caps but still maintain Overkill composition. This is done so Mayhem serves as a better stop gap for Overkill to DW.
 * Fixed a few DW squads not correctly giving a squad size increase.
-* DS no longer increases assault force size compared to DW. +1 special cap has been added to most unit types, and assault pool is still the same so assaults are overall longer. Certain DS squads have also been given a few mean modifiers....
 
 # Weapons and Equipment
 * Armor regen delay now scales between 2 to 4 seconds depending on how heavy the armor is, with the suit regenerating the fastest and ICTV being the slowest. 
