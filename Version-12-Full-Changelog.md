@@ -22,6 +22,10 @@
 	* This should help alleviate the issue of some maps being flooded in no time.
 * Increased the head health of most common units on all difficulties. 
 	* This goes hand in hand with the other changes made, police force is primarily smaller but each unit has more survivability. 
+* Shields no longer receive damage increases with difficulty. 
+	* They really don't need it.
+* Slightly increased bot HP when scaling with difficulty. Should make them less worthless when accounting for difficulty increases.
+* Rescue hostage SOs will now only apply to recon/stealth squads. This makes cops less likely to go for hostages in the middle of an assault.
 * Overhauled NPC damage tables. Base damage was increased slightly but now damage increases are more gradual before hitting the maximum tier of enemy weapon handling. This also includes range tweaks for NPC weapons to be closer to what a player would experience with the same weapon type. 
 * Made the jump on Recon force (HRTs) size more gradual. Now the recon size is initially bigger before getting to the final size at diff 1.
 	* Less crazy spikes in difficulty are always good. 
@@ -102,8 +106,8 @@
 			* Basic enables trip mines exploding to leave a fire pool behind. This fire no longer deals self damage or friendly fire.
 			* Aced increases trip total and increases trip damage.
 		* ### Expert Hardware (replaces Kick Starter T3 right side)
-			* Basic gives drills a 30% chance to auto restart.
-			* Aced increases auto restart chance to 50% and drills have a 50% chance to stun cops attempting to sabotage them.
+			* Basic gives drills a 10% chance to auto restart when they break down.
+			* Aced increases auto restart chance to 25% and drills have a 50% chance to stun cops attempting to sabotage them.
 		* ### Kick Starter moved to T4 capstone skill.
 			* Basic gives melee strikes a chance to restart drills.
 			* Aced allows you to interact with things without putting away your weapons (allowing you to still fire and do all sorts of other stuff.)
@@ -244,3 +248,4 @@
 * Fixed the Hydra mutator not working correctly. 
 * Fixed Cable Ties quantity behaving incorrectly. Your maximum amount is properly account for now when replenishing via ammo pickups and bodybag cases, and Cable Guy aced now properly increases your carried amount.
 * Fixed certain units not being markable.
+* Improved follow objective, should allow bots to keep up better.
