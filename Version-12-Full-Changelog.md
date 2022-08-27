@@ -53,7 +53,6 @@
 * Slightly lowered damage grace across the board. It now caps off at 0.15 on Death Sentence.
 	* Channeling 145+ energy. 
 * Grenadiers can now have a chance to pre-emptively use gas grenades in place of smoke grenades when players camp for awhile in one area on DW/DS.
-* PONR timers can no longer trigger during stealth.
 * UMP units are now replaced by Bravo riflemen during a PONR.
 * Tweaked Mayhem squad sizes to be the same size as DW squad caps but still maintain Overkill composition. This is done so Mayhem serves as a better stop gap for Overkill to DW.
 * Fixed a few DW squads not correctly giving a squad size increase.
