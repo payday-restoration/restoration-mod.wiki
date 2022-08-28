@@ -3,9 +3,6 @@
 * Updated Chinese Localization. 
 * Updated Korean Localization. 
 
-# General Improvements
-* Added the ability to reset perk decks.
-
 # Enemy Assets
 * Overhauled the asset loading for Restoration Mod. Assets now only load when necessary for difficulties/factions present on a map and will properly unload when appropriate. 
 	* This should help with long load times, and help prevent running out of memory in game. 
@@ -154,6 +151,7 @@
 			* Aced ranged damage increase capped at 50%. 
 
 # Perk Decks
+* Added the ability to reset perk decks.
 * The majority of Perk Decks have been given small dodge bonuses on top of other abilities.
 	* The idea here is to bridge the gap between Dodge and Armor builds being binary and open up more options for hybrid medium armor playstyles. Dodge focused decks will likely still be competitive as they still augment dodge abilities directly and will never truly be overshadowed. 
 * Stealth bonuses from Burglar have been split up and divided amongst various perk decks. 
