@@ -86,8 +86,8 @@
 			* Aced allows all weapons fired in full auto mode to gain the bonus and increases it to 60%. 
 	* ## Controller
 		* ### Stockholm Syndrome
-			* Updated the skill description for Stockholm syndrome to better explain how it works. Pickup chance is guaranteed when calling over a civilian or a joker and they will guaranteed give you an ammo box upon reviving you.
-			* Basic now allows nearby civs to revive you and have a chance to give you ammo.
+			* Updated the skill description for Stockholm syndrome to better explain how it works. Pickup chance is guaranteed when calling over a civilian and it's guaranteed they give you an ammo box upon reviving you.
+			* Basic now allows nearby civs to revive you and give you ammo.
 			* Aced gives you and your crew 1 DA for each hostage up to 4 times.
 	* ## Controller
 		* ### Hostage Taker
