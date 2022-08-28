@@ -86,7 +86,6 @@
 			* Updated the skill description for Stockholm syndrome to better explain how it works. Pickup chance is guaranteed when calling over a civilian and it's guaranteed they give you an ammo box upon reviving you.
 			* Basic now allows nearby civs to revive you and give you ammo.
 			* Aced gives you and your crew 1 DA for each hostage up to 4 times.
-	* ## Controller
 		* ### Hostage Taker
 			* Aced now prevents hostages from fleeing and now once per heist a hostage will trade themselves to get you out of custody (even during assaults).
 			* Lowered the aced effect of increased healing with 4 hostages to 50% (from 100%).
