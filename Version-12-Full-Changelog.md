@@ -161,6 +161,11 @@
 * ## Grinder
 	* Lowered the armor penalty for Flak Jacket to 30 (from 70.)
 	* Increased base healing per tick to 2 (From 1, totals out to 20 health over five seconds at max).  
+* ## Stoic
+	* Stoic no longer converts 100% of armor to health, instead it will convert 50% armor to 50% health. 
+		* This ended up just making Stoic feel awful to use against chip damage, should make it a lot easier to play while still maintaining its gimmick.
+	* Lowered Stoic healing to 150% from 300%. 
+		* Necessary for other changes, now that you have some armor gating you no longer need to heal an insane amount of health. Smart flask and cover usage will still let you end up net positive.
 * ## Hacker
 	* Lowered the active time of the Pocket ECM jammer to bring it in line with the normal ECM jammer to 10 seconds (from 12).
 	* Lowered healing amount to 5/2.5 for you and your crew respectively. 
