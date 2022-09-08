@@ -12,9 +12,9 @@
 * Overhauled Federales Bulldozer assets.
 * Completely overhauled NYPD faction assets. 
 * NYPD now have their own GenSec tier.
-* Overhauled ZEAL Light SWAT and HRT assets.
+* Overhauled ZEAL Light SWAT and ZEAL HRT assets.
 * Added new security guards to the NYPD faction. 
-* Added new assets for the Russian Reaper faction.
+* Added new assets for the Russian Reaper faction. 
 * Updated various NPC weapons.
 * Enemy SWAT Vans will now change on heists depending on the faction you're currently fighting. 
 
