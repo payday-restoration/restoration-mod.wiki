@@ -57,6 +57,9 @@
 * UMP units are now replaced by Bravo riflemen during a PONR.
 * Tweaked Mayhem squad sizes to be the same size as DW squad caps but still maintain Overkill composition. This is done so Mayhem serves as a better stop gap for Overkill to DW.
 * Fixed a few DW squads not correctly giving a squad size increase.
+* Added unit varieties for DRAK (Reaper) Titan units. This was done to add a bit of gameplay variety when fighting different factions.
+	* DRAK Titan Tasers wield long range energy weapons that stun, at the cost of killing capability.
+	* DRAK Titan Snipers act like true ground snipers, having focus mechanics and armor piercing instead of a rapid fire DMR.
 
 # Weapons and Equipment
 * Armor regen delay now scales between 2 to 4 seconds depending on how heavy the armor is, with the suit regenerating the fastest and ICTV being the slowest. 
