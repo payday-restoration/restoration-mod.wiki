@@ -5,8 +5,11 @@
 
 # Enemy Assets
 * Overhauled the asset loading for Restoration Mod. Assets now only load when necessary for difficulties/factions present on a map and will properly unload when appropriate. 
-	* This should help with long load times, and help prevent running out of memory in game. 
-* Updated Bulldozer assets.
+	* This should help with long load times, and help slightly prevent running out of memory in game. 
+* Bulldozers, a few Titan enemies, and Spring have received a change in stature ;).
+* Updated Titan SWAT and Titan Sniper assets.
+* Completely overhauled NYPD faction assets.
+* Overhauled ZEAL Light SWAT and HRT assets.
 * Added a GenSec tier to the NYPD faction. 
 * Added new security guards to the NYPD faction. 
 * Added new assets for the Russian Reaper faction.
