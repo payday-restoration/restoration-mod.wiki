@@ -60,6 +60,8 @@
 * Added unit varieties for DRAK (Reaper) Titan units. This was done to add a bit of gameplay variety when fighting different factions.
 	* DRAK Titan Tasers wield long range energy weapons that stun, at the cost of killing capability.
 	* DRAK Titan Snipers act like true ground snipers, having focus mechanics and armor piercing instead of a rapid fire DMR.
+	* DRAK Titan Dozers trade railguns for M32s with explosive rounds, making them extremely dangerous in close quarters.
+	* DRAK LPFs no longer exist, instead DRAK utilize Flamers. Heavily armored units that wield flamethrowers, but are vulnerable due to an exposed fuel tank.
 
 # Weapons and Equipment
 * Armor regen delay now scales between 2 to 4 seconds depending on how heavy the armor is, with the suit regenerating the fastest and ICTV being the slowest. 
