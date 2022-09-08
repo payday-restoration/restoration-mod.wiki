@@ -11,7 +11,7 @@
 * Added new US Bravo Benellidozer assets.
 * The Murkywater Commandos and OMNIA have had their places swapped around, with the Commandos now being the ZEAL Equivalent to OMNIA and OMNIA taking the former place of the Commandos as Bravos. We felt that fighting OMNIA as a full-force didn't really make sense, as they were portrayed fluff-wise to be the best of the best-elite wise.
 * Updated Federales ZEAL SWAT.
-* Overhauled Federales Bulldozer assets.
+* Overhauled Federales Bulldozer assets. 
 * Completely overhauled NYPD faction assets. 
 * NYPD now have their own GenSec tier.
 * Overhauled ZEAL Light SWAT and ZEAL HRT assets.
@@ -43,6 +43,8 @@
 	* They liked to run ahead of their squad often and they were too squishy. This should bring them more in line. 
 * Revamped the Titan Sniper to instead be a recurring spawn event similar to the US marshal in vanilla. They now prefer to spawn alone and keep their distance, and on higher difficulties will sometimes spawn in pairs.
 * Titan Snipers are now replaced by US Marshals on Texas heists.
+* Captain Spring's Benelli Dozers are now replaced with unique, OMNIA Benellidozer variants.
+* Captain Winters now spawns with flavor reskins of Titan Shields.
 * Enabled head hitboxes on Yufu Wang.
 * Enemy headshot hitboxes have been shrunken to more accurately represent the size of their head and to increase difficulty. Dozers have been excluded from this, for obvious reasons. 
 * Lowered the damage of shields significantly and slowed their damage growth with difficulty increases. 
