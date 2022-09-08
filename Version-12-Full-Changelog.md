@@ -8,7 +8,7 @@
 	* This should help with long load times, and help slightly prevent running out of memory in game. 
 * Bulldozers, a few Titan enemies, and Spring have received a BIG change in stature ;)
 * Updated Titan SWAT and Titan Sniper assets.
-* Added new Bravo Benellidozer assets.
+* Added new US Bravo Benellidozer assets.
 * The Murkywater Commandos and OMNIA have had their places swapped around, with the Commandos now being the ZEAL Equivalent to OMNIA and OMNIA taking the former place of the Commandos as Bravos. We felt that fighting OMNIA as a full-force didn't really make sense, as they were portrayed fluff-wise to be the best of the best-elite wise.
 * Updated Federales ZEAL SWAT.
 * Overhauled Federales Bulldozer assets.
@@ -44,12 +44,14 @@
 * Revamped the Titan Sniper to instead be a recurring spawn event similar to the US marshal in vanilla. They now prefer to spawn alone and keep their distance, and on higher difficulties will sometimes spawn in pairs.
 * Titan Snipers are now replaced by US Marshals on Texas heists.
 * Enabled head hitboxes on Yufu Wang.
+* Enemy headshot hitboxes have been shrunken to more accurately represent the size of their head and to increase difficulty. Dozers have been excluded from this, for obvious reasons. 
 * Lowered the damage of shields significantly and slowed their damage growth with difficulty increases. 
 	* Shields being very effective in combat was too much. They're meant to be a purely support role for pushing forward, not a source of significant damage output. 
 * Ernesto Sosa (in loud) will now make use of his M203 launcher against the player.
 * OMNIA LPFs can now overheal Light SWATs by 50%, and Titan enemies by 25%. 
 * Grenadiers are now 50% resistant to poison damage, and completely immune to poison stun effects.
 * Grenadiers are now 50% resistant to fire damage. 
+* Bravo Bulldozers now have more difficult to hit visors gameplay wise. We felt this would make the Bravo Bulldozers more unique of an encounter than a simple HP buff. 
 * Murkywater Bulldozers now have proper faceplates gameplay-wise. Prior to this change, explosives would instantly destroy their visor. 
 * Reworked the Titan HRT to now be the OMNIA Assault Support Unit. In addition to his previous abilities, he now confers a damage bonus to nearby non-special enemies indicated by a yellow laser gadget on buffed units. 
 * Slightly lowered the head health of the Headless Saigadozer and enabled him to sprint.
