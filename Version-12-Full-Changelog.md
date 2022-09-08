@@ -9,7 +9,7 @@
 * Bulldozers, a few Titan enemies, and Spring have received a BIG change in stature ;)
 * Updated Titan SWAT and Titan Sniper assets.
 * Added new Bravo Benellidozer assets.
-* The Murkywater Commandos and OMNIA have had their roles swapped around, with the Commandos being the ZEAL Equivalent to OMNIA and OMNIA taking the Commando's place as Bravos. We felt that fighting OMNIA as a full-force didn't really make sense, as they were portrayed fluff-wise to be the best of the best-elite wise.
+* The Murkywater Commandos and OMNIA have had their places swapped around, with the Commandos now being the ZEAL Equivalent to OMNIA and OMNIA taking the former place of the Commandos as Bravos. We felt that fighting OMNIA as a full-force didn't really make sense, as they were portrayed fluff-wise to be the best of the best-elite wise.
 * Updated Federales ZEAL SWAT.
 * Overhauled Federales Bulldozer assets.
 * Completely overhauled NYPD faction assets. 
