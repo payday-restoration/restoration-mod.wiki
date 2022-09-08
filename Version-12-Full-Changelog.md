@@ -16,7 +16,7 @@
 * NYPD now have their own GenSec tier.
 * Overhauled ZEAL Light SWAT and ZEAL HRT assets.
 * Added new security guards to the NYPD faction. 
-* Added new assets for the Russian Reaper faction. 
+* Completely overhauled the Reaper faction. It was completely awful, no love or care put into it on Overkill's part. After much labor, blood, sweat, and tears, they've finally been updated to be a respectable faction with respectable assets. Every tier has been upgraded to match what you'd expect of a heavily equipped Russian PMC, including a DRAK equipped fighting force on Death Sentence.
 * Updated various NPC weapons.
 * Enemy SWAT Vans will now change on heists depending on the faction you're currently fighting. 
 
