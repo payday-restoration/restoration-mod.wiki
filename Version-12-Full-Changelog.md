@@ -64,6 +64,7 @@
 	* DRAK Titan Snipers act like true ground snipers, having focus mechanics and armor piercing instead of a rapid fire DMR.
 	* DRAK Titan Dozers trade railguns for M32s with explosive rounds, making them extremely dangerous in close quarters.
 	* DRAK LPFs no longer exist, instead DRAK utilize Flamers. Heavily armored units that wield flamethrowers, but are vulnerable due to an exposed fuel tank.
+* Added Gangster Enforcers, unique Gangster specials that spawn on certain maps and change depending on the gangster faction being fought. 
 
 # Weapons and Equipment
 * Armor regen delay now scales between 2 to 4 seconds depending on how heavy the armor is, with the suit regenerating the fastest and ICTV being the slowest. 
