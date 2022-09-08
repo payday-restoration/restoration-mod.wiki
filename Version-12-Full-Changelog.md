@@ -48,6 +48,7 @@
 * OMNIA LPFs can now overheal Light SWATs by 50%, and Titan enemies by 25%. 
 * Grenadiers are now 50% resistant to poison damage, and completely immune to poison stun effects.
 * Grenadiers are now 50% resistant to fire damage. 
+* Murkywater Bulldozers now have proper faceplates gameplay-wise. Prior to this change, explosives would instantly destroy their visor. 
 * Reworked the Titan HRT to now be the OMNIA Assault Support Unit. In addition to his previous abilities, he now confers a damage bonus to nearby non-special enemies indicated by a yellow laser gadget on buffed units. 
 * Slightly lowered the head health of the Headless Saigadozer and enabled him to sprint.
 	* What could it mean....?
