@@ -31,8 +31,8 @@
 		* Peacemaker .45 > 2x
 	* Auto Shotguns > 0.75x
 	* Hailstorm Mk 5 > 0.75x
-	* Flamethrowers > 0.5x
-* Melee weapons can now deal damage to Dozer armor, melee weapons with higher knockdown stat will do more damage. 
+	* Flamethrowers > 0.25x
+* Melee weapons can now deal damage to Dozer armor, the damage being based on your melee weapon's knockdown rating. 
 * Adjusted melee ranges and knockdown across the board:
 	* Ranges are slightly lower overall, shorter weapons seeing a bit more of a range reduction to make longer weapons stand out a bit more
 	* Bladed/sharp weapons have higher damage with less knockdown on average
@@ -78,3 +78,4 @@
 * Fixed Hack Timers in stealth.
 * Fixed the 100 Boost case in the Safehouse not correctly counting the tutorial as completed, allowing you to almost infinitely continue to boost to 100. 
 * Fixed a soft lock happening on some heists in Crime Spree. 
+* Fixed weapons loaded with poisonous ammo without some form of AP applying their poison through armor.
