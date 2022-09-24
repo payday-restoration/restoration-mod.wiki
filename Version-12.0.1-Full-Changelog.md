@@ -23,11 +23,15 @@
 * Reduced ECM Feedback stun chance AFTER the activation wave from 75% to 60%
 	* The first feedback wave still grants a 100% stun chance on enemies that can be stunned by one
 * Reduced the charged bonus range for melee weapons that have it from 1 meter to 0.5 meters
-* Specific weapon damage types now deal extra damage to Dozer armor:
-	* Heavy Pistols > 1.25x
-	* PDW > 1.25x
-	* Sniper (DMRs and Snipers)> 1.25x
+* Specific weapon damage types now nave a damage multiplier vs. Dozer armor:
 	* Anti-Materiel > 3x
+	* Sniper (DMRs and Snipers)> 1.25x
+	* PDW > 1.25x
+	* Heavy Pistols > 1.25x
+		* Peacemaker .45 > 2x
+	* Auto Shotguns > 0.75x
+	* Hailstorm Mk 5 > 0.75x
+	* Flamethrowers > 0.5x
 * Melee weapons can now deal damage to Dozer armor, melee weapons with higher knockdown stat will do more damage. 
 * Adjusted melee ranges and knockdown across the board:
 	* Ranges are slightly lower overall, shorter weapons seeing a bit more of a range reduction to make longer weapons stand out a bit more
@@ -40,6 +44,11 @@
 
 # Perk Decks
 * Made Sociopath a bit more melee oriented by having melee kills double the cooldown reduction.
+* Grinder's cooldown on stack gains was increased from 0.5 seconds to 0.75 seconds.
+* Infiltrator and Rouge's HP regen stacks provide their effects faster
+	* Time between health regen ticks was reduced from 2 seconds to 1 second
+	* The duration of a health regen stack was reduced from 10 seconds to 5 seconds
+	* The amount of heath regenerated per stack is unchanged and still totals to 5 health ticks per stack, you now just receive the health sooner rather than later
 
 # Heists
 * Reverted the early beta boat driver on Watchdogs Day 2.
