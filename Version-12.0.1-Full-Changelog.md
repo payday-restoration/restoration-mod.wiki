@@ -7,8 +7,21 @@
 * Increased the visor and armor plate health of Bulldozers, this makes it much harder to break their visors for headshot damage making them overall a bigger threat. Additionally, they will not take damage from non AP weapons before said armor is broken. 
 * Bulldozers no longer spawn in pairs on DS and their spawn cooldown has increased from 45 seconds to 90 seconds to account for their more menacing durability. 
 
+# Weapons and Equipment
+* Flamethrowers have had their effective range reduced and are overall harder to handle to account for their potent sustain abilities. 
+
 # Heists
 * Reverted the early beta boat driver on Watchdogs Day 2.
+* Rats changes
+	* Day 1
+		* Removed the enforcer
+		* Brought back the Mexican Gangsters (removed the Colombians)
+	* Day 2
+		* Added more loot into secret room to make more worth it and changed the loot in the safe's deposit boxes
+	* Day 3
+		* Removed the enforcers
+		* Replaced the scripted bulldozer with FBI Ready Team Agent
+
 
 
 # Bug Fixes
