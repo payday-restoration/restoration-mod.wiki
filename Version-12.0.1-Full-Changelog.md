@@ -31,3 +31,4 @@
 * Fixed NYPD Dozer having the incorrect model.
 * (Hopefully) fixed a notorious copactionwalk crash that keeps creeping up. 
 * Fixed some weapons having incorrect exit timers. 
+* Fixed some Bulldozers having missing armor gibs. 
