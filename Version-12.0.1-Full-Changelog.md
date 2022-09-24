@@ -11,6 +11,7 @@
 * Added a reduced spawn multiplier when playing on Solo offline, to make Solo a wee bit easier.
 
 # Weapons and Equipment
+* Added Stats for new weapons added in U228. 
 * Flamethrowers have had their effective range reduced and are overall harder to handle to account for their potent sustain abilities.
 * Reduced flamethrower/dragons breath proc/stun chance from 60% to 50% 
 * Increased the time it takes for Flechettes to deal full DoT from 6 seconds to 8 seconds
@@ -28,6 +29,14 @@
 	* Sniper (DMRs and Snipers)> 1.25x
 	* Anti-Materiel > 3x
 * Melee weapons can now deal damage to Dozer armor, melee weapons with higher knockdown stat will do more damage. 
+* Adjusted melee ranges and knockdown across the board:
+	* Ranges are slightly lower overall, shorter weapons seeing a bit more of a range reduction to make longer weapons stand out a bit more
+	* Bladed/sharp weapons have higher damage with less knockdown on average
+	* Opposite applies for blunt weapons, more knockdown but lower damage
+	* You've found the briefcase to be somewhat armored under that leather cover :^)
+* Boosted the range of semi-auto snipers.
+	* Semi-snipers still had range profiles that were balanced around them matching the damage of their bolt-action counterparts.
+* Also boosted the range of the SPAS, AA12 and M1014 slightly.
 
 # Perk Decks
 * Made Sociopath a bit more melee oriented by having melee kills double the cooldown reduction.
@@ -43,6 +52,11 @@
 	* Day 3
 		* Removed the enforcers
 		* Replaced the scripted bulldozer with FBI Ready Team Agent
+* Boiling Point changes
+	* Added more cover to the worse scanner room
+	* Disabled balcony spawns in the currently used scanner room
+	* Reduced live test subjects to 2-4
+	* Added 6 more guards
 
 # Bug Fixes
 * Fixed some enemies not correctly having yellow blood, and others having it when they shouldn't. 
@@ -53,3 +67,6 @@
 * Fixed some weapons having incorrect exit timers. 
 * Fixed some Bulldozers having missing armor gibs. 
 * Fixed Hack Timers in stealth.
+* Fixed Yacht Holdout sometimes showing up in Crime.net.
+* Fixed the 100 Boost case in the Safehouse not correctly counting the tutorial as completed, allowing you to almost infinitely continue to boost to 100. 
+* Fixed a soft lock happening on some heists in Crime Spree. 
