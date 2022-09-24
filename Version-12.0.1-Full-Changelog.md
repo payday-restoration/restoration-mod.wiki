@@ -67,6 +67,5 @@
 * Fixed some weapons having incorrect exit timers. 
 * Fixed some Bulldozers having missing armor gibs. 
 * Fixed Hack Timers in stealth.
-* Fixed Yacht Holdout sometimes showing up in Crime.net.
 * Fixed the 100 Boost case in the Safehouse not correctly counting the tutorial as completed, allowing you to almost infinitely continue to boost to 100. 
 * Fixed a soft lock happening on some heists in Crime Spree. 
