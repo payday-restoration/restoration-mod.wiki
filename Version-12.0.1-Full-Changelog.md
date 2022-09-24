@@ -30,3 +30,4 @@
 * Fixed some Dozers not having the correct NPC weapon model. 
 * Fixed NYPD Dozer having the incorrect model.
 * (Hopefully) fixed a notorious copactionwalk crash that keeps creeping up. 
+* Fixed some weapons having incorrect exit timers. 
