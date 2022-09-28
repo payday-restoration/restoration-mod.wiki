@@ -44,6 +44,9 @@
 * Boosted the range of semi-auto snipers.
 	* Semi-snipers still had range profiles that were balanced around them matching the damage of their bolt-action counterparts.
 * Also boosted the range of the SPAS, AA12 and M1014 slightly.
+* 90 damage DMRs had their AP capabilities reduced
+	* Damage through armor reduced from 80% to 50%
+	* They can no longer shoot through walls
 
 # Perk Decks
 * Made Sociopath a bit more melee oriented by having melee kills double the cooldown reduction.
