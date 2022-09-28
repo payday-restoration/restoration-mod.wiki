@@ -23,13 +23,16 @@
 * Reduced ECM Feedback stun chance AFTER the activation wave from 75% to 60%
 	* The first feedback wave still grants a 100% stun chance on enemies that can be stunned by one
 * Reduced the charged bonus range for melee weapons that have it from 1 meter to 0.5 meters
-* Specific weapon damage types now nave a damage multiplier vs. Dozer armor:
+* Specific weapon damage types now nave a damage multiplier vs. Dozer armor/visor:
 	* Anti-Materiel > 3x
-	* Sniper (DMRs and Snipers)> 1.25x
-	* PDW > 1.25x
+	* Sniper (DMRs and Snipers)> 2x
+	* PDW > 1.5x
 	* Heavy Pistols > 1.25x
 		* Peacemaker .45 > 2x
-	* Auto Shotguns > 0.75x
+	* Auto Shotguns w/o Slugs > 0.75x
+	* Any Shotgun w/ Slugs:
+		* Break-Action > 4x
+		* All others > 2x
 	* Hailstorm Mk 5 > 0.75x
 	* Flamethrowers > 0.25x
 * Melee weapons can now deal damage to Dozer armor, the damage being based on your melee weapon's knockdown rating. 
@@ -44,6 +47,7 @@
 
 # Perk Decks
 * Made Sociopath a bit more melee oriented by having melee kills double the cooldown reduction.
+* Yakuza's dodge gained on melee kills was reduced from a maximum of 150% of your dodge rating to a maximum of 125%
 * Grinder's cooldown on stack gains was increased from 0.5 seconds to 0.75 seconds.
 * Infiltrator and Rouge's HP regen stacks provide their effects faster
 	* Time between health regen ticks was reduced from 2 seconds to 1 second
