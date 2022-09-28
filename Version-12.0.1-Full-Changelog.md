@@ -12,6 +12,8 @@
 
 # Weapons and Equipment
 * Added Stats for new weapons added in U228. 
+* Primary and Secondary weapons now display what skill(s) are applicable to them
+	* Skill descriptions have also been updated to highlight what weapon category they affect
 * Flamethrowers have had their effective range reduced and are overall harder to handle to account for their potent sustain abilities.
 * Reduced flamethrower/dragons breath proc/stun chance from 60% to 50% 
 * Increased the time it takes for Flechettes to deal full DoT from 6 seconds to 8 seconds
@@ -24,16 +26,16 @@
 	* The first feedback wave still grants a 100% stun chance on enemies that can be stunned by one
 * Reduced the charged bonus range for melee weapons that have it from 1 meter to 0.5 meters
 * Specific weapon damage types now nave a damage multiplier vs. Dozer armor/visor:
-	* Anti-Materiel > 3x
+	* Anti-Materiel > 4x
 	* Sniper (DMRs and Snipers)> 2x
 	* PDW > 1.5x
 	* Heavy Pistols > 1.25x
 		* Peacemaker .45 > 2x
-	* Auto Shotguns w/o Slugs > 0.75x
 	* Any Shotgun w/ Slugs:
 		* Break-Action > 4x
 		* All others > 2x
-	* Hailstorm Mk 5 > 0.75x
+	* Auto Shotguns w/o Slugs > 0.75x
+	* Hailstorm Mk. 5 > 0.75x
 	* Flamethrowers > 0.25x
 * Melee weapons can now deal damage to Dozer armor, the damage being based on your melee weapon's knockdown rating. 
 * Adjusted melee ranges and knockdown across the board:
