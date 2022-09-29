@@ -88,3 +88,4 @@
 * Fixed the 100 Boost case in the Safehouse not correctly counting the tutorial as completed, allowing you to almost infinitely continue to boost to 100. 
 * Fixed a soft lock happening on some heists in Crime Spree. 
 * Fixed weapons loaded with poisonous ammo without some form of AP applying their poison through armor.
+* Fixed the Argos III/Ultima reloading a 2nd ghost round if you only had 1 round in reserve.
