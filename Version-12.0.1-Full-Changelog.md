@@ -27,14 +27,21 @@
 * Reduced the charged bonus range for melee weapons that have it from 1 meter to 0.5 meters
 * Specific weapon damage types now nave a damage multiplier vs. Dozer armor/visor:
 	* Anti-Materiel > 4x
-	* Sniper (DMRs and Snipers)> 2x
-	* PDW > 1.5x
-	* Heavy Pistols > 1.25x
+	* Snipers and DMRs:
+		* Bolt/Lever-Actions > 2x
+		* Semi-Auto Snipers & DMRs > 1.25x
+	* Semi-Auto Snipers & DMRs > 1.25x
+	* PDWs > 1.5x
+	* Heavy Pistols:
 		* Peacemaker .45 > 2x
-	* Any Shotgun w/ Slugs:
-		* Break-Action > 4x
-		* All others > 2x
-	* Auto Shotguns w/o Slugs > 0.75x
+		* RUS-12 > 2x
+		* Phoenix .500 > 2x 
+		* All others > 1.25x
+	* Heavy Shotguns w/ Slugs > 4x
+	* Light Shotguns w/ Slugs > 2x
+	* Auto Shotguns:
+		* w/ Slugs > 1.25x
+		* w/o Slugs > 0.75x
 	* Hailstorm Mk. 5 > 0.75x
 	* Flamethrowers > 0.25x
 * Melee weapons can now deal damage to Dozer armor, the damage being based on your melee weapon's knockdown rating. 
@@ -58,6 +65,11 @@
 	* Time between health regen ticks was reduced from 2 seconds to 1 second
 	* The duration of a health regen stack was reduced from 10 seconds to 5 seconds
 	* The amount of heath regenerated per stack is unchanged and still totals to 5 health ticks per stack, you now just receive the health sooner rather than later
+* Tripled the amount of Hysteria stacks needed for Maniac
+	* Max Hysteria from 240 to 720
+	* Raised the amount of Hysteria needed to reach the next level of DR from 40(30) to 120(90)
+	* The decay of Hysteria every 8 seconds was also raised from 40(30) to 120(90)
+	* Still nowhere near as high as it was originally (2400!!!!), but the upkeep for max Hysteria should take more than just killing a light unit now
 
 # Heists
 * Reverted the early beta boat driver on Watchdogs Day 2.
