@@ -42,7 +42,7 @@
 	* Auto Shotguns:
 		* w/ Slugs > 1.25x
 		* w/o Slugs > 0.75x
-	* Hailstorm Mk. 5 > 0.75x
+	* Hailstorm Mk. 5 **Volley** Firemode > 0.75x
 	* Flamethrowers > 0.25x
 * Melee weapons can now deal damage to Dozer armor, the damage being based on your melee weapon's knockdown rating. 
 * Adjusted melee ranges and knockdown across the board:
