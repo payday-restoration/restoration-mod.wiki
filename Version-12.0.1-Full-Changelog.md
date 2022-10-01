@@ -56,6 +56,7 @@
 * 90 damage DMRs had their AP capabilities reduced
 	* Damage through armor reduced from 80% to 50%
 	* They can no longer shoot through walls
+* Increased the global recoil reduction multiplier from 15% to 20%
 
 # Perk Decks
 * Made Sociopath a bit more melee oriented by having melee kills double the cooldown reduction.
