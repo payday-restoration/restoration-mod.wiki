@@ -16,6 +16,8 @@
 
 # Weapons and Equipment
 * Added Stats for new weapons added in U228. 
+	* Akimbo VD-12s did not make the cut since efforts towards making them not too strong resulted in the single variant being worse
+		* Akimbo Grimms moment
 * Primary and Secondary weapons now display what skill(s) are applicable to them
 	* Skill descriptions have also been updated to highlight what weapon category they affect
 * Flamethrowers have had their effective range reduced and are overall harder to handle to account for their potent sustain abilities.
