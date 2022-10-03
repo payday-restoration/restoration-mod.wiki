@@ -36,7 +36,6 @@
 	* Snipers and DMRs:
 		* Bolt/Lever-Actions > 2x
 		* Semi-Auto Snipers & DMRs > 1.25x
-	* Semi-Auto Snipers & DMRs > 1.25x
 	* PDWs > 1.5x
 	* Heavy Pistols:
 		* Peacemaker .45 > 2x
