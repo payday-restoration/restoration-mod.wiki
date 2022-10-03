@@ -9,6 +9,10 @@
 * Vet Cops no longer have damage clamps. Instead they're more likely to dodge with no cooldown on doing so, and will drop Tear Gas grenades when killed by anything not a headshot.
 * ASUs no longer drop tear gas grenades.
 * Added a reduced spawn multiplier when playing on Solo offline, to make Solo a wee bit easier.
+* Cloakers now have their 'wolololo' noise when downing players again.
+* Medics and Cloakers no longer gain a damage bonus on higher difficulties.
+* Tasers will now only fire their rifles in single fire mode (similar to launch Payday 2).
+* Significantly reduced turning speed of shields to make flanking them actually possible. 
 
 # Weapons and Equipment
 * Added Stats for new weapons added in U228. 
