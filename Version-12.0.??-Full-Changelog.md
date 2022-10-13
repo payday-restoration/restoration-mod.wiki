@@ -1,7 +1,7 @@
 # Localization
 
 # Resmod Options
-*Added an option to decouple drawing an arrow and aiming, allowing for both to be done separately
+* Added an option to decouple drawing an arrow and aiming, allowing for both to be done separately
 	* While enabled, your reload key/button is what's used to let down your drawn arrow instead
 * Added an option to enable vanilla cosmetic sway/aim drift while ADS
 	* This is an AS-IS option and may make some optics harder to aim with/become unusable, you've been warned
