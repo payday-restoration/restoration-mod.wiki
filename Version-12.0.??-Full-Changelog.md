@@ -16,8 +16,8 @@
 * Reworked the X95 into a 48 damage rifle
 * Made a pass over optics and their sight pictures
 	* Sight pictures should be more consistent across weapons now
-	* "Where did that bring you? Back to me." -DMCWO, taunting me for doing this again
-* your optic's magnification level now contributes 5% of its magnification power towards reducing recoil **while aiming**
+	* "Where did that bring you? Back to me." -DMCWO, _taunting_ me for doing this _again_
+* Your optic's magnification level now contributes 5% of its magnification power towards reducing recoil _**while aiming**_
 	* i.e. a 4x scope will reduce recoil by 15% while ADS, a 1.5x sight will reduce recoil by 2.5% while ADS
 * Reworked some shotgun ammo:
 	* Flechettes:
@@ -34,9 +34,9 @@
 		* Can no longer stun (but can still proc burn!) once damage falloff begins
 			* This change applies to flamethrowers too
 	* Poisonous Buckshot:
-		* Poison DoT duration varies by damage tier
-* Crew (Friendly Bot) weapon cleanup
-	* Split crew snipers into "auto" and "bolt" presets, similar to how crew shotguns are divided into "auto" and "pump":
+		* Poison DoT does a fixed 15 damage per tick, the duration varying by damage tier instead
+* Crew (Friendly Bot) weapon cleanup and balancing
+	* Split crew snipers into "auto" and "heavy" presets, similar to how crew shotguns are divided into "auto" and "pump":
 		* Auto snipers have a slightly higher firerate (120 vs 100) and mag capacity (12 vs 10) compared to the original crew sniper preset, but half the damage
 			* Auto snipers entail 120 damage DMRs and light semi-auto snipers
 		* Heavy snipers have the original sniper preset's damage (180, before difficulty adjustments) but have half the RoF and capacity of the auto sniper preset
@@ -60,3 +60,11 @@
 # Perk Decks
 * Sociopath's cooldown reduction on melee kill increased from 1 second to 1.5 seconds
 * Ex-President's stored HP was reduced by 8
+
+# Heists
+* No more 0 delay spawns on Shacklethorne Auction
+
+# Bug Fixes
+* Fix for playing recoil loop anims with the "No ADS Recoil Animations" option enabled if you time a shot just as you leave ADS
+* Fixed the cyrilic font not displaying certain texts when using the alpha HUD
+* Fixed available contracts starting at a negative number
