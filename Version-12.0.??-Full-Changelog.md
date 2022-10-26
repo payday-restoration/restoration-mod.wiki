@@ -29,12 +29,13 @@
 		* Reduces overall range by 20%
 		* Minimum damage reduced to 0
 		* Burn chance varies by damage tier
-			* Also mention in the description that the chance is reduced over range
+			* Also mention in the description that the chance is reduced over distance
 				* This was always the case, was just never specified
 		* Can no longer stun (but can still proc burn!) once damage falloff begins
 			* This change applies to flamethrowers too
 	* Poisonous Buckshot:
 		* Poison DoT does a fixed 15 damage per tick, the duration varying by damage tier instead
+		* Duration is reduced with distance
 * Crew (Friendly Bot) weapon cleanup and balancing
 	* Split crew snipers into "auto" and "heavy" presets, similar to how crew shotguns are divided into "auto" and "pump":
 		* Auto snipers have a slightly higher firerate (120 vs 100) and mag capacity (12 vs 10) compared to the original crew sniper preset, but half the damage
@@ -65,6 +66,9 @@
 * No more 0 delay spawns on Shacklethorne Auction
 
 # Bug Fixes
+* Fixes to support U229 and U230
 * Fix for playing recoil loop anims with the "No ADS Recoil Animations" option enabled if you time a shot just as you leave ADS
+* Fix for your weapon appearing with "No ADS Recoil Animations" while using an M2 turret
+* Fix for PONR text getting cut off
 * Fixed the cyrilic font not displaying certain texts when using the alpha HUD
 * Fixed available contracts starting at a negative number
