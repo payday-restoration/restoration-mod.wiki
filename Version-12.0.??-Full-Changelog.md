@@ -62,6 +62,10 @@
 * Sociopath's cooldown reduction on melee kill increased from 1 second to 1.5 seconds
 * Ex-President's stored HP was reduced by 8
 
+# Difficulty Tweaks
+* Cloakers that spawn with Autumn on Mayhem and Death Wish are now replaced with unique, OMNIA Cloakers
+# Cloakers no longer make "wololololo" noise while charging
+
 # Heists
 * No more 0 delay spawns on Shacklethorne Auction
 
