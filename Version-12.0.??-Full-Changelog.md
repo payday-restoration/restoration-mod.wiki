@@ -64,7 +64,7 @@
 
 # Difficulty Tweaks
 * Cloakers that spawn with Autumn on Mayhem and Death Wish are now replaced with unique, OMNIA Cloakers
-# Cloakers no longer make "wololololo" noise while charging
+* Cloakers no longer make "wololololo" noise while charging
 
 # Heists
 * No more 0 delay spawns on Shacklethorne Auction
