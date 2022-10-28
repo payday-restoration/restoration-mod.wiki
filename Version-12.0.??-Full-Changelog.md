@@ -52,7 +52,7 @@
 		* Made into a primary
 		* Barrel shroud thing made into a makeshift railgun thing
 	* RJC9000 and PlayBONK's SIG MCX Spear
-	* >:3's Pancor Jackhammer
+	* \>:3's Pancor Jackhammer
 	* RJC9000 and Synd1cate's CoD:IW NV4
 		* Complete with functional Epic variant receivers!
 	* youngrich99 and Frenchy's RSASS
