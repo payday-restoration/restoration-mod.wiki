@@ -71,6 +71,7 @@
 
 # Bug Fixes
 * Fixes to support U229 and U230
+* Fixed Autumn redowning you when meleeing you in an incapacitated state.
 * Fix for playing recoil loop anims with the "No ADS Recoil Animations" option enabled if you time a shot just as you leave ADS
 * Fix for your weapon appearing with "No ADS Recoil Animations" while using an M2 turret
 * Fix for PONR text getting cut off
