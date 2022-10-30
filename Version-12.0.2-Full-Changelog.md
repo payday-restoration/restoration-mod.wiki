@@ -17,7 +17,7 @@
 * Removed the SKO-12 stock from the R870 and Loco
 	* 870 AR15 stock adapter bad
 * Reworked the X95 into a 48 damage rifle
-* Made a pass over optics and their sight pictures
+* Made a pass over optics and their sight pictures for most non-Beardlib weapons
 	* Sight pictures should be more consistent across weapons now
 	* "Where did that bring you? Back to me." -DMCWO, _taunting_ me for doing this _again_
 * Your optic's magnification level now contributes 5% of its magnification power towards reducing recoil _**while aiming**_
