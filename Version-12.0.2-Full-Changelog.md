@@ -12,6 +12,7 @@
 		* This is an AS-IS option and will see no additional changes in functionality. May make some optics harder to aim with/become unusable, you've been warned
 
 # Weapons and Equipment
+* You can now switch weapons while sprinting
 * Increased the HS mult of the P90, Five-seveN and MP7 from 11% to 33%
 	* They now act as if they did 48 damage when landing headshots
 * Removed the SKO-12 stock from the R870 and Loco
