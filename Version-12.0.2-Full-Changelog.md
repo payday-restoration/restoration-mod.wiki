@@ -39,7 +39,7 @@
 			* This change applies to flamethrowers too
 	* Poisonous Buckshot:
 		* Poison DoT does a fixed 15 damage per tick, the duration varying by damage tier instead
-		* Duration is reduced with distance
+		* Duration is reduced with distance, with the effects of falloff being twice as strong
 * Crew (Friendly Bot) weapon cleanup and balancing
 	* Crew SMG RoF was increased with a slight magazine reduction
 	* Crew AR damage was increased but magazine and RoF was reduced
@@ -50,6 +50,7 @@
 			* Heavy snipers entail whatever sniper isn't in the auto sniper preset
 * Fix for the volley firemode dumping the whole mag out while carrying a bag
 	* Vanilla bug, OVK pls fix
+* Beardlib ammo conversions/mods included with Beardlib weapons should no longer appear unless they are supported
 * Support for more Beardlib weapons/attachments
 	* Zdann's Highly Modified CAR-4
 		* Fire titan-sniper rounds AND normal sniper rounds!
@@ -59,10 +60,16 @@
 		* Barrel shroud thing made into a makeshift railgun thing
 	* RJC9000 and PlayBONK's SIG MCX Spear
 	* \>:3's Pancor Jackhammer
+	* \>:3's Armalite AR-18
+	* \>:3's Glock 19
+	* FrenchyAU's SVD Draco kit
 	* RJC9000 and Synd1cate's CoD:IW NV4
 		* Complete with functional Epic variant receivers!
 	* youngrich99 and Frenchy's RSASS
 		* TTI clone
+
+# Skills
+* Iron Man's shield stagger aspect was split between melee staggers and range weapon staggers; melee staggers can be done with the basic level of the skill now while ranged weapon staggers remain as an aced ability
 
 # Perk Decks
 * Sociopath's cooldown reduction on melee kill increased from 1 second to 1.5 seconds
@@ -73,7 +80,12 @@
 * Cloakers no longer make "wololololo" noise while charging
 
 # Heists
+* Lowered spawns in Black Cat and disabled endless assaults if the 1st method is used
 * No more 0 delay spawns on Shacklethorne Auction
+* San Martin PONR fix
+* Branch-Bank:
+	* Fixed the AI being able to clip through Swat Van
+	* Scripted cops and SWATs are now moving properly
 
 # Bug Fixes
 * Fixes to support U229 and U230
