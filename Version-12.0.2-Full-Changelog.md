@@ -9,7 +9,7 @@
 		* While enabled, your reload key/button is what's used to let down your drawn arrow instead
 			* Bow descriptions were updated to show what buttons to use to perform what, regardless of this setting being enabled or not
 	* Added an option to enable vanilla cosmetic sway/aim drift while ADS
-		* This is an AS-IS option and may make some optics harder to aim with/become unusable, you've been warned
+		* This is an AS-IS option and will see no additional changes in functionality. May make some optics harder to aim with/become unusable, you've been warned
 
 # Weapons and Equipment
 * Increased the HS mult of the P90, Five-seveN and MP7 from 11% to 33%
