@@ -51,7 +51,7 @@
 			* Heavy snipers entail whatever sniper isn't in the auto sniper preset
 * Fix for the volley firemode dumping the whole mag out while carrying a bag
 	* Vanilla bug, OVK pls fix
-* Beardlib ammo conversions/mods included with Beardlib weapons should no longer appear unless they are supported
+* Beardlib ammo conversions/mods included with Beardlib weapons should no longer appear
 * Support for more Beardlib weapons/attachments
 	* Zdann's Highly Modified CAR-4
 		* Fire titan-sniper rounds AND normal sniper rounds!
