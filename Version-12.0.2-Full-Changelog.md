@@ -37,10 +37,12 @@
 		* Poison DoT does a fixed 15 damage per tick, the duration varying by damage tier instead
 		* Duration is reduced with distance
 * Crew (Friendly Bot) weapon cleanup and balancing
+	* Crew SMG RoF was increased with a slight magazine reduction
+	* Crew AR damage was increased but magazine and RoF was reduced
 	* Split crew snipers into "auto" and "heavy" presets, similar to how crew shotguns are divided into "auto" and "pump":
-		* Auto snipers have a slightly higher firerate (120 vs 100) and mag capacity (12 vs 10) compared to the original crew sniper preset, but half the damage
+		* Auto snipers have half the damage of the original crew sniper stats
 			* Auto snipers entail 120 damage DMRs and light semi-auto snipers
-		* Heavy snipers have the original sniper preset's damage (180, before difficulty adjustments) but have half the RoF and capacity of the auto sniper preset
+		* Heavy snipers have the original crew sniper's damage (180, before difficulty adjustments) but have a reduced RoF and capacity
 			* Heavy snipers entail whatever sniper isn't in the auto sniper preset
 * Fix for the volley firemode dumping the whole mag out while carrying a bag
 	* Vanilla bug, OVK pls fix
