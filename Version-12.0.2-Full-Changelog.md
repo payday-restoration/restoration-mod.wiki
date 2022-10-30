@@ -22,6 +22,7 @@
 	* "Where did that bring you? Back to me." -DMCWO, _taunting_ me for doing this _again_
 * Your optic's magnification level now contributes 5% of its magnification power towards reducing recoil _**while aiming**_
 	* i.e. a 4x scope will reduce recoil by 15% while ADS, a 1.5x sight will reduce recoil by 2.5% while ADS
+	* Mods that reduce/remove the zoom optics bring will likely also reduce/remove the effects of this change due to how this is calcuated
 * Reworked some shotgun ammo:
 	* Flechettes:
 		* Increases "pellet" count to 12
