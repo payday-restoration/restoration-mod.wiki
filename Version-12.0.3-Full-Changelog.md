@@ -1,0 +1,38 @@
+# Localization
+* Updated Russian Localization. 
+* Updated Chinese Localization. 
+* Updated Korean Localization. 
+
+# Weapons and Equipment
+* The PPK and P08 had their movement speed bonus increased from 2.5% to 5%
+* Swapped some stats around for the two cleaver melee weapons to balance them out between themselves
+* BeardLib Weapon support:
+	* Added support for the rest of the Predator Pack weapons
+	* Updated support for RJC9000's MCX
+
+
+# Skills
+* 
+
+
+# Perk Decks
+* 
+
+
+# Enemies
+* 
+
+
+# Difficulty Tweaks
+* 
+
+
+# Heists
+* 
+
+
+# Bug Fixes
+* Fix for the AK74's Zastava barrel
+* Fix for some missing flags for some attachments
+* Fix for a crash related to shotgun tracers
+* Fixed some enemies having A.T.P. blood when they're not supposed to
