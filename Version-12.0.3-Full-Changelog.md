@@ -36,3 +36,4 @@
 * Fix for some missing flags for some attachments
 * Fix for a crash related to shotgun tracers
 * Fixed some enemies having A.T.P. blood when they're not supposed to
+* Fix for non-fire DoT shotgun kills not triggering Overkill
