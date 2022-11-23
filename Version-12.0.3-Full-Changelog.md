@@ -7,8 +7,8 @@
 * The PPK and P08 had their movement speed bonus increased from 2.5% to 5%
 * Swapped some stats around for the two cleaver melee weapons to balance them out between themselves
 * BeardLib Weapon support:
-	* Added support for the rest of the Predator Pack weapons
-	* Updated support for RJC9000's MCX
+	* Added support for the rest of the Predator Pack weapons (pistol and flamethrower)
+	* Updated support for RJC9000's MCX (added stocks)
 
 
 # Skills
