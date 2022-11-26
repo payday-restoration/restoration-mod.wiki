@@ -20,11 +20,12 @@
 
 
 # Enemies
-* 
+* Added new Grenadier model to NYPD faction
+* Added new Murky Sniper model to Murkywater faction
 
 
 # Difficulty Tweaks
-* 
+* Beat Cops will now get replaced with HRTs during PONRs to better show the FBI taking over the operation on Normal-Hard
 
 
 # Heists
