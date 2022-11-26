@@ -22,6 +22,7 @@
 # Enemies
 * Added new Grenadier model to NYPD faction
 * Added new Murky Sniper model to Murkywater faction
+* Added unique Titan Shield model for Reaper faction
 
 
 # Difficulty Tweaks
