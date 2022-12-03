@@ -8,6 +8,8 @@
 * Swapped some stats around for the two cleaver melee weapons to balance them out between themselves
 * BeardLib Weapon support:
 	* Added support for the rest of the Predator Pack weapons (pistol and flamethrower)
+	* Added support for RJC9000's Halo Infinite SRS99-S7 Sniper Rifle
+		* Reworked to not require Weaponlib due to the current incompatibility between it and Resmod, workarounds for the scope overlay are used instead
 	* Updated support for RJC9000's MCX (added stocks)
 
 
