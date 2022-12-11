@@ -29,10 +29,10 @@
 
 # Difficulty Tweaks
 * Beat Cops will now get replaced with HRTs during PONRs to better show the FBI taking over the operation on Normal-Hard
-
+* On Death Sentence, LPF/Winters will now overheal riot shields (including Titan Counterparts, Marshal Shields and Winter Minions)
 
 # Heists
-* 
+* Fixed and brought back Whurr's White House Edit
 
 
 # Bug Fixes
