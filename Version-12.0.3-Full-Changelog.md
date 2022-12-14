@@ -43,3 +43,4 @@
 * Fix for non-fire DoT shotgun kills not triggering Overkill
 * Fixed Zombie ZEAL UMP/Sniper's hat not being properly popable
 * Fixed "Zombie" Benellidozer using vanilla textures
+* Fix for small Crime Spree issues
