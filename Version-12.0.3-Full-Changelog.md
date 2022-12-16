@@ -36,6 +36,7 @@
 
 
 # Bug Fixes
+* Fixes to support U232
 * Fix for the AK74's Zastava barrel
 * Fix for some missing flags for some attachments
 * Fix for a crash related to shotgun tracers
