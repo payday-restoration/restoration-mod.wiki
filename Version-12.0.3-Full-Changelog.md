@@ -33,6 +33,7 @@
 
 # Heists
 * Fixed and brought back Whurr's White House Edit
+* Fixed Megaphone Cop commenting about vault being opened even on stealth in Branch Bank
 
 
 # Bug Fixes
