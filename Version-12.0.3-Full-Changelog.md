@@ -7,7 +7,7 @@
 * Grouped all the weapon handling related options into their own sub-menu in Resmod's extra options menu to de-clutter things a bit
 	* Settings for all of the options here will have been reset to default, please be sure to set them to what you may have had them set to before.
 	* Under the same sub-menu:
-		* Added a toggle to enable shooting input queuing to assist with oversampling.
+		* Added a toggle to enable shooting input queuing to assist with oversampling with semi-auto weapons.
 		* Added a toggle to disable the forced swap to primary if you go down with it drawn without Undying Aced
 		* Added a toggle to change the second sight toggle behavior when ADS to use your sprint input instead of your gadget input
 			* While enabled, the gadget input may be used to toggle lasers and flashlights even while ADS with a secondary sight attached BUT entering a sprint cannot be done while ADS
