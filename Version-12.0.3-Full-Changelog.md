@@ -50,8 +50,7 @@
 * Fixed Megaphone Cop commenting about vault being opened even on stealth in Branch Bank
 
 # Bug Fixes
-* Fixes to support U232
-* Fixed semtex nades not having a callout like other thrown explosives (vanilla bug as of U232.2)
+* Fixes to support up to U232.3
 * Fix for the AK74's Zastava barrel
 * Fix for some missing flags for some attachments
 * Fix for a crash related to shotgun tracers
