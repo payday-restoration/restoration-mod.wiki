@@ -7,7 +7,8 @@
 * Grouped all the weapon handling related options into their own sub-menu in Resmod's extra options menu to de-clutter things a bit
 	* Settings for all of the options here will have been reset to default, please be sure to set them to what you may have had them set to before.
 	* Under the same sub-menu:
-		* Added a toggle to enable shooting input queuing to assist with oversampling with semi-auto weapons.
+		* Added a toggle to enable buffer/queue fire inputs to assist with oversampling with semi-auto weapons.
+			* Additional options to control the sensitivity of the buffer as well as limit the buffer/queue to weapons above a certain fire rate
 		* Added a toggle to disable the forced swap to primary if you go down with it drawn without Undying Aced
 		* Added a toggle to change the second sight toggle behavior when ADS to use your sprint input instead of your gadget input
 			* While enabled, the gadget input may be used to toggle lasers and flashlights even while ADS with a secondary sight attached BUT entering a sprint cannot be done while ADS
@@ -25,21 +26,15 @@
 		* Reworked to not require Weaponlib due to the current incompatibility between it and Resmod, workarounds for the scope overlay are used instead
 	* Added support for PlayBONK's Apex Legends Dead Man's Curve melee weapon
 	* Updated support for RJC9000's MCX (added stocks)
-
-
-# Skills
-* N/A
-
+	* Updated support for Vanilla Mod Pack
 
 # Perk Decks
-* N/A
-
+* Support for the new Copycat perk deck
 
 # Enemies
 * Added new Grenadier model for NYPD faction
 * Added new Murky Sniper model for Murkywater faction
 * Added unique Titan Shield model for Reaper faction
-
 
 # Difficulty Tweaks
 * Beat Cops will now get replaced with HRTs during PONRs to better show the FBI taking over the operation on Normal-Hard
