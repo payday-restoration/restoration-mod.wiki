@@ -26,9 +26,9 @@
 
 # Skills
 * Body Expertise:
-	* Basic skill: Grants machine guns 100% armor piercing; other weapons only receive 50% armor piercing
-		* The AP granted is in addition to w/e AP the weapon in use may already have
-	* Aced skill: Each kill with a machine gun without releasing the trigger increases its damage by 10%; stacks up to 5 times
+	* Basic: Grants machine guns 100% armor piercing; other weapons only receive 50% armor piercing
+		* The AP granted is in addition to w/e AP the weapon may already have
+	* Aced: Each kill with a machine gun without releasing the trigger increases its damage by 10%; stacks up to 5 times
 * Reduced OVERKILL's Aced duration to 8 seconds
 * Mind Blown:
 	* Reduced additional chains over range from 4 to 3
@@ -36,15 +36,15 @@
 	* Increased the range requirement for additional chains/damage from 7 meters to 8 meters
 * Cleaner (Aced):
 	* Now provides 12.5% of your dodge on headshot kill
-		* This is in addition to backshot kills
+		* This is in addition to 75% of your dodge granted from backshot kills
 * Trigger Happy:
 	* Reworked stacks to slow down the damage ramp up
-		* Stacks now grant +5% damage per-stack, up to 5/10 times for 4/8 seconds the basic/aced version of the skill
+		* Stacks now grant +5% damage per-stack, up to 5/10 times for 4/8 seconds the Basic/Aced version of the skill
 
 
 # Perk Decks
 * Copycat:
-	* Removed the conditional "kills with drawn weapon" from the auto-reload card's desc since it seems the skill is triggered with any weapon
+	* Removed the conditional "kills with drawn weapon" from the auto-reload card's desc since the skill is triggered with any weapon
 	* Max dodge given through Copycat's unique cards was reduced from 10 points to 5 points
 		* Mimicked decks whose original decks offered 15+ points of dodge now offer 5 points of dodge as well
 	* Max health given through Copycat's unique cards was reduced from 30% to 20%
