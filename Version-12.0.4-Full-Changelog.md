@@ -18,6 +18,7 @@
 	* All AR15 pistol grips are now available to all weapons that can use AR15 pistol grips
 	* The ShAK-12's brake and suppressor are now available on anything that can take AR/SMG muzzle brakes/suppressors
 	* Most of the no-stat muzzle attached suppressors are available on anything that can take AR/SMG muzzle brakes/suppressors
+* Weapons that can switch firemodes now fire slower on semi-auto; semi-auto only weapons are unaffected.
 * Increased the Deagle's damage to 180
 	* Ammo was adjusted accordingly, some stats were changed but AP capabilities remain as they are
 * BeardLib custom weapon support:
