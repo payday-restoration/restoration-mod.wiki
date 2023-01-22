@@ -18,7 +18,7 @@
 	* All AR15 pistol grips are now available to all weapons that can use AR15 pistol grips
 	* The ShAK-12's brake and suppressor are now available on anything that can take AR/SMG muzzle brakes/suppressors
 	* Most of the no-stat muzzle attached suppressors are available on anything that can take AR/SMG muzzle brakes/suppressors
-* Weapons that can switch firemodes now fire slower on semi-auto; semi-auto only weapons are unaffected.
+* Weapons that can switch firemodes now fire 15% slower on semi-auto; semi-auto only weapons are unaffected.
 * Increased the Deagle's damage to 180
 	* Ammo was adjusted accordingly, some stats were changed but AP capabilities remain as they are
 * BeardLib custom weapon support:
@@ -45,7 +45,7 @@
 
 # Perk Decks
 * Copycat:
-	* Removed the conditional "kills with drawn weapon" from the auto-reload card's desc since the skill is triggered with any weapon
+	* Removed the conditional "kills with drawn weapon" from the Tactical Reload's (1st card) description since the skill is triggered from any kill
 	* Max dodge given through Copycat's unique cards was reduced from 10 points to 5 points
 		* Mimicked decks whose original decks offered 15+ points of dodge now offer 5 points of dodge as well
 	* Max health given through Copycat's unique cards was reduced from 30% to 20%
