@@ -45,7 +45,7 @@
 
 # Perk Decks
 * Copycat:
-	* Removed the conditional "kills with drawn weapon" from the Tactical Reload's (1st card) description since the skill is triggered from any kill
+	* Removed the conditional "kills with drawn weapon" from Tactical Reload's (1st card) description since the skill is triggered from any kill
 	* Max dodge given through Copycat's unique cards was reduced from 10 points to 5 points
 		* Mimicked decks whose original decks offered 15+ points of dodge now offer 5 points of dodge as well
 	* Max health given through Copycat's unique cards was reduced from 30% to 20%
