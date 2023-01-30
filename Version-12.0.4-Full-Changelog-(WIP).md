@@ -8,8 +8,8 @@
 * Weapon Handling Options (Options > Mod Options > Restoration Mod > Extra > Weapon Handling)
 	* Added a multi-choice option for auto recoil recovery:
 		* Disabled: Self-explanatory, Default setting 
-		* Weapon specific: Amount recovered is weapon specific, largely influenced by weapon category but is is never 100%
-		* Full: Recoil fully resets, _similar_ to vanilla behavior. The delay until it starts and actual speed of the reset are longer than vanilla for balance purposes
+		* Weapon specific: Amount recovered is weapon specific, largely influenced by weapon category; is never 100%
+		* Full: Recoil fully resets by 100%, _similar_ to vanilla behavior. The delay until it starts and actual speed of the reset are longer than vanilla for balance purposes
 
 # Weapons and Equipment
 * Made several attachments available to weapons they weren't available to originally
@@ -25,6 +25,7 @@
 * BeardLib custom weapon support:
 	* KillerWolf's FG42
 		* Recategorized as a rifle
+	* RJC's MW2022 AKs
 
 # Skills
 * Body Expertise:
