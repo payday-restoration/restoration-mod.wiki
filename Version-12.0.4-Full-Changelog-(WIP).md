@@ -21,6 +21,7 @@
 * Weapons that can switch firemodes now fire 15% slower on semi-auto; semi-auto only weapons are unaffected.
 * Increased the Deagle's damage to 180
 	* Ammo was adjusted accordingly, some stats were changed but AP capabilities remain as they are
+* Added support for weapons and mods included with McShay Weapon Pack 3
 * BeardLib custom weapon support:
 	* KillerWolf's FG42
 		* Recategorized as a rifle
