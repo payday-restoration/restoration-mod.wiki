@@ -60,3 +60,4 @@
 * Fixed some pistol muzzle attachments not being parented to the barrel/slide correctly
 * Fixed Hitman Temp HP decaying slightly faster than described
 * Fixed Kingpin's final card having the wrong localization
+* Fixed viusal contour issue with DRAK Titandozer
