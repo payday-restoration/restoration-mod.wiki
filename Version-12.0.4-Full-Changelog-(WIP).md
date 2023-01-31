@@ -61,3 +61,4 @@
 * Fixed Hitman Temp HP decaying slightly faster than described
 * Fixed Kingpin's final card having the wrong localization
 * Fixed viusal contour issue with DRAK Titandozer
+* Fixed Zombie Cloakers not spawning for clients on DW
