@@ -13,7 +13,7 @@
 
 # Weapons and Equipment
 * Made several attachments available to weapons they weren't available to originally
-	* The AK muzzle brake from the McShay Mod Pack DLC is no longer AK exclusive and is available on anything that can take AR/SMG muzzle brakes/suppressors
+	* The AK exclusive muzzle brakes and suppressors from the McShay Mod Pack DLC and 3rd McShay Weapon DLC are no longer AK exclusive and are available on anything that can take AR/SMG muzzle brakes/suppressors
 	* The Strike Mag from the McShay Mod Pack DLC is not longer exclusive to a 5.56 AR15's and is available to anything that uses STANAG magazines
 	* All AR15 pistol grips are now available to all weapons that can use AR15 pistol grips
 	* The ShAK-12's brake and suppressor are now available on anything that can take AR/SMG muzzle brakes/suppressors
@@ -26,6 +26,7 @@
 	* KillerWolf's FG42
 		* Recategorized as a rifle
 	* RJC's MW2022 AKs
+		* Several attachments' stats (mainly handguards) were made to emulate their behavior in MW2022
 
 # Skills
 * Body Expertise:
@@ -42,7 +43,7 @@
 		* This is in addition to 75% of your dodge granted from backshot kills
 * Trigger Happy:
 	* Reworked stacks to slow down the damage ramp up
-		* Stacks now grant +5% damage per-stack, up to 5/10 times for 4/8 seconds the Basic/Aced version of the skill
+		* Stacks now grant +5% damage per-stack, up to 5/10 times for 4/8 seconds for the Basic/Aced version of the skill
 
 
 # Perk Decks
@@ -60,5 +61,5 @@
 * Fixed some pistol muzzle attachments not being parented to the barrel/slide correctly
 * Fixed Hitman Temp HP decaying slightly faster than described
 * Fixed Kingpin's final card having the wrong localization
-* Fixed viusal contour issue with DRAK Titandozer
+* Fixed visual contour issue with DRAK Titandozer
 * Fixed Zombie Cloakers not spawning for clients on DW
