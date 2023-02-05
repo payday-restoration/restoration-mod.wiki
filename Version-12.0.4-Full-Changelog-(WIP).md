@@ -21,12 +21,13 @@
 * Weapons that can switch between full-auto and semi-auto now fire 15% slower on semi-auto
 * Increased the Deagle's damage to 180
 	* Ammo was adjusted accordingly, some stats were changed but AP capabilities remain as they are
-* Added support for weapons and mods included with McShay Weapon Pack 3
+* Added support for weapons and attachments included with McShay Weapon Pack 3
 * BeardLib custom weapon support:
 	* KillerWolf's FG42
 		* Recategorized as a rifle
 	* RJC's MW2022 AKs
 		* Several attachments' stats (mainly handguards) were made to emulate their behavior in MW2022
+	* Tangerine's AK/AR Parts
 
 # Skills
 * Body Expertise:
