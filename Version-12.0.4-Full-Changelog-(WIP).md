@@ -6,7 +6,9 @@
 # Mutators
 * Mutators no longer reduce mission rewards or disable achievements.
 	* Didn't really seem necessary, given that most of these make the game objectively harder. 
- 
+* Updated the BFFs mutator. 
+	* It didn't even work in vanilla. 
+
 # Extra Options
 * Cereal Mode covers localization easter-eggs now too
 * Weapon Handling Options (Options > Mod Options > Restoration Mod > Extra > Weapon Handling)
