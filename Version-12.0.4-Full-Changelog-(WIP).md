@@ -10,6 +10,7 @@
 		* Disabled: Self-explanatory, Default setting 
 		* Weapon specific: Amount recovered is weapon specific, largely influenced by weapon category; is never 100%
 		* Full: Recoil fully resets by 100%, _similar_ to vanilla behavior. The delay until it starts and actual speed of the reset are longer than vanilla for balance purposes
+			* Generally speaking, you'd have to be shooting at roughly ~50% of your weapon's max firerate to have recoil fully reset between each shot
 
 # Weapons and Equipment
 * Made several attachments available to weapons they weren't available to originally
