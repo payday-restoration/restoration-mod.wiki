@@ -2,6 +2,10 @@
 * Updated Russian Localization. 
 * Updated Chinese Localization. 
 * Updated Korean Localization.
+
+# Mutators
+* Mutators no longer reduce mission rewards or disable achievements.
+	* Didn't really seem necessary, given that most of these make the game objectively harder. 
  
 # Extra Options
 * Cereal Mode covers localization easter-eggs now too
@@ -65,3 +69,5 @@
 * Fixed Kingpin's final card having the wrong localization
 * Fixed visual contour issue with DRAK Titandozer
 * Fixed Zombie Cloakers not spawning for clients on DW
+* Fixed an incorrect tooltip regarding Burglar.
+* Fixed Marshal Shields being buffed by the ASU. 
