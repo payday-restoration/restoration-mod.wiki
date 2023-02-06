@@ -40,7 +40,7 @@
 * Body Expertise:
 	* Basic: Grants machine guns 100% armor piercing; other weapons only receive 50% armor piercing
 		* The AP granted is in addition to w/e AP the weapon may already have
-	* Aced: Each kill with a machine gun without releasing the trigger increases its damage by 10%; stacks up to 5 times
+	* Aced: Each kill with a machine gun without releasing the trigger increases its damage by 10%; stacks up to 5 times and lasts for 1 second if you do stop shooting
 * Reduced OVERKILL's Aced duration to 8 seconds
 * Mind Blown:
 	* Reduced additional chains over range from 4 to 3
