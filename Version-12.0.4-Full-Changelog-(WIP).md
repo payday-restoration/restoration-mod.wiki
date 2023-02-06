@@ -63,6 +63,11 @@
 	* Max armor given through Copycat's unique cards was reduced from 20% to 15%
 	* Specific nerfs for some of the mimicked perk decks for the final card
 
+# Enemies
+* Added DRAK Medic and SRT units to Reaper Faction
+
+# Heists
+* Added exclusive pro job event spawns to Brooklyn 10-10
 
 # Bug Fixes
 * Fixed akimbo Deag extended mags
@@ -72,4 +77,4 @@
 * Fixed visual contour issue with DRAK Titandozer
 * Fixed Zombie Cloakers not spawning for clients on DW
 * Fixed an incorrect tooltip regarding Burglar.
-* Fixed Marshal Shields being buffed by the ASU. 
+* Fixed Marshal Shields being buffed by the ASU.
