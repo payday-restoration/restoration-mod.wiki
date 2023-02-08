@@ -40,7 +40,7 @@
 * Body Expertise:
 	* Basic: Grants machine guns 100% armor piercing; other weapons only receive 50% armor piercing
 		* The AP granted is in addition to w/e AP the weapon may already have
-	* Aced: Each kill with a machine gun without releasing the trigger increases its damage by 10%; stacks up to 5 times and lasts for 1 second if you do stop shooting
+	* Aced: Each kill with a machine gun without releasing the trigger increases its damage by 10%; stacks up to 5 times and has a 1 second grace period give you 
 * Reduced OVERKILL's Aced duration to 8 seconds
 * Mind Blown:
 	* Reduced additional chains over range from 4 to 3
@@ -50,7 +50,7 @@
 	* Now provides 12.5% of your dodge on headshot kill
 		* This is in addition to 75% of your dodge granted from backshot kills
 * Trigger Happy:
-	* Reworked stacks to slow down the damage ramp up
+	* Reworked stacks to slow down the damage ramp up given it's an on-hit trigger
 		* Stacks now grant +5% damage per-stack, up to 5/10 times for 4/8 seconds for the Basic/Aced version of the skill
 
 
