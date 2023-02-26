@@ -30,5 +30,13 @@
 	* 1 throwable recovered per use
 	* 25% ammo recovered per weapon per use
 
+# Enemies
+* Changed Marshal Marksman's designs to be more based on Overkill's concept arts
+
+# Heists
+* Fixed various scripted spawn crashes in some difficulties such as in No Mercy and Heat Street
+* Fixed bots not following the player in White House's secret area
+* Fixed Murky Guards being able to detect players at the start of White House Heist
+
 # Other
 * Cleaned up the Side Job rewards window when getting a weapon mod to only show base game weapon categories.
