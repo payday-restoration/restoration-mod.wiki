@@ -36,7 +36,7 @@
 # Heists
 * Fixed various scripted spawn crashes in some difficulties such as in No Mercy or Heat Street
 * Fixed bots not following the player in White House's secret area
-* Fixed Murky Guards being able to detect players at the start of White House Heist
+* Fixed Murky Guards being able to detect high DR players at the start of White House Heist
 
 # Other
 * Cleaned up the Side Job rewards window when getting a weapon mod to only show base game weapon categories.
