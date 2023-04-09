@@ -106,7 +106,6 @@
    * AKAN Containment Team Units (Also added their specific weapons such as AK17 for Rifleman, Argos III for Shotgunner and RPK74 for Elites)
    * ZEAL Light Units
    * NYPD Grenadier (Updated their desgin to match with the rest of NYPD's specials)
-
 * Gave Reaper Cloakers and their Titan counterparts unique blue colored night vision goggles
 
 # Heists
