@@ -12,12 +12,12 @@
 	* Weapon Leads Ahead
 		* _Consistently_ makes all weapons pull ahead of your point of aim as you look around
 	* Static (No Movement)
-* Added a multichoice option for weapon renames, options are
+* Added a multichoice option for weapon renames, options are:
 	* Resmod Names
 	* Resmod Names (No Nicknames)
 		* i.e. Bootleg > SG 416c, Lion's Roar > HVH-2
-	* Real Weapon Names (DMCWO port)
-	* Resmod Names
+	* Real Weapon Names (DMCWO port, WIP)
+	* Vanilla Names (not implemented yet)
 
 # HUD and UI
 * Added trackers for Body Expertise's stacks and Sociopath's cooldown
