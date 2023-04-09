@@ -96,12 +96,27 @@
 	* Fixed its version of Infiltrator
 	* Its version of Gambler now provides health on ammo pickup; amount is reduced and cooldown is longer compared to normal Gambler
 
+# Difficulty Tweaks
+* Removed Marshal Shields from assaults entirely (They may still spawn as scripted in some custom heists)
+* Unique OMNIA Tasers can now spawn alongside Spring on DW (They can also spawn on DS replacing Titan Tasers if Budget Costs mutator is enabled)
+* Made scripted Blue SWATs more common on Very Hard and below
+
 # Enemies
+* Updated various assets for:
+       * AKAN Containment Team Units (Also added their specific weapons such as AK17 for Rifleman, Argos III for Shotgunner and RPK74 for Elites)
+       * ZEAL Light Units
+       * NYPD Grenadier (Updated their desgin to match with the rest of NYPD's specials)
+* Gave Reaper Cloakers and their Titan counterparts unique blue colored night vision goggles
 
 # Heists
+* Fixed scripted Bulldozers unable to deploy the Crate Turret in Hostile Takeover Heist
+* PONR stuff are now handled in map luas and no longer triggers via specific dialogues (Also prevents skipping PONRs by disabling contractor voices :>)
+* Tweaked scripted Titan spawns in Lab Rats to prevent possible Headless Dozers spam
 
 # Other
 * Fix potential playertased crash
+* Fixed NPC version of Bernetti missing flashlight
+* Fixed Marshal Marksman's Hat having missing material when shot off
 * Removed our version of explosive hit detection to fix explosive hit detection against bulldozers
 * Fix pcall error when killing turrets
 * Fixed the busted-ass 3rd person model of the MSR
