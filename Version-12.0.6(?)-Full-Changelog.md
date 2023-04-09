@@ -3,10 +3,6 @@
 * Updated Chinese Localization. 
 * Updated Korean Localization.
 
-# HUD and UI
-* Added trackers for Body Expertise's stacks and Sociopath's cooldown
-* Added "repeat delay" and "impact delay" as a visible stats for melee weapons
-
 # Extra Options
 * Added a multichoice option for viewmodel movement (weapon movement as you look around), options are:
 	* Vanilla Behavior
@@ -23,6 +19,9 @@
 	* Real Weapon Names (DMCWO port)
 	* Resmod Names
 
+# HUD and UI
+* Added trackers for Body Expertise's stacks and Sociopath's cooldown
+* Added "repeat delay" and "impact delay" as a visible stats for melee weapons
 
 # Weapons
 * Sped up the OVE9000's reload
