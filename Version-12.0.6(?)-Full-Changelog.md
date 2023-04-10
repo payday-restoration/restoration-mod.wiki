@@ -43,7 +43,7 @@
 * Gave the SAA some muzzle options
 * You can rapid fire lever action rifles at the expense of ranged effectiveness
 * Anti-Materiel rifles' total ammo has been halved to account for their 2x headshot damage, similar to how the P90 and MP7 see reduced ammo despite their base damage.
-	* >:3's Musket does not have this total ammo reduction as it does not deal bonus headshot damage; it has been moved to the "heavy sniper" buy menu category instead as a result
+	* \>:3's Musket does not have this total ammo reduction as it does not deal bonus headshot damage; it has been moved to the "heavy sniper" buy menu category instead as a result
 * Adjustments for the iron sight alignment for the Scout, AUG, MP7, Glock 26 and P08 
 * Fix FMG9 exclusive kit not overriding some muzzle devices
 * Gave the slower/longer melee weapons wider hit detection; their description will mention this
