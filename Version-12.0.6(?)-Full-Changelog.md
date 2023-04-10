@@ -107,6 +107,7 @@
    * ZEAL Light Units
    * NYPD Grenadier (Updated their desgin to match with the rest of NYPD's specials)
 * Gave Reaper Cloakers and their Titan counterparts unique blue colored night vision goggles
+* Added Riflemans to Blue SWAT Tier
 
 # Heists
 * Fixed scripted Bulldozers unable to deploy the Crate Turret in Hostile Takeover Heist
