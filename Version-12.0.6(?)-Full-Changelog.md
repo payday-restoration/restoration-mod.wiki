@@ -51,9 +51,9 @@
 * BeardLib custom weapon support:
 	* Kalidor's Madness Combat Binary Blade
 	* Hybrid's Cyberpunk 2077 Thermal Katana
-	* >:3's Far Cry 3: Blood Dragon Fazertron
-	* >:3's DUSK Weapon Pack
-	* >:3's DOUK NOUK KEM 1911
+	* \>:3's Far Cry 3: Blood Dragon Fazertron
+	* \>:3's DUSK Weapon Pack
+	* \>:3's DOUK NOUK KEM 1911
 	* RJC9000 and PlayBONK's MW2022 AR57
 	* RJC9000 and PlayBONK's M4 URGI
 	* Zdann and Cpone's keyboard gun
