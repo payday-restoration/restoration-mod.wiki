@@ -60,10 +60,6 @@
 	* Tangerine and PlayBONK's Sierra .458
 	* Updated support for Gambyt's Vanilla Mod Pack 
 
-# Throwables
-* Slightly increased the cooldown reduction for Hacker's PECM from 2 seconds to 2.5 seconds
-* Slightly increased the cooldown reduction for Stoic's Flask from 1.5-3 seconds to 2-4 seconds
-
 # Deployables
 * Increased the regen interval of Doctor Bags from 4 seconds to 5 seconds
 
@@ -78,7 +74,9 @@
 	* Limited activation range to only go as far as 6 meters, kills beyond this range will not trigger OVERKILL
 	* Explosive and DoT based kills will no longer trigger OVERKILL, only direct damage will
 	* Extended the duration from 2-8 seconds to 3-9 seconds (Basic/Aced)
-
+* Shockproof:
+	* Basic skill now also prevents the forced shooting that occurs when being electrocuted; recoil and accuracy penalties still apply
+	* Aced skill now also reduces the strength and duration of the slowdown effect done by Titan Tasers by 50%
 * Fix Mind Blown Aced not removing falloff on headshot
 
 # Perk Decks
@@ -86,12 +84,16 @@
 * Sociopath:
 	* Melee kill double its Panic chance
 	* Increased Panic range to 12 meters
-	* Getting a kill that would reset Sociopath's cooldown to 0 will now re-trigger it
+	* Getting a kill that would set Sociopath's cooldown to 0 will now re-trigger it
 		* Basically it'll take one less kill in the order of things needed to re-trigger Sociopath's effects
 			* This unfortunately has the side effect of rendering PocoHud's cooldown tracker for the perk partially non-functional; advise you disable PocoHUD's version for Resmod's tracker
 * Gambler:
 	* Increased the max cooldown reduction from 3 seconds to 4 seconds
 	* Increased the max HP regen from 5-6-7 to 6-7-8
+* Hacker:
+	* Slightly increased the cooldown reduction for the PECM from 2 seconds to 2.5 seconds
+* Stoic:
+	* Slightly increased the cooldown reduction for the Flask from 1.5-3 seconds to 2-4 seconds
 * Copycat:
 	* Fixed its version of Infiltrator
 	* Its version of Gambler now provides health on ammo pickup; amount is reduced and cooldown is longer compared to normal Gambler
