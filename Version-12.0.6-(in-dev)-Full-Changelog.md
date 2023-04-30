@@ -78,6 +78,8 @@
 	* Basic skill now also prevents the forced shooting that occurs when being electrocuted; recoil and accuracy penalties still apply
 	* Aced skill now also reduces the strength and duration of the slowdown effect done by Titan Tasers by 50%
 * Fix Mind Blown Aced not removing falloff on headshot
+* Cleaner:
+	* Damage bonus now applies to Elites.
 
 # Perk Decks
 * Anarchist and Ex-Presidents now scale using the same "steps" that the different armor sets generally follow (1,1,1,1,2,1,2)
@@ -99,9 +101,12 @@
 	* Its version of Gambler now provides health on ammo pickup; amount is reduced and cooldown is longer compared to normal Gambler
 
 # Difficulty Tweaks
+* Elite enemies are now markable similar to specials. 
 * Removed Marshal Shields from assaults entirely (They may still spawn as scripted in some custom heists)
 * Unique OMNIA Tasers can now spawn alongside Spring on DW (They can also spawn on DS replacing Titan Tasers if Budget Costs mutator is enabled)
 * Made scripted Blue SWATs more common on Very Hard and below
+* Lowered head health on most enemies on lower difficulties. DS mostly unchanged. 
+* Titan Shotgunners now use concussion rounds in their shotguns that disorientate players. 
 
 # Enemies
 * Updated various assets for:
@@ -110,6 +115,7 @@
    * NYPD Grenadier (Updated their desgin to match with the rest of NYPD's specials)
 * Gave Reaper Cloakers and their Titan counterparts unique blue colored night vision goggles
 * Added Riflemans to Blue SWAT Tier
+* Potential Fix for custom enemy VO being too loud. 
 
 # Heists
 * Fixed scripted Bulldozers unable to deploy the Crate Turret in Hostile Takeover Heist
