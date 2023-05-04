@@ -107,8 +107,12 @@
 * Removed Marshal Shields from assaults entirely (They may still spawn as scripted in some custom heists)
 * Unique OMNIA Tasers can now spawn alongside Spring on DW (They can also spawn on DS replacing Titan Tasers if Budget Costs mutator is enabled)
 * Made scripted Blue SWATs more common on Very Hard and below
-* Lowered head health on most enemies on lower difficulties. DS mostly unchanged. 
-* Titan Shotgunners now use concussion rounds in their shotguns that disorientate players.
+* Lowered head health on most enemies on lower difficulties. DS mostly unchanged.
+* Titan Machine Gunners and Shotgunners have a more noticeable presence on the field to make them higher priority targets:
+	* Titan Shotgunners now use concussion rounds in their shotguns that disorientate players. Getting hit by one:
+		* Within 10 meters will apply a concussion effect and bit of *actual* aimpunch that will physically throw off your aim (as opposed to the camera effect flinch)
+		* Within 5 meters will apply strong knockback (like when getting hit with a melee attack) and knock you out of ADS in addition to the above effects
+	* Titan Machine Gunners have greater suppressive capabilities; Getting hit by one within 15 meters will apply knockback (much weaker than the Shotgunners but enough to prevent you from approaching one) as well as a bit of *actual* aimpunch
 
 # Enemies
 * Updated various assets for:
