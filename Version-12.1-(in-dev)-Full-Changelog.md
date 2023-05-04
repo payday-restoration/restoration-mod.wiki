@@ -111,7 +111,7 @@
 * Titan Machine Gunners and Shotgunners have a more noticeable presence on the field to make them higher priority targets:
 	* Titan Shotgunners now use concussion rounds in their shotguns that disorientate players. Getting hit by one:
 		* Within 10 meters will apply a concussion effect and bit of *actual* aimpunch that will physically throw off your aim (as opposed to the camera effect flinch)
-		* Within 5 meters will apply strong knockback (like when getting hit with a melee attack) and knock you out of ADS in addition to the above effects
+		* Within 4 meters will apply strong knockback (like when getting hit with a melee attack) and knock you out of ADS in addition to the above effects
 	* Titan Machine Gunners have greater suppressive capabilities; Getting hit by one within 15 meters will apply knockback (much weaker than the Shotgunners but enough to prevent you from approaching one) as well as a bit of *actual* aimpunch
 
 # Enemies
