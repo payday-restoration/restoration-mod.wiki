@@ -34,6 +34,8 @@
 * Increased the ignite chance of Dragon's Breath
 	* Reduced the RoF penalty of Dragon's Breath for gas/recoil operated semi/auto shotguns
 * Slightly reduced the Vector's stats
+* Added support for the new DLC weapons
+	* Added the Adverse Gas System to the ChainSAW
 * Added the Tekna Burst Kit to the USP
 * Added the Avelyn Kit to the Light Crossbow
 * Added an extendo clip to the PM9
@@ -84,11 +86,11 @@
 # Perk Decks
 * Anarchist and Ex-Presidents now scale using the same "steps" that the different armor sets generally follow (1,1,1,1,2,1,2)
 * Sociopath:
-	* Melee kill double its Panic chance
+	* Melee kills double the Panic chance
 	* Increased Panic range to 12 meters
 	* Getting a kill that would set Sociopath's cooldown to 0 will now re-trigger it
 		* Basically it'll take one less kill in the order of things needed to re-trigger Sociopath's effects
-			* This unfortunately has the side effect of rendering PocoHud's cooldown tracker for the perk partially non-functional; advise you disable PocoHUD's version for Resmod's tracker
+			* This unfortunately has the side effect of rendering PocoHud's cooldown tracker for the perk partially non-functional; advise you disable PocoHUD's tracker for the perk in favor of Resmod's if you want a tracker for it
 * Gambler:
 	* Increased the max cooldown reduction from 3 seconds to 4 seconds
 	* Increased the max HP regen from 5-6-7 to 6-7-8
@@ -106,7 +108,7 @@
 * Unique OMNIA Tasers can now spawn alongside Spring on DW (They can also spawn on DS replacing Titan Tasers if Budget Costs mutator is enabled)
 * Made scripted Blue SWATs more common on Very Hard and below
 * Lowered head health on most enemies on lower difficulties. DS mostly unchanged. 
-* Titan Shotgunners now use concussion rounds in their shotguns that disorientate players. 
+* Titan Shotgunners now use concussion rounds in their shotguns that disorientate players.
 
 # Enemies
 * Updated various assets for:
