@@ -60,7 +60,7 @@
 	* RJC9000 and PlayBONK's M4 URGI
 	* Zdann and Cpone's keyboard gun
 	* Tangerine and PlayBONK's Sierra .458
-	* Updated support for Gambyt's Vanilla Mod Pack 
+	* Updated support for Gambyt's Vanilla Mod Pack to v23.3 v8
 
 # Deployables
 * Increased the regen interval of Doctor Bags from 4 seconds to 5 seconds
@@ -77,8 +77,11 @@
 	* Explosive and DoT based kills will no longer trigger OVERKILL, only direct damage will
 	* Extended the duration from 2-8 seconds to 3-9 seconds (Basic/Aced)
 * Shockproof:
-	* Basic skill now also prevents the forced shooting that occurs when being electrocuted; recoil and accuracy penalties still apply
-	* Aced skill now also reduces the strength and duration of the slowdown effect done by Titan Tasers by 50%
+	* Basic skill additions: 
+		* Prevents the forced shooting that occurs when being electrocuted; recoil and accuracy penalties still apply
+		* Knockback from enemy gunfire is reduced by 30%
+	* Aced skill additions: 
+		* Reduces the strength and duration of the slowdown effect done by Titan Tasers by 50%
 * Fix Mind Blown Aced not removing falloff on headshot
 * Cleaner:
 	* Damage bonus now applies to Elites.
@@ -91,6 +94,8 @@
 	* Getting a kill that would set Sociopath's cooldown to 0 will now re-trigger it
 		* Basically it'll take one less kill in the order of things needed to re-trigger Sociopath's effects
 			* This unfortunately has the side effect of rendering PocoHud's cooldown tracker for the perk partially non-functional; advise you disable PocoHUD's tracker for the perk in favor of Resmod's if you want a tracker for it
+				* If you're not using Resmod's HUD then sorry, you'll be left without a working tracker
+
 * Gambler:
 	* Increased the max cooldown reduction from 3 seconds to 4 seconds
 	* Increased the max HP regen from 5-6-7 to 6-7-8
@@ -109,18 +114,16 @@
 * Made scripted Blue SWATs more common on Very Hard and below
 * Lowered head health on most enemies on lower difficulties. DS mostly unchanged.
 * Titan Machine Gunners and Shotgunners have a more noticeable presence on the field to make them higher priority targets:
-	* Titan Shotgunners now use concussion rounds in their shotguns that disorientate players. Getting hit by one:
-		* Within 10 meters will apply a concussion effect and bit of *actual* aimpunch that will physically throw off your aim (as opposed to the camera effect flinch)
-		* Within 4 meters will apply strong knockback (like when getting hit with a melee attack) and knock you out of ADS in addition to the above effects
-	* Titan Machine Gunners have greater suppressive capabilities; Getting hit by one within 15 meters will apply knockback (much weaker than the Shotgunners but enough to prevent you from approaching one) as well as a bit of *actual* aimpunch
+	* Titan Shotgunners now use concussion rounds in their shotguns that disorientate players; getting hit by one within 10 meters will apply a concussion effect and knock you out of ADS
+	* Titan Machine Gunners have greater suppressive capabilities; Getting hit by one within 15 meters will apply knockback as well hitting you with a temporary ADS accuracy penalty
 
 # Enemies
 * Updated various assets for:
    * AKAN Containment Team Units (Also added their specific weapons such as AK17 for Rifleman, Argos III for Shotgunner and RPK74 for Elites)
    * ZEAL Light Units
-   * NYPD Grenadier (Updated their desgin to match with the rest of NYPD's specials)
+   * NYPD Grenadier (Updated their design to match with the rest of NYPD's specials)
 * Gave Reaper Cloakers and their Titan counterparts unique blue colored night vision goggles
-* Added Riflemans to Blue SWAT Tier
+* Added Riflemen to Blue SWAT Tier
 * Potential Fix for custom enemy VO being too loud. 
 
 # Heists
@@ -134,4 +137,3 @@
 * Fixed Marshal Marksman's Hat having missing material when shot off
 * Removed our version of explosive hit detection to fix explosive hit detection against bulldozers
 * Fix pcall error when killing turrets
-* Fixed the busted-ass 3rd person model of the MSR
