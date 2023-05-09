@@ -115,7 +115,7 @@
 * Lowered head health on most enemies on lower difficulties. DS mostly unchanged.
 * Titan Machine Gunners and Shotgunners have a more noticeable presence on the field to make them higher priority targets:
 	* Titan Shotgunners now use concussion rounds in their shotguns that disorientate players; getting hit by one within 10 meters will apply a concussion effect and knock you out of ADS
-	* Titan Machine Gunners have greater suppressive capabilities; Getting hit by one within 15 meters will apply knockback as well hitting you with a temporary ADS accuracy penalty
+	* Titan Machine Gunners have greater suppressive capabilities; Getting hit by one within 15 meters will apply knockback as well applying a temporary ADS accuracy penalty on you
 
 # Enemies
 * Updated various assets for:
