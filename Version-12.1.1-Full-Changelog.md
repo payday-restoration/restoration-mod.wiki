@@ -1,18 +1,20 @@
 # Localization
-* n/a
+* Updated localization files
 
 # Extra Options
 * n/a
 	* n/a
 
 # Weapons
+* Added the "Dragonlore-less" exclusive set to the AWF
+	* "Dragon Lore" stats without the appearance
 * Reduced the max damage range of the M60 and Ksp 58
 * BeardLib custom weapon support:
 	* \>:3's Widowmaker TX
+	* \>:3's Lewis Gun
 
 # Skills
-* n/a
-	* n/a
+* Bulletproof no longer armor-gates you from self-damage; no more freebie "kamikaze" attempts
 
 # Perk Decks
 * Anarchist
@@ -20,7 +22,7 @@
 
 # Difficulty Tweaks
 * The range of a Titan (Shot)Gunner's stun/push scales up with difficulty levels over Mayhem
-* Captain type enemies are now immune to weapon-specific headshot multipliers
+* Captain-type enemies are now immune to weapon-specific headshot multipliers
 * Headless Titandozers now spawn alongside Hatman on DS (replacing Headless Blackdozers)
 
 # Enemies
