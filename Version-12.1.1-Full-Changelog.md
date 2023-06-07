@@ -9,6 +9,9 @@
 * Added the "Dragonlore-less" exclusive set to the AWF
 	* "Dragon Lore" stats without the appearance
 * Reduced the max damage range of the M60 and Ksp 58
+* Reduced the strength of optic-magnification-to-recoil-reduction with LMGs/MMGs from 5% to 1%
+	* i.e. a 4x sight's contribution to recoil reduction while aiming was 15%, for LMGs/MMGs it is now only 3%
+* LMGs/MMGs that can accept bipods no longer benefit from non-bipod stance recoil reductions
 * BeardLib custom weapon support:
 	* \>:3's Widowmaker TX
 	* \>:3's Lewis Gun
