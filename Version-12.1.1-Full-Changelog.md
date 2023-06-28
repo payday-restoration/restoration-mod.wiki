@@ -38,4 +38,4 @@
 * Reworked the entire scripted endless assault in Safehouse Nightmare (with some small twists)
 
 # Other
-* Support for U237
+* Support for U237 and U238
