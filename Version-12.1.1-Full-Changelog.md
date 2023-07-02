@@ -28,11 +28,11 @@
 * Captain-type enemies are now immune to weapon-specific headshot multipliers
 * Tweaked Captain groups:
 * Winters:
-       * Made Winters' Titan Snipers spawn on DW
-       * DS adds 2 more Phalanx Shields (6 of them) and one additional Titan Sniper (3 of them)
+	* Made Winters' Titan Snipers spawn on DW
+	* DS adds 2 more Phalanx Shields (6 of them) and one additional Titan Sniper (3 of them)
 * HHHDTFH:
-       * Increased the amount of Hatman's Titan Cloakers to 4 on DS (from 2)
-       * Hatman's Cloakers now spawn on DW
+	* Increased the amount of Hatman's Titan Cloakers to 4 on DS (from 2)
+	* Hatman's Cloakers now spawn on DW
 
 # Enemies
 * Changed visuals for Titan SWATs for the rest of remaining factions (Murkywater, Zombie)
