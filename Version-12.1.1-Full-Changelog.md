@@ -32,7 +32,7 @@
 	* DS adds 2 more Phalanx Shields (6 of them) and one additional Titan Sniper (3 of them)
 * HHHDTFH:
 	* Increased the amount of Hatman's Titan Cloakers to 4 on DS (from 2)
-	* Hatman's Cloakers now spawn on DW
+	* Hatman's Cloakers now spawn on DW (to be consistent with Spring's squad)
 
 # Enemies
 * Changed visuals for Titan SWATs for the rest of remaining factions (Murkywater, Zombie)
@@ -45,8 +45,8 @@
 * Increased the PONR timer to 5 mins in Crude Awakening Heist (from 3 mins)
 * Added missing bag expierence to Bank Heist and Ukrainian Job
 * Added scripted Pro Job spawns to following heists:
-       * Big Bank
-       * Bank Heist
-       * First World Bank
+	* Big Bank
+	* Bank Heist
+	* First World Bank
 # Other
 * Support for U237 and U238
