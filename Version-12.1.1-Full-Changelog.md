@@ -26,7 +26,13 @@
 # Difficulty Tweaks
 * The range of a Titan (Shot)Gunner's stun/push scales up with difficulty levels over Mayhem
 * Captain-type enemies are now immune to weapon-specific headshot multipliers
-* Headless Titandozers now spawn alongside Hatman on DS (replacing Headless Blackdozers)
+* Tweaked Captain groups:
+* Winters:
+       * Made Winters' Titan Snipers spawn on DW
+       * DS adds 2 more Phalanx Shields (6 of them) and one additional Titan Sniper (3 of them)
+* HHHDTFH:
+       * Increased the amount of Hatman's Titan Cloakers to 4 on DS (from 2)
+       * Hatman's Cloakers now spawn on DW
 
 # Enemies
 * Changed visuals for Titan SWATs for the rest of remaining factions (Murkywater, Zombie)
@@ -36,6 +42,11 @@
 * Fixed PJ PONR not working in Election Day (Day 2, Plan C)
 * Fixed flashlight event not working in Undercover
 * Reworked the entire scripted endless assault in Safehouse Nightmare (with some small twists)
-
+* Increased the PONR timer to 5 mins in Crude Awakening Heist (from 3 mins)
+* Added missing bag expierence to Bank Heist and Ukrainian Job
+* Added scripted Pro Job spawns to following heists:
+       * Big Bank
+       * Bank Heist
+       * First World Bank
 # Other
 * Support for U237 and U238
