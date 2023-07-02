@@ -31,7 +31,6 @@
 	* Made Winters' Titan Snipers spawn on DW
 	* DS adds 2 more Phalanx Shields (6 of them) and one additional Titan Sniper (3 of them)
 * HHHDTFH:
-	* Increased the amount of Hatman's Titan Cloakers to 4 on DS (from 2)
 	* Hatman's Cloakers now spawn on DW (to be consistent with Spring's squad)
 
 # Enemies
