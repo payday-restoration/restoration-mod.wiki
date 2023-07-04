@@ -17,6 +17,8 @@
 	* RJC and PlayBONK's MW2022 Basilisk/S&W 500
 	* iuhggiuhhgbnr's SR-25
 		* Currently the UGL is not removable
+* Unsupported melee weapons will have the stats of w/e weapon they used as a base
+	* i.e. an unsupported melee weapon that uses the greatsword as a base will fall back to using the same stats as resmod's greatsword instead of the stats it may have been given by the melee weapon's author
 
 # Skills
 * Bulletproof no longer armor-gates you from self-damage; no more freebie "kamikaze" attempts
@@ -24,7 +26,7 @@
 
 # Perk Decks
 * Anarchist
-	* Shifted the floor/ceiling for the amount of armor recovered for dealing damage with light/heavy armors
+	* Shifted the floor/ceiling for the amount of armor recovered with light/heavy armors
 
 # Difficulty Tweaks
 * The range of a Titan (Shot)Gunner's stun/push scales up with difficulty levels over Mayhem
