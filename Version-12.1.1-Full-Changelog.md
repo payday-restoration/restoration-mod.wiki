@@ -20,7 +20,7 @@
 
 # Skills
 * Bulletproof no longer armor-gates you from self-damage; no more freebie "kamikaze" attempts
-* OVERKILL now scales off max damage range
+* OVERKILL activation range now scales off max damage range
 
 # Perk Decks
 * Anarchist
