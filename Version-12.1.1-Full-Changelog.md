@@ -8,12 +8,19 @@
 * Reduced the strength of optic-magnification-to-recoil-reduction with LMGs/MMGs from 5% to 1%
 	* i.e. a 4x sight's contribution to recoil reduction while aiming was 15%, for LMGs/MMGs it is now only 3%
 * LMGs/MMGs that can accept bipods no longer benefit from non-bipod stance recoil reductions
+* The RSh-12 and P08 can now both be suppressed
 * BeardLib custom weapon support:
 	* \>:3's Widowmaker TX
 	* \>:3's Lewis Gun
+	* \>:3's FMG-9 (+Akimbo Addon)
+	* Silent Enforcer's TF2 Minigun (Use Custom Attachment Points!)
+	* RJC and PlayBONK's MW2022 Basilisk/S&W 500
+	* iuhggiuhhgbnr's SR-25
+		* Currently the UGL is not removable
 
 # Skills
 * Bulletproof no longer armor-gates you from self-damage; no more freebie "kamikaze" attempts
+* OVERKILL now scales off max damage range
 
 # Perk Decks
 * Anarchist
