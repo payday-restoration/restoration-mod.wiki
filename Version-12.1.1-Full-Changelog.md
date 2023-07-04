@@ -1,10 +1,6 @@
 # Localization
 * Updated localization files
 
-# Extra Options
-* n/a
-	* n/a
-
 # Weapons
 * Added the "Dragonlore-less" exclusive set to the AWF
 	* "Dragon Lore" stats without the appearance
@@ -36,6 +32,7 @@
 # Enemies
 * Changed visuals for Titan SWATs for the rest of remaining factions (Murkywater, Zombie)
 * Added a new effect for enemies being overhealed by LPF/Winters (no more permanent purple outline)
+* Dozer armor health now scales with difficulty, getting more durable as difficulty increases. 
 
 # Heists
 * Fixed PJ PONR not working in Election Day (Day 2, Plan C)
