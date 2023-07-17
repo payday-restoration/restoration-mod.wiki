@@ -33,7 +33,7 @@
 
 # Weapons
 * Increased the headshot damage of the P90, MP7 and Five-seveN
-* Restricted non-snipers and non-heavy/break-action slug shotguns that can shoot through enemies to only be able to shoot through 1 additional enemy per shot
+* Non-snipers and auto shotguns w/slugs that can shoot through enemies are now only able to shoot through 1 additional enemy per shot; Snipers and light/heavy shotguns w/slugs remain as they are and can shoot through any number of enemies
 * LMG and MMG changes:
 	* Faster ADS speeds
 	* Reduced movement penalties
