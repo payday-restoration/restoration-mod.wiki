@@ -50,15 +50,23 @@
 # Perk Decks
 * 
 
+# Mutators
+* Updated the More Donuts+ mutator. 
+	* It now features restored unused Reaper LPF that spawns in Russian/Mexican heists as well as Zombie LPFs in Halloween heists. 
+
 # Difficulty Tweaks
-* 
+* On Death Sentence, Heavy Shotgunners will now carry semi-auto Benelli shotguns
 
 # Enemies
-* 
+* Made White Titandozers use Grenade Launchers when playing on Russian/Mexican heists (Mostly for Holiday Effects and consistency with factions)
 
 # Heists
-* 
+* Added a delay to spawns in Pipe Arena in Crude Awakening Heist
 
 # Buge Fixes
 * Fix the A5 scope for the Repeater 1873 missing a zoom description
 * Fixed firing an open bolt weapon on full auto with only 1 round in the mag locking you out from some inputs
+* Fixed possible LOD issues with Reaper faction on DW and above
+* Fixed Reaper Cloaker's light being green up close for clients
+* Fixed a contour issue with Reaper Bravo's glowing eyes
+* Fixed Clone Army Mutator crashing on lower difficulties while having Grenadiers/Medics to spawn
