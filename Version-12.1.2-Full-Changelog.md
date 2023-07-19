@@ -3,9 +3,9 @@
 
 # Extra Options
 * Added an experimental/WIP toggle to change shotguns to use a per-pellet damage model as opposed the the vanilla "1 pellet = full damage" system
-	* While enabled, shotgun damage is greatly increased but they only benefit from 25% of an enemy's headshot multiplier
-		* Calculation goes as: ((X - 1) * 0.25) + 1, where X = enemy headshot multiplier
-			* If an enemy's headshot multiplier was 2.5x, the final multiplier would be 1.375x
+	* While enabled, shotgun damage is greatly increased but they only benefit from 20% of an enemy's headshot multiplier
+		* Calculation goes as: ((X - 1) * 0.2) + 1, where X = enemy headshot multiplier
+			* If an enemy's headshot multiplier was 2.5x, the final multiplier would be 1.3x
 		* While firing multiple projectiles: hipfire spread is slightly more accurate, ADS spread is slightly less accurate
 		* Shotgun damage changes
 			* Damage ranges are slightly reduced
@@ -19,7 +19,7 @@
 				* No longer increases base damage; damage per-pellet is increased by virtue of having the total damage of all pellets being divided between less pellets, from 9 down to 6
 				* No total ammo penalty
 			* Flechettes
-				* Shotguns with Flechette rounds benefit from 150% of an enemy's headshot multiplier instead of the 25% of buckshot
+				* Shotguns with Flechette rounds benefit from 200% of an enemy's headshot multiplier instead of the 25% of buckshot
 					* Keep in mind Flechettes still reduce base damage in exchange for longer falloff and higher minimum damage
 			* Slugs 
 				* No longer increases damage; trade buckshot for a single high powered slug
