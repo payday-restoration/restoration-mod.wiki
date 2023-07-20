@@ -31,7 +31,6 @@
 			* Dragon's Breath and Tombstone Buckshot are unchanged
 	* While enabled, the effects of Shotgun Impact Aced are changed to instead increase the minimum damage of your shotgun as more pellets would reduce the amount of damage dealt per pellet
 
-
 # Weapons
 * Increased the headshot damage of the P90, MP7 and Five-seveN
 * LMG and MMG changes:
@@ -47,6 +46,7 @@
 	* PlayBONK and Mira's Night Hawk .50C
 	* \>:3's AMR-2
 	* \>:3's M712
+* Added a few weapon colors :^)
 
 
 # Skills
