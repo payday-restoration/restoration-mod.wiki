@@ -29,6 +29,7 @@
 				* No longer increases damage
 				* Total ammo is halved to counteract the consistent damage output
 			* Dragon's Breath and Tombstone Buckshot are unchanged
+	* While enabled, the effects of Shotgun Impact Aced are changed to instead increase the minimum damage of your shotgun as more pellets would reduce the amount of damage dealt per pellet
 
 
 # Weapons
