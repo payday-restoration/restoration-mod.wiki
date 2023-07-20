@@ -45,8 +45,8 @@
 			* If an enemy's headshot multiplier was 2.5x, the final multiplier would be 1.75x
 * BeardLib custom weapon support for:
 	* PlayBONK and Mira's Night Hawk .50C
-	* >:3's AMR-2
-	* >:3's M712
+	* \>:3's AMR-2
+	* \>:3's M712
 
 
 # Skills
