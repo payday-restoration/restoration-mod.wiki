@@ -46,7 +46,17 @@
 	* PlayBONK and Mira's Night Hawk .50C
 	* \>:3's AMR-2
 	* \>:3's M712
-* Added a few weapon colors :^)
+* Added a few weapon colors:
+	* Black Gold (Based off Gold Plated)
+	* Clean Gold (Based off Zink)
+	* Ceres Gold (Based off Gold & Fauna)
+	* Phased Gold (Based off Line Phased)
+	* Abstract Gold (Based off Abstract Red/Green)
+	* Pearl Gold (Based off Pink Pearl Grey)
+	* Fleur Gold (Based off Regal Wallpaper)
+	* Blue Gold (Based off Blue Iron)
+	* Liquid Gold (Based off Liquid Geode)
+	* Tiger Gold (Based off Storm; Requires Weapon Color Pack 2)
 
 
 # Skills
