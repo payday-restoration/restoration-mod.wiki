@@ -61,6 +61,7 @@
 
 # Difficulty Tweaks
 * On Death Sentence, Heavy Shotgunners will now carry semi-auto Benelli shotguns
+* Unique OMNIA Blackdozers can now spawn in Spring's squad on Mayhem-DW (Bendozers still spawn on DS)
 
 # Enemies
 * Made White Titandozers use Grenade Launchers when playing on Russian/Mexican heists (Mostly for Holiday Effects and consistency with factions)
