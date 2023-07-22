@@ -49,14 +49,25 @@
 * Added a few weapon colors:
 	* Black Gold (Based off Gold Plated)
 	* Clean Gold (Based off Zink)
+	* Camo Gold (Based off Desert Operation/Ocean Operation/Crypto/Leaf)
+	* Haze Gold (Based off Purple Haze/Heavy Rust)
+	* Digital Gold (Based off Conifer/Desert Pixel)
+	* Splinter Gold (Based off Narva)
+	* Urban Gold (Based off Urban Abstact/Blood Sunset/Rain Forest)
 	* Ceres Gold (Based off Gold & Fauna)
 	* Phased Gold (Based off Line Phased)
-	* Abstract Gold (Based off Abstract Red/Green)
+	* Abstract Dark Gold (Based off Abstract Red/Green)
+	* Abstract Light Gold (Based off Abstract Black/White)
 	* Pearl Gold (Based off Pink Pearl Grey)
 	* Fleur Gold (Based off Regal Wallpaper)
 	* Blue Gold (Based off Blue Iron)
 	* Liquid Gold (Based off Liquid Geode)
-	* Tiger Gold (Based off Storm; Requires Weapon Color Pack 2)
+	* Carbon Gold (Based off Diagonal Carbon)
+	* Tiger Gold (Based off Storm; Requires Weapon Color Pack 2\*)
+	* Pink Devil (Based off Friend; Requires Weapon Color Pack 2\*)
+	* Topography Gold (Based off Topography; Requires Jiu Feng Smuggler Pack 1\*)
+	* Warfare Gold (Based off Topography; Requires Jiu Feng Smuggler Pack 1\*)
+	* \*DLC requirements are at the request of OVERKILL
 
 
 # Skills
