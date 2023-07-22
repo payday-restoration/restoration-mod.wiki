@@ -46,7 +46,7 @@
 	* PlayBONK and Mira's Night Hawk .50C
 	* \>:3's AMR-2
 	* \>:3's M712
-* Added a few weapon colors:
+* Added a few weapon colors; they are marked with a dark Resmod "2" logo:
 	* Black Gold (Based off Gold Plated)
 	* Clean Gold (Based off Zink)
 	* Camo Gold (Based off Desert Operation/Ocean Operation/Crypto/Leaf)
@@ -67,7 +67,7 @@
 	* Pink Devil (Based off Friend; Requires Weapon Color Pack 2\*)
 	* Topography Gold (Based off Topography; Requires Jiu Feng Smuggler Pack 1\*)
 	* Warfare Gold (Based off Topography; Requires Jiu Feng Smuggler Pack 1\*)
-	* \*DLC requirements are at the request of OVERKILL
+	* \*DLC requirements are at the request of OVERKILL; Resmod custom colors that require a DLC will instead have a light Resmod "2" logo
 
 
 # Skills
