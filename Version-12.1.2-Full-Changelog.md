@@ -21,17 +21,17 @@
 				* No longer increases base damage; damage per-pellet is increased by virtue of having the total damage of all pellets being divided between less pellets, from 9 down to 6
 				* No total ammo penalty
 			* Flechettes
-				* Shotguns with Flechette rounds benefit from 200% of an enemy's headshot multiplier instead of the 25% of buckshot
+				* Shotguns with Flechette rounds benefit from 200% of an enemy's headshot multiplier instead of the 20% of buckshot
 					* Keep in mind Flechettes still reduce base damage in exchange for longer falloff and higher minimum damage
 			* Slugs 
-				* No longer increases damage; trade buckshot for a single high powered slug
-				* Light and Heavy shotguns with slugs benefit from 50% of an enemy's headshot multiplier instead of the 25% of buckshot
+				* No longer increases damage; trade the damage spread of buckshot for a single high powered slug
+				* Light and Heavy shotguns with slugs benefit from 50% of an enemy's headshot multiplier instead of the 20% of buckshot
 				* Total ammo is halved to counteract the consistent damage output
 			* FRAG-12
 				* No longer increases damage
 				* Total ammo is halved to counteract the consistent damage output
 			* Dragon's Breath and Tombstone Buckshot are unchanged
-	* While enabled, the effects of Shotgun Impact Aced are changed to instead increase the minimum damage of your shotgun as more pellets would reduce the amount of damage dealt per pellet
+	* While enabled, the effects of **Shotgun Impact Aced** are changed to instead increase the minimum damage of your shotgun as more pellets would reduce the amount of damage dealt per pellet
 
 # Weapons
 * Increased the headshot damage of the P90, MP7 and Five-seveN
