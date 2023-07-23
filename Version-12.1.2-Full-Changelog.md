@@ -12,6 +12,7 @@
 			* Auto shotguns go from 90 damage to 240\*; 80 total ammo to 60\*\*
 			* Light shotguns go from 120 damage to 360\*; 60 total ammo to 40\*\*
 			* Heavy shotguns go from 180 damage to 600\*; 40 total ammo to 24\*\*
+
 			\*Damage is divided across 9 pellets
 			\*\*Secondary shotguns have half the total ammo
 		* Ammo changes
