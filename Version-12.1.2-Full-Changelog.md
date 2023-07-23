@@ -14,6 +14,7 @@
 			* Heavy shotguns go from 180 damage to 600\*; 40 total ammo to 24\*\*
 
 			\*Damage is divided across 9 pellets
+
 			\*\*Secondary shotguns have half the total ammo
 		* Ammo changes
 			* 000 Buck
