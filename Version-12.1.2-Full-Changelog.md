@@ -63,11 +63,11 @@
 	* Blue Gold (Based off Blue Iron)
 	* Liquid Gold (Based off Liquid Geode)
 	* Carbon Gold (Based off Diagonal Carbon)
-	* Tiger Gold (Based off Storm; Requires Weapon Color Pack 2\*)
-	* Pink Devil (Based off Friend; Requires Weapon Color Pack 2\*)
-	* Topography Gold (Based off Topography; Requires Jiu Feng Smuggler Pack 1\*)
-	* Warfare Gold (Based off Topography; Requires Jiu Feng Smuggler Pack 1\*)
-	* \*DLC requirements are at the request of OVERKILL; Resmod custom colors that require a DLC will instead have a light Resmod "2" logo
+	* The following require the mentioned DLC; _this is at the request of OVERKILL_. Resmod custom colors that require a DLC will instead have a light Resmod "2" logo
+		* Tiger Gold (Based off Storm; **Requires Weapon Color Pack 2**)
+		* Pink Devil (Based off Friend; **Requires Weapon Color Pack 2**)
+		* Topography Gold (Based off Topography; **Requires Jiu Feng Smuggler Pack 1**)
+		* Warfare Gold (Based off Topography; **Requires Jiu Feng Smuggler Pack 1**)
 
 
 # Skills
