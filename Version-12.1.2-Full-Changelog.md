@@ -46,9 +46,10 @@
 			* If an enemy's headshot multiplier was 2.5x, the final multiplier would be 1.75x
 * BeardLib custom weapon support for:
 	* PlayBONK and Mira's Night Hawk .50C
+	* RCJ9000, PlayBONK and Captain Hamerica's MW2022 RM77
 	* \>:3's AMR-2
 	* \>:3's M712
-* Added a few weapon colors; they are marked with a dark Resmod "2" logo:
+* Added a... _few_ weapon colors; their icons are marked with a dark Resmod "2" logo:
 	* Black Gold (Based off Gold Plated)
 	* Clean Gold (Based off Zink)
 	* Camo Gold (Based off Desert Operation/Ocean Operation/Crypto/Leaf)
@@ -65,7 +66,7 @@
 	* Blue Gold (Based off Blue Iron)
 	* Liquid Gold (Based off Liquid Geode)
 	* Carbon Gold (Based off Diagonal Carbon)
-	* The following require the mentioned DLC; _this is at the request of OVERKILL_. Resmod custom colors that require a DLC will instead have a light Resmod "2" logo
+	* The following require the mentioned DLC due to using DLC-only assets; _this is at the request of OVERKILL_. Resmod custom colors that require a DLC will instead have a light Resmod "2" logo on their icons:
 		* Tiger Gold (Based off Storm; **Requires Weapon Color Pack 2**)
 		* Pink Devil (Based off Friend; **Requires Weapon Color Pack 2**)
 		* Topography Gold (Based off Topography; **Requires Jiu Feng Smuggler Pack 1**)
