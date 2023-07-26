@@ -49,6 +49,8 @@
 	* RCJ9000, PlayBONK and Captain Hamerica's MW2022 RM77
 	* \>:3's AMR-2
 	* \>:3's M712
+	* Hoppip's Megumin Staff
+	* NotSoIrish's Jagdkommando Tri-Dagger
 * Added a... _few_ weapon colors; their icons are marked with a dark Resmod "2" logo:
 	* Black Gold (Based off Gold Plated)
 	* Clean Gold (Based off Zink)
