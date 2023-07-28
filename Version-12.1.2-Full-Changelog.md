@@ -2,6 +2,9 @@
 * Updated localization files
 
 # Extra Options
+* The multi-choice option for weapon renames is now functionally\* complete and you can now use vanilla names or utilize your own weapon renaming mod(s)
+
+	\*"Real Weapon Names" is still a WIP
 * Added an experimental/WIP toggle to change shotguns to use a per-pellet damage model as opposed the the vanilla "1 pellet = full damage" system
 	* While enabled, shotgun damage is greatly increased but they only benefit from 20% of an enemy's headshot multiplier
 		* Calculation goes as: ((X - 1) * 0.2) + 1, where X = enemy headshot multiplier
