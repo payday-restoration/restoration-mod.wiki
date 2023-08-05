@@ -35,7 +35,7 @@
 				* No longer increases damage
 				* Total ammo is halved to counteract the consistent damage output
 			* Dragon's Breath and Tombstone Buckshot are unchanged
-	* While enabled, the effects of **Shotgun Impact Aced** are changed to instead increase the minimum damage of your shotgun as more pellets would reduce the amount of damage dealt per pellet
+	* The effects of **Shotgun Impact Aced** has been changed to instead increase the minimum damage of your shotgun as the original effect of gaining more pellets would reduce the amount of damage dealt per pellet
 * Increased the headshot damage of the P90, MP7 and Five-seveN
 * LMG and MMG changes:
 	* Faster ADS speeds
@@ -70,7 +70,7 @@
 	* Blue Gold (Based off Blue Iron)
 	* Liquid Gold (Based off Liquid Geode)
 	* Carbon Gold (Based off Diagonal Carbon)
-	* The following require the mentioned DLC due to using DLC-only assets; _this is at the request of OVERKILL_. Resmod custom colors that require a DLC will instead have a light Resmod "2" logo on their icons:
+	* The following require the mentioned DLC due to using DLC-only assets to some degree; _this is at the request of OVERKILL_. Resmod custom colors that require a DLC will instead have a light Resmod "2" logo on their icons:
 		* Tiger Gold (Based off Storm; **Requires Weapon Color Pack 2**)
 		* Pink Devil (Based off Friend; **Requires Weapon Color Pack 2**)
 		* Topography Gold (Based off Topography; **Requires Jiu Feng Smuggler Pack 1**)
