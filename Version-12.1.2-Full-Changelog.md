@@ -3,7 +3,10 @@
 
 # Extra Options
 * The multi-choice option for weapon renames is now functionally complete ("Real Weapon Names" is still a WIP) and you can now switch to using vanilla names/utilize your own weapon renaming mod(s)
-* Added an experimental/WIP toggle to change shotguns to use a per-pellet damage model as opposed the the vanilla "1 pellet = full damage" system
+
+# Weapons
+
+* Shotguns now to use a per-pellet damage model as opposed the the vanilla "1 pellet = full damage" system
 	* While enabled, shotgun damage is greatly increased but they only benefit from 20% of an enemy's headshot multiplier
 		* Calculation goes as: ((X - 1) * 0.2) + 1, where X = enemy headshot multiplier
 			* If an enemy's headshot multiplier was 2.5x, the final multiplier would be 1.3x
@@ -33,8 +36,6 @@
 				* Total ammo is halved to counteract the consistent damage output
 			* Dragon's Breath and Tombstone Buckshot are unchanged
 	* While enabled, the effects of **Shotgun Impact Aced** are changed to instead increase the minimum damage of your shotgun as more pellets would reduce the amount of damage dealt per pellet
-
-# Weapons
 * Increased the headshot damage of the P90, MP7 and Five-seveN
 * LMG and MMG changes:
 	* Faster ADS speeds
