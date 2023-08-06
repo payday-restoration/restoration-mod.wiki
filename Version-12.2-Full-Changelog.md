@@ -27,7 +27,7 @@
 				* Pellet count is reduced from 9 to 6
 			* Flechettes
 				* Reduces base damage by 80/120/200 for auto/light/heavy shotguns
-				* Increases headshot damage by 50%
+				* Increases headshot damage by 50%; this means that only bodyshots see a damage reduction
 				* Enemy headshot multiplier penalty is removed
 				* Minimum damage is increased by 4.5x/4x/3x for auto/light/heavy shotguns
 				* Hipfire spread is reduced by 25%
