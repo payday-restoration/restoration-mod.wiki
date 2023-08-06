@@ -21,7 +21,7 @@
 			\*\*Secondary shotguns have half the total ammo
 		* Ammo changes
 			* 000 Buck
-				* Increases base damage by 120
+				* Increases max damage by 120; minimum damage is unchanged
 				* Total ammo and pickup is reduced
 				* Reduces minimum damage range
 				* Pellet count is reduced from 9 to 6
@@ -37,11 +37,11 @@
 				* No longer increases damage; trade the damage spread of buckshot for a single high powered slug
 				* Light and Heavy shotguns with slugs benefit from 50% of an enemy's headshot multiplier instead of the 20% of buckshot
 				* Heavy shotguns with slugs can pierce Titan Shields
-				* Total ammo is halved to counteract the consistent damage output
+				* Total ammo is halved and pickup is reduced to counteract the consistent damage output
 			* FRAG-12
 				* No longer increases damage; trade the damage spread of buckshot for a single high explosive slug
 				* Cannot headshot
-				* Total ammo is halved to counteract the consistent damage output
+				* Total ammo is halved and pickup is reduced to counteract the consistent damage output
 	* The effects of **Shotgun Impact Aced** has been changed to instead increase the minimum damage of your shotgun as the original effect of gaining more pellets would reduce the amount of damage dealt per pellet
 * Increased the headshot damage of the P90, MP7 and Five-seveN
 * LMG and MMG changes:
