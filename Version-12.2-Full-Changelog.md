@@ -12,7 +12,6 @@
 			* If an enemy's headshot multiplier was 2.5x, the final multiplier would be 1.3x
 		* While firing multiple projectiles: hipfire spread is slightly more accurate, ADS spread is slightly less accurate
 		* Shotgun damage changes
-			* Damage ranges are slightly reduced
 			* Auto shotguns go from 90 damage to 240\*; 80 total ammo to 60\*\*
 			* Light shotguns go from 120 damage to 360\*; 60 total ammo to 40\*\*
 			* Heavy shotguns go from 180 damage to 600\*; 40 total ammo to 24\*\*
