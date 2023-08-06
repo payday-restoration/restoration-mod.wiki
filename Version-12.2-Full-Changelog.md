@@ -37,6 +37,7 @@
 			* Slugs 
 				* No longer increases damage; trade the damage spread of buckshot for a single high powered slug
 				* Light and Heavy shotguns with slugs benefit from 50% of an enemy's headshot multiplier instead of the 20% of buckshot
+				* Heavy shotguns with slugs can pierce Titan Shields
 				* Total ammo is halved to counteract the consistent damage output
 			* FRAG-12
 				* No longer increases damage; trade the damage spread of buckshot for a single high explosive slug
