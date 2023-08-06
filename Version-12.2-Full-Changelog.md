@@ -22,16 +22,17 @@
 			\*\*Secondary shotguns have half the total ammo
 		* Ammo changes
 			* 000 Buck
-				* Increases base damage by 120; total ammo is scaled as needed
-				* Increases maximum damage range
-				* Reduces minimum damage range (damage falls off faster beyond max damage range)
+				* Increases base damage by 120
+				* Total ammo and pickup is reduced
+				* Reduces minimum damage range
 				* Pellet count is reduced from 9 to 6
 			* Flechettes
 				* Reduces base damage by 80/120/200 for auto/light/heavy shotguns
+				* Increases headshot damage by 50%
+				* Enemy headshot multiplier penalty is removed
 				* Minimum damage is increased by 4.5x/4x/3x for auto/light/heavy shotguns
-				* Hipfire spread is reduced by 50%
+				* Hipfire spread is reduced by 25%
 				* "Pellet" count is increased from 9 to 12
-				* Flechette rounds benefit from 200% of an enemy's headshot multiplier instead of the 20% of buckshot
 			* Dragon's Breath and Tombstone Buckshot are unchanged beyond having the same base damage scaling of Flechette rounds
 			* Slugs 
 				* No longer increases damage; trade the damage spread of buckshot for a single high powered slug
