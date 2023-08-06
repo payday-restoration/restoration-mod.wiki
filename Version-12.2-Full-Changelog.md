@@ -85,17 +85,22 @@
 
 # Mutators
 * Updated the More Donuts+ mutator. 
-	* It now features restored unused Reaper LPF that spawns in Russian/Mexican heists as well as Zombie LPFs in Halloween heists. 
+	* It now features restored unused Reaper LPF that spawns in Russian/Mexican heists as well as Zombie LPFs in Halloween heists.
+* Updated Budget Costs mutator.
+        * Captain Winters now spawn with unique OMNIA Shields (replace Phalanx Minions) and Grenadiers (replace Titan Snipers)
 
 # Difficulty Tweaks
 * On Death Sentence, Heavy Shotgunners will now carry semi-auto Benelli shotguns
 * Unique OMNIA Blackdozers can now spawn in Spring's squad on Mayhem-DW (Bendozers still spawn on DS)
+* Spring's minigun now has knockback bullets
 
 # Enemies
 * Made White Titandozers use Grenade Launchers when playing on Russian/Mexican heists (Mostly for Holiday Effects and consistency with factions)
+* Added the SFPD Faction
 
 # Heists
 * Added a delay to spawns in Pipe Arena in Crude Awakening Heist
+* Fixed some stuff with Rats Heist
 
 # Buge Fixes
 * Fix the A5 scope for the Repeater 1873 missing a zoom description
@@ -104,3 +109,4 @@
 * Fixed Reaper Cloaker's light being green up close for clients
 * Fixed a contour issue with Reaper Bravo's glowing eyes
 * Fixed Clone Army Mutator crashing on lower difficulties while having Grenadiers/Medics to spawn
+* Fixed Clone Army and BBF Mutators crashing while having Dozers in LAPD/FBI Faction on Mayhem and Death Wish
