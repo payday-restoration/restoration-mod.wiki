@@ -22,19 +22,25 @@
 			\*\*Secondary shotguns have half the total ammo
 		* Ammo changes
 			* 000 Buck
-				* No longer increases base damage; damage per-pellet is increased by virtue of having the total damage of all pellets being divided between less pellets, from 9 down to 6
-				* No total ammo penalty
+				* Increases base damage by 120; total ammo is scaled as needed
+				* Increases maximum damage range
+				* Reduces minimum damage range (damage falls off faster beyond max damage range)
+				* Pellet count is reduced from 9 to 6
 			* Flechettes
-				* Shotguns with Flechette rounds benefit from 200% of an enemy's headshot multiplier instead of the 20% of buckshot
-					* Keep in mind Flechettes still reduce base damage in exchange for longer falloff and higher minimum damage
+				* Reduces base damage by 80/120/200 for auto/light/heavy shotguns
+				* Minimum damage is increased by 4.5x/4x/3x for auto/light/heavy shotguns
+				* Hipfire spread is reduced by 50%
+				* "Pellet" count is increased from 9 to 12
+				* Flechette rounds benefit from 200% of an enemy's headshot multiplier instead of the 20% of buckshot
+			* Dragon's Breath and Tombstone Buckshot are unchanged beyond having the same base damage scaling of Flechette rounds
 			* Slugs 
 				* No longer increases damage; trade the damage spread of buckshot for a single high powered slug
 				* Light and Heavy shotguns with slugs benefit from 50% of an enemy's headshot multiplier instead of the 20% of buckshot
 				* Total ammo is halved to counteract the consistent damage output
 			* FRAG-12
-				* No longer increases damage
+				* No longer increases damage; trade the damage spread of buckshot for a single high explosive slug
+				* Cannot headshot
 				* Total ammo is halved to counteract the consistent damage output
-			* Dragon's Breath and Tombstone Buckshot are unchanged
 	* The effects of **Shotgun Impact Aced** has been changed to instead increase the minimum damage of your shotgun as the original effect of gaining more pellets would reduce the amount of damage dealt per pellet
 * Increased the headshot damage of the P90, MP7 and Five-seveN
 * LMG and MMG changes:
