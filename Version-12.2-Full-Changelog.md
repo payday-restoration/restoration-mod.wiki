@@ -7,7 +7,7 @@
 # Weapons
 
 * Shotguns now to use a per-pellet damage model as opposed the the vanilla "1 pellet = full damage" system
-	* While enabled, shotgun damage is greatly increased but they only benefit from 20% of an enemy's headshot multiplier
+	* Shotgun damage is greatly increased but now they only benefit from 20% of an enemy's headshot multiplier
 		* Calculation goes as: ((X - 1) * 0.2) + 1, where X = enemy headshot multiplier
 			* If an enemy's headshot multiplier was 2.5x, the final multiplier would be 1.3x
 		* While firing multiple projectiles: hipfire spread is slightly more accurate, ADS spread is slightly less accurate
