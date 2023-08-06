@@ -87,7 +87,7 @@
 * Updated the More Donuts+ mutator. 
 	* It now features restored unused Reaper LPF that spawns in Russian/Mexican heists as well as Zombie LPFs in Halloween heists.
 * Updated Budget Costs mutator.
-	* Captain Winters now spawn with unique OMNIA Shields (replace Phalanx Minions) and Grenadiers (replace Titan Snipers)
+	 * Captain Winters now spawn with unique OMNIA Shields (replace Phalanx Minions) and Grenadiers (replace Titan Snipers)
 
 # Difficulty Tweaks
 * On Death Sentence, Heavy Shotgunners will now carry semi-auto Benelli shotguns
