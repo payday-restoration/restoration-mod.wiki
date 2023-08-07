@@ -3,6 +3,8 @@
 
 # Extra Options
 * The multi-choice option for weapon renames is now functionally complete ("Real Weapon Names" is still a WIP) and you can now switch to using vanilla names/utilize your own weapon renaming mod(s)
+* Split "Super Cereal Mode" into separate weapons/gameplay and text toggles labelled "Super Cereal Weapons" and "Super Cereal Text", respectively
+* Added a Sub-Menu to force enable certain easter egg texts.
 
 # Weapons
 
