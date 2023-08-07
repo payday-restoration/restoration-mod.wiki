@@ -35,8 +35,8 @@
 			* Dragon's Breath and Tombstone Buckshot are unchanged beyond having the same base damage scaling of Flechette rounds
 			* Slugs 
 				* No longer increases damage; trade the damage spread of buckshot for a single high powered slug
-				* Light and Heavy shotguns with slugs benefit from 50% of an enemy's headshot multiplier instead of the 20% of buckshot
-				* Heavy shotguns with slugs can pierce Titan Shields
+				* Light shotguns with slugs benefit from 50% of an enemy's headshot multiplier instead of the 20% of buckshot
+				* Heavy shotguns with slugs benefit from 80% of an enemy's headshot multiplier instead of the 20% of buckshot and they can pierce Titan Shields
 				* Total ammo is halved and pickup is reduced to counteract the consistent damage output
 			* FRAG-12
 				* No longer increases damage; trade the damage spread of buckshot for a single high explosive slug
