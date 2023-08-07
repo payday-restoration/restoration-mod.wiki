@@ -33,7 +33,8 @@
 			* Minimum damage is increased by 4.5x/4x/3x for auto/light/heavy shotguns
 			* Hipfire spread is reduced by 25%
 			* "Pellet" count is increased from 9 to 12
-		* Dragon's Breath and Tombstone Buckshot are unchanged beyond having the same base damage scaling of Flechette rounds
+			* Pickup is reduced
+		* Dragon's Breath and Tombstone Buckshot are unchanged beyond having the same base damage scaling of Flechette rounds and a slight pickup reduction
 		* Slugs 
 			* No longer increases damage; trade the damage spread of buckshot for a single high powered slug
 			* Auto shotguns:
