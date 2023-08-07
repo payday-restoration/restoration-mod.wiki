@@ -10,44 +10,45 @@
 	* Shotgun damage is greatly increased but now they only benefit from 20% of an enemy's headshot multiplier
 		* Calculation goes as: ((X - 1) * 0.2) + 1, where X = enemy headshot multiplier
 			* If an enemy's headshot multiplier was 2.5x, the final multiplier would be 1.3x
-		* While firing multiple projectiles: hipfire spread is slightly more accurate, ADS spread is slightly less accurate
-		* Shotgun damage changes
-			* Auto shotguns go from 90 damage to 240\*; 80 total ammo to 60\*\*
-			* Light shotguns go from 120 damage to 360\*; 60 total ammo to 40\*\*
-			* Heavy shotguns go from 180 damage to 600\*; 40 total ammo to 24\*\*
+	* While firing multiple projectiles: hipfire spread is slightly more accurate, ADS spread is slightly less accurate
+	* Shotgun damage changes
+		* Auto shotguns go from 90 damage to 240\*; 80 total ammo to 60\*\*
+		* Light shotguns go from 120 damage to 360\*; 60 total ammo to 40\*\*
+		* Heavy shotguns go from 180 damage to 600\*; 40 total ammo to 24\*\*
 
-			\*Damage is divided across 9 pellets
+		\*Damage is divided across 9 pellets
 
-			\*\*Secondary shotguns have half the total ammo
-		* Ammo changes
-			* 000 Buck
-				* Increases max damage by 120; minimum damage is unchanged
-				* Total ammo and pickup is reduced
-				* Reduces minimum damage range
-				* Pellet count is reduced from 9 to 6
-			* Flechettes
-				* Reduces base damage by 80/120/200 for auto/light/heavy shotguns
-				* Increases headshot damage by 50%; this means that only bodyshots see a damage reduction
-				* Enemy headshot multiplier penalty is removed
-				* Minimum damage is increased by 4.5x/4x/3x for auto/light/heavy shotguns
-				* Hipfire spread is reduced by 25%
-				* "Pellet" count is increased from 9 to 12
-			* Dragon's Breath and Tombstone Buckshot are unchanged beyond having the same base damage scaling of Flechette rounds
-			* Slugs 
-				* No longer increases damage; trade the damage spread of buckshot for a single high powered slug
-				* Auto shotguns:
-					* Gain 80% AP and can pierce walls and enemies
-				* Light shotguns:
-					* Benefit from 50% of an enemy's headshot multiplier instead of the 20% of buckshot
-					* Gain 100% AP and can pierce shields, walls and multiple enemies
-				* Heavy shotguns:
-					* Benefit from 80% of an enemy's headshot multiplier instead of the 20% of buckshot
-					* Gain 100% AP and can pierce shields, titan shields, walls and multiple enemies
+		\*\*Secondary shotguns have half the total ammo
+	* Total ammo for shotguns now exceeds the standard total ammo rules (they now how 2x the ammo vs damage, same as LMG/MMGs) to help counteract the inconsistencies of a per-pellet system
+	* Ammo changes
+		* 000 Buck
+			* Increases max damage by 120; minimum damage is unchanged
+			* Total ammo and pickup is reduced
+			* Reduces minimum damage range
+			* Pellet count is reduced from 9 to 6
+		* Flechettes
+			* Reduces base damage by 80/120/200 for auto/light/heavy shotguns
+			* Increases headshot damage by 50%; this means that only bodyshots see a damage reduction
+			* Enemy headshot multiplier penalty is removed
+			* Minimum damage is increased by 4.5x/4x/3x for auto/light/heavy shotguns
+			* Hipfire spread is reduced by 25%
+			* "Pellet" count is increased from 9 to 12
+		* Dragon's Breath and Tombstone Buckshot are unchanged beyond having the same base damage scaling of Flechette rounds
+		* Slugs 
+			* No longer increases damage; trade the damage spread of buckshot for a single high powered slug
+			* Auto shotguns:
+				* Gain 80% AP and can pierce walls and enemies
+			* Light shotguns:
+				* Benefit from 50% of an enemy's headshot multiplier instead of the 20% of buckshot
+				* Gain 100% AP and can pierce shields, walls and multiple enemies
+			* Heavy shotguns:
+				* Benefit from 80% of an enemy's headshot multiplier instead of the 20% of buckshot
+				* Gain 100% AP and can pierce shields, titan shields, walls and multiple enemies
 				* Total ammo is halved and pickup is reduced to counteract the consistent damage output
-			* FRAG-12
-				* No longer increases damage; trade the damage spread of buckshot for a single high explosive slug
-				* Cannot headshot
-				* Total ammo is halved and pickup is reduced to counteract the consistent damage output
+		* FRAG-12
+			* No longer increases damage; trade the damage spread of buckshot for a single high explosive slug
+			* Cannot headshot
+			* Total ammo is halved and pickup is reduced to counteract the consistent damage output
 	* The effects of **Shotgun Impact Aced** has been changed to instead increase the minimum damage of your shotgun as the original effect of gaining more pellets would reduce the amount of damage dealt per pellet
 * Increased the headshot damage of the P90, MP7 and Five-seveN
 * LMG and MMG changes:
