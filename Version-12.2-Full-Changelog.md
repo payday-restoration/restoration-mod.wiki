@@ -45,7 +45,7 @@
 			* Heavy shotguns:
 				* Benefit from 80% of an enemy's headshot multiplier instead of the 20% of buckshot
 				* Gain 100% AP and can pierce shields, titan shields, walls and multiple enemies
-				* Total ammo is halved and pickup is reduced to counteract the consistent damage output
+			* Total ammo is halved and pickup is reduced to counteract the consistent damage output
 		* FRAG-12
 			* No longer increases damage; trade the damage spread of buckshot for a single high explosive slug
 			* Cannot headshot
