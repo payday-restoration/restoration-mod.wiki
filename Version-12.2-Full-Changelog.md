@@ -29,14 +29,21 @@
 			* Reduces minimum damage range
 			* Pellet count is reduced from 9 to 6
 		* Flechettes
-			* Reduces base damage by 80/120/200 for auto/light/heavy shotguns
-			* Increases headshot damage by 50%; this means that only bodyshots see a damage reduction
+			* Halves base damage
+			* Increases headshot damage by 100%; this means that only bodyshots see the above damage reduction
 			* Enemy headshot multiplier penalty is removed
 			* Minimum damage is increased by 4.5x/4x/3x for auto/light/heavy shotguns
 			* Hipfire spread is reduced by 25%
 			* "Pellet" count is increased from 9 to 12
 			* Pickup is reduced
-		* Dragon's Breath and Tombstone Buckshot are unchanged beyond having the same base damage scaling of Flechette rounds and a slight pickup reduction
+		* Dragon's Breath
+			* Reduces base damage by 80/120/200 for auto/light/heavy shotguns
+			* Slightly extends max damage range
+			* Reduces minimum damage range and minimum damage can reach 0
+			* DoT effects are unchanged
+		* Tombstone Buckshot
+			* Reduces base damage by 80/120/200 for auto/light/heavy shotguns
+			* DoT effects are unchanged
 		* Slugs 
 			* No longer increases damage; trade the damage spread of buckshot for a single high powered slug
 			* Auto shotguns:
