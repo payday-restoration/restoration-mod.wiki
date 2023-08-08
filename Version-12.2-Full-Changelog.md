@@ -32,7 +32,7 @@
 			* Halves base damage
 			* Increases headshot damage by 100%; this means that only bodyshots see the above damage reduction
 			* Enemy headshot multiplier penalty is removed
-			* Minimum damage is increased by 4.5x/4x/3x for auto/light/heavy shotguns
+			* Minimum damage is increased
 			* Hipfire spread is reduced by 25%
 			* "Pellet" count is increased from 9 to 12
 			* Pickup is reduced
