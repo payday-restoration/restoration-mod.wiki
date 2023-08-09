@@ -112,6 +112,14 @@
 	* It now features restored unused Reaper LPF that spawns in Russian/Mexican heists as well as Zombie LPFs in Halloween heists.
 * Updated Budget Costs mutator.
 	 * Captain Winters now spawn with unique OMNIA Shields (replace Phalanx Minions) and Grenadiers (replace Titan Snipers)
+* Added some of the Crime Spree modifiers to mutators including:
+	 * Dodge This! (Vet Cops now dodge all of your bullets)
+	 * Сonjurer (Cloakers melee attack now cuff you)
+	 * Fast Response (Police Assaults now start at maximum intensity)
+	 * Taser Overcharge (Tasers no longer have an aim delay when attempting to stun players)
+	 * Kamikaze (Grenadiers now explode on death)
+	 * Dazzling Ninja (Cloakers have a chance to drop a flashbang when they dodge)
+	 * Pesticide Supplies (Smoke grenades are now replaced with tear gas)
 
 # Difficulty Tweaks
 * On Death Sentence, Heavy Shotgunners will now carry semi-auto Benelli shotguns
@@ -134,3 +142,4 @@
 * Fixed a contour issue with Reaper Bravo's glowing eyes
 * Fixed Clone Army Mutator crashing on lower difficulties while having Grenadiers/Medics to spawn
 * Fixed Clone Army and BBF Mutators crashing while having Dozers in LAPD/FBI Faction on Mayhem and Death Wish
+* Fixed some Crime Spree modifiers not working as intendent like Taser Overcharge or Dodge This
