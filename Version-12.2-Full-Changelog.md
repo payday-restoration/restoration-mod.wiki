@@ -120,6 +120,8 @@
 	 * Kamikaze (Grenadiers now explode on death)
 	 * Dazzling Ninja (Cloakers have a chance to drop a flashbang when they dodge)
 	 * Pesticide Supplies (Smoke grenades are now replaced with tear gas)
+	 * Rabid Shooters (Titan Snipers and their equivalents will now fire their rifles on full auto at close range)
+	 * Eagle Eye (Snipers now aim their rifles 100% faster)
 
 # Difficulty Tweaks
 * On Death Sentence, Heavy Shotgunners will now carry semi-auto Benelli shotguns
