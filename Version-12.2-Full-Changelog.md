@@ -124,7 +124,7 @@
 	 * Eagle Eye (Snipers now aim their rifles 100% faster)
 
 # Difficulty Tweaks
-* On Death Sentence, Heavy Shotgunners will now carry semi-auto Benelli shotguns
+* On Death Sentence, Heavy Shotgunners now carry semi-auto Benelli shotguns
 * Unique OMNIA Blackdozers can now spawn in Spring's squad on Mayhem-DW (Bendozers still spawn on DS)
 * Spring's minigun now has knockback bullets
 * Tasers no longer downs the last man standing
