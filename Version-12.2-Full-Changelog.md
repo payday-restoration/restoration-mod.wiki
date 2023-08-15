@@ -128,7 +128,7 @@
 * Unique OMNIA Blackdozers can now spawn in Spring's squad on Mayhem-DW (Bendozers still spawn on DS)
 * Spring's minigun now has knockback bullets
 * Tasers no longer down the last man standing
-* Captain Autumn no longer cuffs the last man standing
+* Captain Autumn no longer melee-cuffs the last man standing
 
 # Enemies
 * Made White Titandozers use Grenade Launchers when playing on Russian/Mexican heists (Mostly for Holiday Effects and consistency with factions)
