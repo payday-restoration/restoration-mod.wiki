@@ -129,6 +129,7 @@
 * Spring's minigun now has knockback bullets
 * Tasers no longer down the last man standing
 * Captain Autumn no longer melee-cuffs the last man standing
+* Skulldozers can now push back players with their LMGs on Death Sentence
 
 # Enemies
 * Made White Titandozers use Grenade Launchers when playing on Russian/Mexican heists (Mostly for Holiday Effects and consistency with factions)
@@ -138,6 +139,7 @@
 * Fixed some stuff with Rats Heist
 
 # Buge Fixes
+* Updated for U239
 * Fix the A5 scope for the Repeater 1873 missing a zoom description
 * Fixed firing an open bolt weapon on full auto with only 1 round in the mag locking you out from some inputs
 * Fixed possible LOD issues with Reaper faction on DW and above
