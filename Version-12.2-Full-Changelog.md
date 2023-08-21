@@ -129,10 +129,13 @@
 * Spring's minigun now has knockback bullets
 * Tasers no longer down the last man standing
 * Captain Autumn no longer melee-cuffs the last man standing
-* Skulldozers can now push back players with their LMGs on Death Sentence
+* Bulldozers can now spawn in pairs on Death Sentence
 
 # Enemies
 * Made White Titandozers use Grenade Launchers when playing on Russian/Mexican heists (Mostly for Holiday Effects and consistency with factions)
+* Reworked Bulldozers to be unique and have their own abilities:
+	 * Black and Medicdozers now move faster than any other dozer types
+	 * Skulldozers have 25% increased HP (Up to 12500 HP on DS), can push back players (on DW and DS) but move as slow as Titandozers
 
 # Heists
 * Added a delay to spawns in Pipe Arena in Crude Awakening Heist
@@ -148,3 +151,4 @@
 * Fixed Clone Army Mutator crashing on lower difficulties while having Grenadiers/Medics to spawn
 * Fixed Clone Army and BBF Mutators crashing while having Dozers in LAPD/FBI Faction on Mayhem and Death Wish
 * Fixed some Crime Spree modifiers not working as intendent like Taser Overcharge or Dodge This
+* Fixed Texas Bronco Cop having vanilla model for clients
