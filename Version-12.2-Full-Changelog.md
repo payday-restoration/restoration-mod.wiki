@@ -4,7 +4,13 @@
 # Extra Options
 * The multi-choice option for weapon renames is now functionally complete ("Real Weapon Names" is still a WIP) and you can now switch to using vanilla names/utilize your own weapon renaming mod(s)
 * Split "Super Cereal Mode" into separate weapons/gameplay and text toggles labelled "Super Cereal Weapons" and "Super Cereal Text", respectively
-* Added a Sub-Menu to force enable certain easter egg texts.
+* Added a Sub-Menu to force enable certain easter egg texts
+* Added a toggle only HIDES foregrips in the blackmarket weapon modding UI and does not remove them from being usable attachments.
+	* Do note this hides ALL "vertical_grip" type attachments regardless of source and applicable weapon
+
+# UI
+
+* Firemode display in Blackmarket UI now considers attachments that alter possible firemodes
 
 # Weapons
 
