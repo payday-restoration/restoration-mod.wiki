@@ -15,9 +15,9 @@
 # Weapons
 
 * Shotguns now to use a per-pellet damage model as opposed the the vanilla "1 pellet = full damage" system
-	* Shotgun damage is greatly increased but now they only benefit from 40% of an enemy's headshot multiplier
-		* Calculation goes as: ((X - 1) * 0.4) + 1, where X = enemy headshot multiplier
-			* If an enemy's headshot multiplier was 2.5x, the final multiplier would be 1.6x
+	* Shotgun damage is greatly increased but now auto/light/heavy shotguns only benefit from 50/65/80% of an enemy's headshot multiplier
+		* Calculation goes as: ((X - 1) * Y) + 1, where X = enemy headshot multiplier and Y = the shotgun's enemy headshot multiplier (0.5/0.65/0.8)
+			* If using an auto shotgun (0.5x/50%) and an enemy's headshot multiplier was 2.5x, the final multiplier would be 1.75x
 	* While firing multiple projectiles: hipfire spread is slightly more accurate, ADS spread is slightly less accurate
 	* Shotgun damage changes
 		* Auto shotguns go from 90 damage to 240\*; 80 total ammo to 60\*\*
@@ -32,7 +32,7 @@
 		* 000 Buck
 			* Increases max damage by 120; minimum damage is unchanged
 			* Total ammo and pickup is reduced
-			* Reduces minimum damage range
+			* Stronger falloff past max damage range
 			* Pellet count is reduced from 9 to 6
 		* Flechettes
 			* Halves base damage
@@ -55,10 +55,8 @@
 			* Auto shotguns:
 				* Gain 80% AP and can pierce walls and enemies
 			* Light shotguns:
-				* Benefit from 60% of an enemy's headshot multiplier instead of the 40% of buckshot
 				* Gain 100% AP and can pierce shields, walls and multiple enemies
 			* Heavy shotguns:
-				* Benefit from 80% of an enemy's headshot multiplier instead of the 40% of buckshot
 				* Gain 100% AP and can pierce shields, titan shields, walls and multiple enemies
 			* Total ammo is halved and pickup is reduced to counteract the consistent damage output
 		* FRAG-12
@@ -67,6 +65,7 @@
 			* Total ammo is halved and pickup is reduced to counteract the consistent damage output
 	* The effects of **Shotgun Impact Aced** has been changed to instead increase the minimum damage of your shotgun as the original effect of gaining more pellets would reduce the amount of damage dealt per pellet
 * Increased the headshot damage of the P90, MP7 and Five-seveN
+* Increased the range of DMRs on semi-auto by 15%
 * LMG and MMG changes:
 	* Faster ADS speeds
 	* Reduced movement penalties
@@ -76,6 +75,7 @@
 	* They only benefit from 50% of an enemy's headshot multiplier
 		* Calculation goes as: ((X - 1) * 0.5) + 1, where X = enemy headshot multiplier
 			* If an enemy's headshot multiplier was 2.5x, the final multiplier would be 1.75x
+* Re-enabled the use of the Cash Blaster and Flintlock Rifle
 * BeardLib custom weapon support for:
 	* PlayBONK and Mira's Night Hawk .50C
 	* RCJ9000, PlayBONK and Captain Hamerica's MW2022 RM77
@@ -108,10 +108,12 @@
 
 
 # Skills
-* 
+* Pigeon Shooter:
+	* Moved the 50% ADS strafe speed bonus to Moving Target Basic
+	* New Basic effect grants shotguns +25% Armor Piercing (stacks with other AP skills/ammo, caps at 100%) and the ability to shoot through 1 enemy per pellet
 
 # Perk Decks
-* 
+* N/A
 
 # Mutators
 * Updated the More Donuts+ mutator. 
