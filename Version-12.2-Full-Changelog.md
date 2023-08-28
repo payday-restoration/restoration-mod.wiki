@@ -5,13 +5,14 @@
 * The multi-choice option for weapon renames is now functionally complete ("Real Weapon Names" is still a WIP) and you can now switch to using vanilla names/utilize your own weapon renaming mod(s)
 * Split "Super Cereal Mode" into separate weapons/gameplay and text toggles labelled "Super Cereal Weapons" and "Super Cereal Text", respectively
 * Added a Sub-Menu to force enable certain easter egg texts
+	* Forcing easter egg text overrides "Super Cereal Text"
 * Added a toggle only HIDES foregrips in the blackmarket weapon modding UI and does not remove them from being usable attachments.
 	* Do note this hides ALL "vertical_grip" type attachments regardless of source and applicable weapon
 
 # UI
 
 * Firemode display in Blackmarket UI now considers attachments that alter possible firemodes
-* Weapons that fire multiple individual projectiles per shot (excluding weapons that only have multishot on certain firemodes) now mention how their damage is divided.
+* Weapons that fire multiple individual projectiles per shot (excluding weapons that only have multishot when switching off the initial firemode like the Hailstorm Mk.5) now mention how their damage is divided.
 
 # Weapons
 
@@ -35,14 +36,13 @@
 			* Increases max damage by 120; minimum damage is unchanged
 			* Total ammo and pickup is reduced
 			* Stronger falloff past max damage range
-			* Pellet count is reduced from 9 to 6
+			* Projectile count is reduced from 9 to 6
 		* Flechettes
-			* Halves base damage
-			* Increases headshot damage by 100%; this means that only bodyshots see the above damage reduction
+			* Halves base damage but Increases headshot damage by 100%; effectively this means that only bodyshots see the damage reduction
 			* Enemy headshot multiplier penalty is removed
 			* Minimum damage is increased
-			* Hipfire spread is reduced by 25%
-			* "Pellet" count is increased from 9 to 12
+			* Hipfire spread is reduced by 35%
+			* Projectile count is increased from 9 to 12
 			* Pickup is reduced
 		* Dragon's Breath
 			* Reduces base damage by 80/120/200 for auto/light/heavy shotguns
@@ -76,7 +76,7 @@
 	* They only benefit from 50% of an enemy's headshot multiplier
 		* Calculation goes as: ((X - 1) * 0.5) + 1, where X = enemy headshot multiplier
 			* If an enemy's headshot multiplier was 2.5x, the final multiplier would be 1.75x
-* Re-enabled the use of the Cash Blaster and Flintlock Rifle
+* Re-enabled the use of the Cash Blaster, Flintlock Rifle and HAM-er
 * BeardLib custom weapon support for:
 	* PlayBONK and Mira's Night Hawk .50C
 	* RCJ9000, PlayBONK and Captain Hamerica's MW2022 RM77
@@ -153,9 +153,9 @@
 * Fixed some stuff with Rats Heist
 
 # Buge Fixes
-* Updated for U239
+* Updated for U239.3
 * Fix the A5 scope for the Repeater 1873 missing a zoom description
-* Fixed firing an open bolt weapon on full auto with only 1 round in the mag locking you out from some inputs
+* Fixed firing an open bolt weapon on full auto with only 1 round in the magazine locking you out from some inputs
 * Fixed possible LOD issues with Reaper faction on DW and above
 * Fixed Reaper Cloaker's light being green up close for clients
 * Fixed a contour issue with Reaper Bravo's glowing eyes
