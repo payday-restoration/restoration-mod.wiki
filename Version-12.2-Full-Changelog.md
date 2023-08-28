@@ -11,6 +11,7 @@
 # UI
 
 * Firemode display in Blackmarket UI now considers attachments that alter possible firemodes
+* Weapons that fire multiple individual projectiles per shot (excluding weapons that only have multishot on certain firemodes) now mention how their damage is divided.
 
 # Weapons
 
@@ -19,6 +20,7 @@
 		* Calculation goes as: ((X - 1) * Y) + 1, where X = enemy headshot multiplier and Y = the shotgun's enemy headshot multiplier (0.5/0.65/0.8)
 			* If using an auto shotgun (0.5x/50%) and an enemy's headshot multiplier was 2.5x, the final multiplier would be 1.75x
 	* While firing multiple projectiles: hipfire spread is slightly more accurate, ADS spread is slightly less accurate
+		* Auto and Heavy shotguns see less of the beneficial changes
 	* Shotgun damage changes
 		* Auto shotguns go from 90 damage to 240\*; 80 total ammo to 60\*\*
 		* Light shotguns go from 120 damage to 360\*; 60 total ammo to 40\*\*
@@ -63,7 +65,6 @@
 			* Trade the damage spread of buckshot for a single high explosive slug
 			* Cannot headshot
 			* Total ammo is halved and pickup is reduced to counteract the consistent damage output
-	* The effects of **Shotgun Impact Aced** has been changed to instead increase the minimum damage of your shotgun as the original effect of gaining more pellets would reduce the amount of damage dealt per pellet
 * Increased the headshot damage of the P90, MP7 and Five-seveN
 * Increased the range of DMRs on semi-auto by 15%
 * LMG and MMG changes:
@@ -108,6 +109,8 @@
 
 
 # Skills
+* Shotgun Impact
+	* Shotgun Impact Aced has been changed to instead increase the minimum damage of your shotgun as the original effect of gaining more pellets would reduce the amount of damage dealt per pellet
 * Pigeon Shooter:
 	* Moved the 50% ADS strafe speed bonus to Moving Target Basic
 	* New Basic effect grants shotguns +25% Armor Piercing (stacks with other AP skills/ammo, caps at 100%) and the ability to shoot through 1 enemy per pellet
