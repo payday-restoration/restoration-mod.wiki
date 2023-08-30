@@ -55,7 +55,7 @@
 		* Slugs 
 			* Trade the damage spread of buckshot for a single high powered slug
 			* Auto shotguns:
-				* Gain 80% AP and can pierce walls and enemies
+				* Gain 75% AP and can pierce walls and enemies
 			* Light shotguns:
 				* Gain 100% AP and can pierce shields, walls and multiple enemies
 			* Heavy shotguns:
