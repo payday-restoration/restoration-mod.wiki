@@ -114,6 +114,8 @@
 * Pigeon Shooter:
 	* Moved the 50% ADS strafe speed bonus to Moving Target Basic
 	* New Basic effect grants shotguns +25% Armor Piercing (stacks with other AP skills/ammo, caps at 100%) and the ability to shoot through 1 enemy per pellet
+* Moving Target:
+	* Basic now also provides a 50% ADS strafe speed bonus
 
 # Perk Decks
 * N/A
@@ -138,9 +140,10 @@
 * On Death Sentence, Heavy Shotgunners now carry semi-auto Benelli shotguns
 * Unique OMNIA Blackdozers can now spawn in Spring's squad on Mayhem-DW (Bendozers still spawn on DS)
 * Spring's minigun now has knockback bullets
-* Tasers no longer down the last man standing
+* Tasers electrocution attack no longer downs the last man standing
 * Captain Autumn no longer melee-cuffs the last man standing
-* Bulldozers can now spawn in pairs on Death Sentence
+* Captain Summers has been reworked; he is no longer (effectively) invincible while any member of his crew is alive and instead has incredibly high damage resistance that scales down as each member of his crew is killed off
+
 
 # Enemies
 * Made White Titandozers use Grenade Launchers when playing on Russian/Mexican heists (Mostly for Holiday Effects and consistency with factions)
