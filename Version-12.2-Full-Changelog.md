@@ -66,7 +66,11 @@
 			* Cannot headshot
 			* Total ammo is halved and pickup is reduced to counteract the consistent damage output
 * Increased the headshot damage of the P90, MP7 and Five-seveN
-* Increased the range of DMRs on semi-auto by 15%
+* Buffed DMRs:
+	* ADS speeds have been sped up
+	* Max damage range is increased
+	* While on semi-auto range is increased by 15% and damage through armor is increased by +25%
+* Slightly increased the fire rate of semi-auto snipers
 * LMG and MMG changes:
 	* Faster ADS speeds
 	* Reduced movement penalties
