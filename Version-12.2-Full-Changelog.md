@@ -120,6 +120,9 @@
 	* New Basic effect grants shotguns +25% Armor Piercing (stacks with other AP skills/ammo, caps at 100%) and the ability to shoot through 1 enemy per pellet
 * Moving Target:
 	* Basic now also provides a 50% ADS strafe speed bonus
+* Bullet Proof:
+	* Removed bonus armor on CTV/Flak for Bulletproof basic.
+		*As cute a reference it is, not necessary.
 
 # Perk Decks
 * N/A
@@ -147,7 +150,8 @@
 * Tasers electrocution attack no longer downs the last man standing
 * Captain Autumn no longer melee-cuffs the last man standing
 * Captain Summers has been reworked; he is no longer (effectively) invincible while any member of his crew is alive and instead has incredibly high damage resistance that scales down as each member of his crew is killed off
-
+* Slightly tweaked assault force curve. 
+	 * This gets tweaked a lot, but normal is lower and it gradually increases is the gist of it. 
 
 # Enemies
 * Made White Titandozers use Grenade Launchers when playing on Russian/Mexican heists (Mostly for Holiday Effects and consistency with factions)
