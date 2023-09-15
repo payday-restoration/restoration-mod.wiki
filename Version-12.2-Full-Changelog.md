@@ -122,7 +122,6 @@
 	* Basic now also provides a 50% ADS strafe speed bonus
 * Bullet Proof:
 	* Removed bonus armor on CTV/Flak for Bulletproof basic.
-		*As cute a reference it is, not necessary.
 
 # Perk Decks
 * N/A
