@@ -84,6 +84,7 @@
 * BeardLib custom weapon support for:
 	* PlayBONK and Mira's Night Hawk .50C
 	* RCJ9000, PlayBONK and Captain Hamerica's MW2022 RM77
+	* RCJ9000, PlayBONK, Offyerrocker and Nakima's Cyberpunk 2077 Malorian Arms 3516
 	* \>:3's AMR-2
 	* \>:3's M712
 	* Hoppip's Megumin Staff
