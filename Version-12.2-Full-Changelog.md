@@ -163,7 +163,7 @@
 * Fixed some stuff with Rats Heist
 
 # Buge Fixes
-* Updated for U239.3
+* Updated for U240.1
 * Fix the A5 scope for the Repeater 1873 missing a zoom description
 * Fixed firing an open bolt weapon on full auto with only 1 round in the magazine locking you out from some inputs
 * Fixed possible LOD issues with Reaper faction on DW and above
