@@ -3,16 +3,14 @@
 	* All Shotguns:
 		* Removed the blanket ADS speed increase they all had in favor of just applying it directly to shotguns
 	* Auto Shotguns:
-		* Reduced range slightly
-		* Reduced accuracy
-		* Reduced rate of fire
+		* Reduced range, accuracy and rate of fire
 		* No longer has the blanket ADS speed increase
 	* Light Shotguns:
-		* Increased range
-		* Increased ADS speeds
+		* Increased range and accuracy
+		* Faster ADS speeds
 	* Heavy Shotguns:
-		* Increased range
-		* Increased ADS speeds
+		* Increased range and accuracy
+		* Faster ADS speeds
 * The RPK can now use the AK scope mount
 * The Glock 17 can now use the Glock 18 stock
 * The Raging Bull and Model 29 can now use gadgets
@@ -21,5 +19,5 @@
 
 
 # Buge Fixes
-* The parts on akimbo weapons (slides, bolts) now properly alternate
+* The parts on akimbo weapons (slides, bolts) now properly alternate animations for whichever gun is shooting
 * Another attempt at fixing a crash related to charged melee strikes
