@@ -1,5 +1,5 @@
 # Weapons
-* Buffed light and heavy shotguns, nerfed auto shotguns
+* Buffed light and heavy shotguns, nerfed auto shotguns:
 	* All Shotguns:
 		* Removed the blanket ADS speed increase they all had in favor of just applying it directly to shotguns
 	* Auto Shotguns:
