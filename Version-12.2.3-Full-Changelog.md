@@ -23,6 +23,10 @@
 * Captain Winters can now also deploy flashbang attacks, and while he can be stunned by shooting his lights during the attack, his lights cannot be permanently destroyed.
 * Captain Winters has a much more durable shield that takes more punishment to destroy. He switches to an aggressive shotgun-wielding support unit.
 
+# UI
+* Updated Shayu's portrait using the PD3 contractor portrait for Alpha Loadouts. 
+
 # Buge Fixes
 * The parts on akimbo weapons (slides, bolts) now properly alternate animations for whichever gun is shooting
-* Another attempt at fixing a crash related to charged melee strikes
+* Another attempt at fixing a crash related to charged melee strikes.
+* Fixed a crash with Balloon Poppers when killing an LPF.
