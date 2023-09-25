@@ -51,6 +51,7 @@
 * Increased the Big Bank timelock by 2 minutes when playing on Pro-Job.
 * Added Vest Bikers (Guard Bikers) to Biker Heist Day 1.
 * Border Crossing, Big Bank and Midland Ranch now have PONR player scaling.
+* Disabled the SWAT Turret on Diamond Store. 
 
 # UI
 * Updated Shayu's portrait using the PD3 contractor portrait for Alpha Loadouts. 
