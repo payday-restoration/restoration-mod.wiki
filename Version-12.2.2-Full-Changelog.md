@@ -46,6 +46,8 @@
 * Replaced the rappeling Zeal Benellidozer with Blackdozer on Green Bridge.
 * Titan Snipers now replace Rooftop/Harasser SWATs in Undercover on Pro-Jobs.
 * Increased the Big Bank timelock by 2 minutes when playing on Pro-Job.
+* Added Vest Bikers (Guard Bikers) to Biker Heist Day 1.
+* Border Crossing, Big Bank and Midland Ranch now have PONR player scaling.
 
 # UI
 * Updated Shayu's portrait using the PD3 contractor portrait for Alpha Loadouts. 
@@ -57,3 +59,5 @@
 * Another attempt at fixing a crash related to charged melee strikes.
 * Fixed a crash with Balloon Poppers when killing an LPF.
 * Fixed Cloakers not properly replacing scripted Heavy SWATS on Cook Off
+* Added a fix from SH where enemies sometimes disappear when they are told to retire. 
+* Fixed BTM'S PONR triggering too early.
