@@ -17,10 +17,10 @@
 		* No longer has the blanket ADS speed increase
 	* Light Shotguns:
 		* Increased range and accuracy
-		* Faster ADS speeds
+		* Faster ADS/Sprint-to-fire speeds
 	* Heavy Shotguns:
 		* Increased range and accuracy
-		* Faster ADS speeds
+		* Faster ADS/Sprint-to-fire speeds
 * The RPK can now use the AK scope mount
 * The Glock 17 can now use the Glock 18 stock
 * The Raging Bull and Model 29 can now use gadgets
