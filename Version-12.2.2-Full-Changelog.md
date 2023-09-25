@@ -4,7 +4,11 @@
 # Localization
 * Updated localization files.
 
+# Extra Options
+* Fire input buffering now also applies to burst-fire; Currently lacks any timing related options like there are while on single-fire but there is a new toggle that checks whether or not fire inputs made during an active burst should be put into the buffer.
+
 # Weapons
+* Disabled the Snowball for now; keeps crashing on spawn when playing as a client, unsure if this is a vanilla issue
 * Buffed light and heavy shotguns, nerfed auto shotguns:
 	* All Shotguns:
 		* Removed the blanket ADS speed increase they all had in favor of just applying it directly to shotguns
@@ -22,7 +26,6 @@
 * The Raging Bull and Model 29 can now use gadgets
 * BeardLib custom weapon support for:
 	* RJC9000 and PlayBONK's Payday 3 QBZ-191
-* BeardLib custom weapon support for:
 	* Carl's M2019 Blaster
 	* Cpone's Sidewinder SMR
 
