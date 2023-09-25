@@ -25,6 +25,7 @@
 
 # UI
 * Updated Shayu's portrait using the PD3 contractor portrait for Alpha Loadouts. 
+* Updated text for Bain's plan to properly account for non-Bain heist handlers. 
 
 # Buge Fixes
 * The parts on akimbo weapons (slides, bolts) now properly alternate animations for whichever gun is shooting
