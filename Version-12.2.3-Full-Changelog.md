@@ -19,6 +19,9 @@
 * The Raging Bull and Model 29 can now use gadgets
 * BeardLib custom weapon support for:
 	* RJC9000 and PlayBONK's Payday 3 QBZ-191
+* BeardLib custom weapon support for:
+	* Carl's M2019 Blaster
+	* Cpone's Sidewinder SMR
 
 # Enemies
 * Titanshields can now deploy flashbang attacks. Shooting out their lights while the attack is charging will stun the Titanshield, and destroying all their lights will disable their flashbang attacks.
