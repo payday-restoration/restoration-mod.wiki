@@ -1,3 +1,6 @@
+# General
+* Updated SH codebase. 
+
 # Localization
 * Updated localization files.
 
@@ -27,13 +30,30 @@
 * Titanshields can now deploy flashbang attacks. Shooting out their lights while the attack is charging will stun the Titanshield, and destroying all their lights will disable their flashbang attacks.
 * Titanshield's shields can now be destroyed entirely after sustained damage, and they will switch to automatic shotguns or LMGs when their shields are destroyed. 
 * Captain Winters can now also deploy flashbang attacks, and while he can be stunned by shooting his lights during the attack, his lights cannot be permanently destroyed.
-* Captain Winters has a much more durable shield that takes more punishment to destroy. He switches to an aggressive shotgun-wielding support unit.
+* Captain Winters has a much more durable shield that takes more punishment to destroy. He switches to an aggressive shotgun-wielding support unit that also throws grenades. 
+* Reduced Biker Dozer speed to be the same as the Skulldozer.
+* Skulldozers now have close range knockback on all difficulties. 
+* The Commissar now uses an RPK instead of the M249. 
+
+# Mutators
+* Added the Double Trouble mutator, which allows dozers to always spawn in pairs.
+
+# Crime Spree
+* Added Double Trouble as a modifier, same as above.
+
+# Heists
+* Tweaked PONR Timers on some heists.
+* Replaced the rappeling Zeal Benellidozer with Blackdozer on Green Bridge.
+* Titan Snipers now replace Rooftop/Harasser SWATs in Undercover on Pro-Jobs.
+* Increased the Big Bank timelock by 2 minutes when playing on Pro-Job.
 
 # UI
 * Updated Shayu's portrait using the PD3 contractor portrait for Alpha Loadouts. 
 * Updated text for Bain's plan to properly account for non-Bain heist handlers. 
+* Updated loading screen hints.
 
 # Buge Fixes
 * The parts on akimbo weapons (slides, bolts) now properly alternate animations for whichever gun is shooting
 * Another attempt at fixing a crash related to charged melee strikes.
 * Fixed a crash with Balloon Poppers when killing an LPF.
+* Fixed Cloakers not properly replacing scripted Heavy SWATS on Cook Off
