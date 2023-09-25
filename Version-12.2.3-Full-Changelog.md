@@ -19,7 +19,9 @@
 
 # Enemies
 * Titanshields can now deploy flashbang attacks. Shooting out their lights while the attack is charging will stun the Titanshield, and destroying all their lights will disable their flashbang attacks.
-* Titanshields can now be destroyed entirely after sustained damage, and they will switch to automatic shotguns or LMGs when their shields are destroyed. 
+* Titanshield's shields can now be destroyed entirely after sustained damage, and they will switch to automatic shotguns or LMGs when their shields are destroyed. 
+* Captain Winters can now also deploy flashbang attacks, and while he can be stunned by shooting his lights during the attack, his lights cannot be permanently destroyed.
+* Captain Winters has a much more durable shield that takes more punishment to destroy. He switches to an aggressive shotgun-wielding support unit.
 
 # Buge Fixes
 * The parts on akimbo weapons (slides, bolts) now properly alternate animations for whichever gun is shooting
