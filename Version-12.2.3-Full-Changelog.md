@@ -1,3 +1,6 @@
+# Localization
+* Updated localization files.
+
 # Weapons
 * Buffed light and heavy shotguns, nerfed auto shotguns:
 	* All Shotguns:
