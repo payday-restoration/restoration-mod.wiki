@@ -39,7 +39,7 @@
 * Alaskan Deal now has a more lenient PONR on Pro Jobs. 
 * Removed PONR from (Classic) Diamond Heist.
 * Updated various heists. 
-* OMNIA support squads will now spawn on appropriate Jackal Heists. 
+* OMNIA support squads will now spawn on appropriate Jackal Heists when playing on Death Sentence. 
 
 # Bug Fixes
 * Fixed Kickstarter Aced not allowing you to switch weapons.
