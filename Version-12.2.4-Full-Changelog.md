@@ -7,14 +7,20 @@
 # HUD
 * Updated the down counters for the Alpha HUD. 
 
-# Difficulty Tweaks
-* Bravo Dozers can now throw frag grenades on all difficulties.
-* Captain Spring/Hatman has 2 more Titan Tasers/Cloakers on DS (from 2 to 4).
-* Autumn now has 1 additional Titan Cloaker on DS (from 3 to 4).
+# Weapons
+* Moved the HK51b to the 60 damage tier; stats adjusted as needed
+ 	* The 90 damage MGs already have the HK21 and MG42 competing with each other, having another high RoF MG in that damage tier is a bit much in addition to the RPK having no competition in its tier
+* BeardLib custom weapons:
+ 	* Partial support for RJC's Payday 3 GM6 Lynx (unreleased as of writing)
 
 # Skills
 * Deep Pockets aced no longer gives increased armor to light armors. Lighter armors base armor values increased to compensate.
  	* The skill was basically mandatory, should make lighter armors more competitive.
+
+# Difficulty Tweaks
+* Bravo Dozers can now throw frag grenades on all difficulties.
+* Captain Spring/Hatman has 2 more Titan Tasers/Cloakers on DS (from 2 to 4).
+* Autumn now has 1 additional Titan Cloaker on DS (from 3 to 4).
 
 # Holdout
 * Added a new modifier starting on wave 6 that allows LPFs and Winters to overheal shield units. 
@@ -31,7 +37,7 @@
 * Concealment has been replaced with Mobility. It no longer affects your detection range/buildup in stealth, and you're always considered having '3' detection risk compared to the old system. Instead, it contributes to your encumbrance, which still factors into skills like Sneaky Bastard/Low Blow.
  	* This was done to make stealth less binary and allow loud transitions easier.
 * Detection Risk has been replaced with Encumbrance.
-	* Being above 50 in this stat increases stamina regeneration delays.
+	* Being above 50 in this stat increases stamina regeneration delays by up to an additional 2 seconds.
 
 # Heists
 * Murky units will now spawn on The Bomb: Forest to take back their bomb from the players and Reapers. 
