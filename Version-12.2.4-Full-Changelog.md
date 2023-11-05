@@ -1,11 +1,15 @@
 # Localization
 * Updated localization files.
 
+# General
+* Updated SH codebase. 
+
 # Difficulty Tweaks
 * Bravo Dozers can now throw frag grenades on all difficulties.
 
 # Stealth Tweaks
 * Cameras can now pan their field of view to cover more area. This also allows more counter-play to cameras by taking advantage of their moving field of view.
+* You can now mark unalerted civilians in stealth. 
 * Guards sounding the alarm will now instead force the suspicion to max, giving you 60 seconds to try and finish stealth. 
  	* To simulate police response, some triggers will still force an instant alarm. 
 * Concealment has been replaced with Mobility. It no longer affects your detection range/buildup in stealth, and you're always considered having '3' detection risk compared to the old system. Instead, it contributes to your encumbrance, which still factors into skills like Sneaky Bastard/Low Blow.
