@@ -28,15 +28,16 @@
 * Detection Risk has been replaced with Encumbrance.
 	* Being above 50 in this stat increases stamina regeneration delays.
 
-
-
 # Heists
+* Murky units will now spawn on The Bomb: Forest to take back their bomb from the players and Reapers. 
 * Removed Autumn from Green Bridge.
 * Alaskan Deal now has a more lenient PONR on Pro Jobs. 
 * Removed PONR from (Classic) Diamond Heist.
 * Updated various heists. 
+* OMNIA support squads will now spawn on appropriate Jackal Heists. 
 
 # Bug Fixes
 * Fixed Kickstarter Aced not allowing you to switch weapons.
 * Fixed Crit Chance not showing properly as a stat in stat menus. 
 * Fixed the achievement "Not Hard Enough" not being rewarded properly. 
+* Fixed Titan Snipers sometimes retreating during assaults. 
