@@ -17,6 +17,7 @@
 
 # Mutators
 * Mutators now save which ones you have activated and will properly load them when restarting the game. 
+* Added an option to disable the color swap for the Assault Banner if mutators are active.
 
 # Stealth Tweaks
 * Cameras can now pan their field of view to cover more area. This also allows more counter-play to cameras by taking advantage of their moving field of view.
@@ -42,3 +43,5 @@
 * Fixed the achievement "Not Hard Enough" not being rewarded properly. 
 * Fixed Titan Snipers sometimes retreating during assaults. 
 * Fixed a crash for clients when a Zombie Titanshield spawned. 
+* Fixed Headless Hatman having bullet pushback like Spring. 
+* Fixed Big Oil Day 1 PONR not triggering correctly.
