@@ -4,8 +4,14 @@
 # General
 * Updated SH codebase. 
 
+# HUD
+* Updated the down counters for the Alpha HUD. 
+
 # Difficulty Tweaks
 * Bravo Dozers can now throw frag grenades on all difficulties.
+
+# Holdout
+* Added a new modifier starting on wave 8 that allows LPFs and Winters to overheal Titanshields. 
 
 # Stealth Tweaks
 * Cameras can now pan their field of view to cover more area. This also allows more counter-play to cameras by taking advantage of their moving field of view.
@@ -18,6 +24,7 @@
 	* Being above 50 in this stat increases stamina regeneration delays.
 
 
+
 # Heists
 * Removed Autumn from Green Bridge.
 * Alaskan Deal now has a more lenient PONR on Pro Jobs. 
@@ -27,3 +34,4 @@
 # Bug Fixes
 * Fixed Kickstarter Aced not allowing you to switch weapons.
 * Fixed Crit Chance not showing properly as a stat in stat menus. 
+* Fixed the achievement "Not Hard Enough" not being rewarded properly. 
