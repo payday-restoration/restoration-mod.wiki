@@ -12,6 +12,10 @@
 * Captain Spring/Hatman has 2 more Titan Tasers/Cloakers on DS (from 2 to 4).
 * Autumn now has 1 additional Titan Cloaker on DS (from 3 to 4).
 
+# Skills
+* Deep Pockets aced no longer gives increased armor to light armors. Lighter armors base armor values increased to compensate.
+ 	* The skill was basically mandatory, should make lighter armors more competitive.
+
 # Holdout
 * Added a new modifier starting on wave 8 that allows LPFs and Winters to overheal Titanshields. 
 
