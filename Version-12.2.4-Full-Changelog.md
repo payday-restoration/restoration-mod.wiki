@@ -17,7 +17,7 @@
  	* The skill was basically mandatory, should make lighter armors more competitive.
 
 # Holdout
-* Added a new modifier starting on wave 8 that allows LPFs and Winters to overheal Titanshields. 
+* Added a new modifier starting on wave 6 that allows LPFs and Winters to overheal shield units. 
 
 # Mutators
 * Mutators now save which ones you have activated and will properly load them when restarting the game. 
