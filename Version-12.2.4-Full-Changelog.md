@@ -41,3 +41,4 @@
 * Fixed Crit Chance not showing properly as a stat in stat menus. 
 * Fixed the achievement "Not Hard Enough" not being rewarded properly. 
 * Fixed Titan Snipers sometimes retreating during assaults. 
+* Fixed a crash for clients when a Zombie Titanshield spawned. 
