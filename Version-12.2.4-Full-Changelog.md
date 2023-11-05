@@ -9,9 +9,14 @@
 
 # Difficulty Tweaks
 * Bravo Dozers can now throw frag grenades on all difficulties.
+* Captain Spring/Hatman has 2 more Titan Tasers/Cloakers on DS (from 2 to 4).
+* Autumn now has 1 additional Titan Cloaker on DS (from 3 to 4).
 
 # Holdout
 * Added a new modifier starting on wave 8 that allows LPFs and Winters to overheal Titanshields. 
+
+# Mutators
+* Mutators now save which ones you have activated and will properly load them when restarting the game. 
 
 # Stealth Tweaks
 * Cameras can now pan their field of view to cover more area. This also allows more counter-play to cameras by taking advantage of their moving field of view.
