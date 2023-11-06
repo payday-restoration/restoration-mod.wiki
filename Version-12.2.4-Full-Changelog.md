@@ -13,7 +13,7 @@
 * HE Slugs now deal direct damage; the damage is split evenly between the slug itself and the explosion
  	* The direct impact can headshot and proc + benefit from the OVERKILL skill
 * 48+ damage ARs, LMGs/MMGs and semi-auto snipers have increased ADS recoil while moving
- 	* 25% more recoil for LMGs/MMGs when moving while ADS
+ 	* 15% more recoil for LMGs/MMGs when moving while ADS
  	* 10% more recoil for semi-auto snipers when moving while ADS
  	* 5% more recoil for AR swhen moving while ADS
  	* Moving recoil penalty excludes the AKMSU, MG42 and any LMG/MMG that cannot use a bipod
