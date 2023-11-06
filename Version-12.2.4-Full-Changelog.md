@@ -4,18 +4,31 @@
 # General
 * Updated SH codebase. 
 
-# HUD
-* Updated the down counters for the Alpha HUD. 
+# HUD/UI
+* Updated the down counters for the Alpha HUD.
+* Armor descriptions now state the dodge grace period you'll get when you have positive dodge values
+* Skills now mention if the Anarchist deck is disabling an aspect of them
 
 # Weapons
+* HE Slugs now deal direct damage; the damage is split evenly between the slug itself and the explosion
+ 	* The direct impact can headshot and proc + benefit from the OVERKILL skill
 * Moved the HK51b to the 60 damage tier; stats adjusted as needed
  	* The 90 damage MGs already have the HK21 and MG42 competing with each other, having another high RoF MG in that damage tier is a bit much in addition to the RPK having no competition in its tier
+* Increased the concealment rating (now mobility rating) of most weapons
 * BeardLib custom weapons:
  	* Partial support for RJC's Payday 3 GM6 Lynx (unreleased as of writing)
 
 # Skills
+* Bullseye now has a cooldown reduction upon getting lethal headshots; CD reduction does not apply if you are using Anarchist
+* Lowered the encumbrance requirement to gain dodge/crit/movement speed from Sneaky Bastard/Low Blow/Moving Target from 35 to 30
+ 	* The increased weapon mobility ratings on top of armor having higher mobility ratings makes it rather easy to get in the lowered encumbrance range
+ 	* Basic versions of these skills now instead scale in steps of 2 points of encumbrance instead of 3; the new minimum encumbrance rating needed to max out the basic versions of these skills is now 10 instead of 5 (technically 4 as 5 isn't a possible value).
+ 	 	* While this does make the Aced versions of these skills "weaker" by virtue of the encumbrance gap between the Basic and Ace versions of the skills being shortened from 5 to 25 points (a 20 point diff) to 10 to 20 points (a 10 point diff), the Aced versions still have their additional bonuses
 * Deep Pockets aced no longer gives increased armor to light armors. Lighter armors base armor values increased to compensate.
  	* The skill was basically mandatory, should make lighter armors more competitive.
+* Dodge grace is now based on dodge rating instead of "armor used vs % of damage grace for the current difficulty"
+ 	* Every point of dodge yields 10ms of dodge grace in addition to the damage grace period; a maximum dodge rating of 45 will yield 450ms of dodge grace
+ 	 	* Mayhem, Deathwish and Death Sentence will apply their reductions to damage grace periods to your dodge grace cap as well; Mayhem and DW reduce the cap by 100ms (350ms max), DS by 200ms (250ms max)
 
 # Difficulty Tweaks
 * Bravo Dozers can now throw frag grenades on all difficulties.
@@ -37,7 +50,7 @@
 * Concealment has been replaced with Mobility. It no longer affects your detection range/buildup in stealth, and you're always considered having '3' detection risk compared to the old system. Instead, it contributes to your encumbrance, which still factors into skills like Sneaky Bastard/Low Blow.
  	* This was done to make stealth less binary and allow loud transitions easier.
 * Detection Risk has been replaced with Encumbrance.
-	* Being above 50 in this stat increases stamina regeneration delays by up to an additional 2 seconds.
+	* Every 3 points of encumbrance over 50 adds 0.25 seconds to your stamina regen delay to a maximum of 2 additional seconds.
 
 # Heists
 * Murky units will now spawn on The Bomb: Forest to take back their bomb from the players and Reapers. 
