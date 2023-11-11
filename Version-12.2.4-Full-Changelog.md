@@ -74,3 +74,4 @@
 * Fixed Headless Hatman having bullet pushback like Spring. 
 * Fixed Big Oil Day 1 PONR not triggering correctly.
 * Fixed LAPD SWAT shields not loading properly for clients.
+* Fixed an issue with some spawngroups sometimes not spawning correctly. 
