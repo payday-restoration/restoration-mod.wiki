@@ -39,6 +39,7 @@
 * Bravo Dozers can now throw frag grenades on all difficulties.
 * Captain Spring/Hatman has 2 more Titan Tasers/Cloakers on DS (from 2 to 4).
 * Autumn now has 1 additional Titan Cloaker on DS (from 3 to 4).
+* Increased Winters maximum squad size. 
 
 # Holdout
 * Added a new modifier starting on wave 6 that allows LPFs and Winters to overheal shield units. 
