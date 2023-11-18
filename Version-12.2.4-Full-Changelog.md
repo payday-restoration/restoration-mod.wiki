@@ -47,6 +47,10 @@
 # Mutators
 * Mutators now save which ones you have activated and will properly load them when restarting the game. 
 * Added an option to disable the color swap for the Assault Banner if mutators are active.
+* Added new mutators including:
+	 * Overheal Expert (LPF units can overheal most of the police force, including special units and captains)
+	 * Enhanced Power (ASU units can now buff special unit weapons at max strength like on DS, also includes an option to buff captain's weapons)
+	 * Your Opinion - My Choice (Flashbangs are now indestructible like on DS, includes an option for faster flashbangs explosions)
 
 # Stealth Tweaks
 * Cameras can now pan their field of view to cover more area. This also allows more counter-play to cameras by taking advantage of their moving field of view.
