@@ -39,7 +39,9 @@
 * Bravo Dozers can now throw frag grenades on all difficulties.
 * Captain Spring/Hatman has 2 more Titan Tasers/Cloakers on DS (from 2 to 4).
 * Autumn now has 1 additional Titan Cloaker on DS (from 3 to 4).
-* Increased Winters maximum squad size. 
+* Increased Winters maximum squad size.
+* Blackdozers/MedicDozers receives a speed bonus on Deathwish and Death Sentence. Additionally, Blackdozers will only sprint on Death Sentence.
+* Winters' shields are immune to ECM feedback effects on Death Sentence.
 
 # Holdout
 * Added a new modifier starting on wave 6 that allows LPFs and Winters to overheal shield units. 
@@ -65,6 +67,8 @@
 # Heists
 * Murky units will now spawn on The Bomb: Forest to take back their bomb from the players and Reapers. 
 * Removed Autumn from Green Bridge.
+* Added Autumn to Shacklethrone Auction.
+* Added Winters to Brooklyn Bank.
 * Alaskan Deal now has a more lenient PONR on Pro Jobs. 
 * Removed PONR from (Classic) Diamond Heist.
 * Updated various heists. 
@@ -78,5 +82,7 @@
 * Fixed a crash for clients when a Zombie Titanshield spawned. 
 * Fixed Headless Hatman having bullet pushback like Spring. 
 * Fixed Big Oil Day 1 PONR not triggering correctly.
+* Fixed Veteran Cops being unable to mark on stealth.
 * Fixed LAPD SWAT shields not loading properly for clients.
-* Fixed an issue with some spawngroups sometimes not spawning correctly. 
+* Fixed an issue with some spawngroups sometimes not spawning correctly. (Due to the fix, captain spawn chances has been reduced to 20/50% (from 50/100%)
+* Fixed reinforce Titan Shields spawning in Budget Costs mutator on DS.
