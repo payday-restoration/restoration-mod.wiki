@@ -84,5 +84,5 @@
 * Fixed Big Oil Day 1 PONR not triggering correctly.
 * Fixed Veteran Cops being unable to mark on stealth.
 * Fixed LAPD SWAT shields not loading properly for clients.
-* Fixed an issue with some spawngroups sometimes not spawning correctly. (Due to the fix, captain spawn chances has been reduced to 20/50% (from 50/100%)
+* Fixed an issue with some spawngroups sometimes not spawning correctly. (Due to the fix, captain spawn chances has been reduced to 20/50% (from 50/100%))
 * Fixed reinforce Titan Shields spawning in Budget Costs mutator on DS.
