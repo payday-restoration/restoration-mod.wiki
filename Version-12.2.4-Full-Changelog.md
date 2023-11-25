@@ -15,13 +15,17 @@
 * 48+ damage ARs, LMGs/MMGs and semi-auto snipers have increased ADS recoil while moving
  	* 15% more recoil for LMGs/MMGs when moving while ADS
  	* 10% more recoil for semi-auto snipers when moving while ADS
- 	* 5% more recoil for AR swhen moving while ADS
- 	* Moving recoil penalty excludes the AKMSU, MG42 and any LMG/MMG that cannot use a bipod
+ 	* 5% more recoil for ARs when moving while ADS
+ 	* Moving recoil penalty excludes the AKMSU (+ akimbo), MG42 and any LMG/MMG that cannot use a bipod
 * Moved the HK51b to the 60 damage tier; stats adjusted as needed
  	* The 90 damage MGs already have the HK21 and MG42 competing with each other, having another high RoF MG in that damage tier is a bit much in addition to the RPK having no competition in its tier
 * Increased the concealment rating (now mobility rating) of most weapons
 * BeardLib custom weapons:
- 	* Partial support for RJC's Payday 3 GM6 Lynx (unreleased as of writing)
+ 	* RJC's Payday 3 GM6 Lynx
+ 	* RJC's BOCW LC10
+ 	* RJC's BOCW EM2
+ 	* Updated support for RJC's BOCW Stoner LMG
+ 	* Updated support for RJC's CARV.2
 
 # Skills
 * Bullseye now has a cooldown reduction upon getting lethal headshots; CD reduction does not apply if you are using Anarchist
@@ -86,3 +90,5 @@
 * Fixed LAPD SWAT shields not loading properly for clients.
 * Fixed an issue with some spawngroups sometimes not spawning correctly. (Due to the fix, captain spawn chances has been reduced to 20/50% (from 50/100%))
 * Fixed reinforce Titan Shields spawning in Budget Costs mutator on DS.
+* Fixed issues relating to armor piercing skills not applying
+* Fixed an issue with the akimbo APS stocks
