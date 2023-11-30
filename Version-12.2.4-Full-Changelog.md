@@ -80,6 +80,7 @@
 * OMNIA support squads will now spawn on appropriate Jackal Heists when playing on Death Sentence. 
 
 # Bug Fixes
+* Updated for U240.3.
 * Fixed Kickstarter Aced not allowing you to switch weapons.
 * Fixed Crit Chance not showing properly as a stat in stat menus. 
 * Fixed the achievement "Not Hard Enough" not being rewarded properly. 
