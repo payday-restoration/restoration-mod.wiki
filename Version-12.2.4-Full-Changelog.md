@@ -58,6 +58,7 @@
 	 * Enhanced Power (ASU units can now buff special unit weapons at max strength like on DS, also includes an option to buff captain's weapons)
 	 * Your Opinion - My Choice (Flashbangs are now indestructible like on DS, includes an option for faster flashbangs explosions)
 	 * Total Carnage (Non-Bravo enemies can now throw frag grenades)
+	 * Everlasting Season (Allows to change captains that may appear in heists, supports multi-day heists as well)
 
 # Stealth Tweaks
 * Cameras can now pan their field of view to cover more area. This also allows more counter-play to cameras by taking advantage of their moving field of view.
