@@ -2,6 +2,7 @@
 * Updated localization files.
 
 # General
+* Updated for U240.3 
 * Updated SH codebase. 
 
 # HUD/UI
@@ -10,7 +11,11 @@
 * Skills now mention if the Anarchist deck is disabling an aspect of them
 
 # Weapons
-* HE Slugs now deal direct damage; the damage is split evenly between the slug itself and the explosion
+* Electric grenade self-tase is no longer fixed to 2 meters and its range now matches the tase range for enemies
+* Molotovs and Incendiary grenades (both the throwable and launcher versions) now have an AoE blast
+ 	* Compared to the 50% burn proc rate of the firepools they create, the AoE blast has a 100% chance to proc burn.
+ 	* Damage of the AoE blast matches that of the firepool's: 60 to enemies, 30 to players
+* HE Slugs (and anything that uses ExplosiveBulletBase, like explosives arrows and bolts) now deal direct damage; the damage is split evenly between the slug/projectile itself and the explosion
  	* The direct impact can headshot and proc + benefit from the OVERKILL skill
 * 48+ damage ARs, LMGs/MMGs and semi-auto snipers have increased ADS recoil while moving
  	* 15% more recoil for LMGs/MMGs when moving while ADS
