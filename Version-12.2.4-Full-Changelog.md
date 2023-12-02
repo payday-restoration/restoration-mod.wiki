@@ -2,7 +2,6 @@
 * Updated localization files.
 
 # General
-* Updated for U240.3 
 * Updated SH codebase. 
 
 # HUD/UI
