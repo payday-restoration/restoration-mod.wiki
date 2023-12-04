@@ -84,7 +84,7 @@
 * Murky units will now spawn on The Bomb: Forest to take back their bomb from the players and Reapers. 
 * Removed Autumn from Green Bridge.
 * Added Autumn to Shacklethrone Auction.
-* Added Winters to Brooklyn Bank.
+* Added Winters to Brooklyn Bank and 2nd day of Reservoir Dogs.
 * Alaskan Deal now has a more lenient PONR on Pro Jobs. 
 * Removed PONR from (Classic) Diamond Heist.
 * Updated various heists. 
