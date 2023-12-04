@@ -40,6 +40,8 @@
  	 	* While this does make the Aced versions of these skills "weaker" by virtue of the encumbrance gap between the Basic and Ace versions of the skills being shortened from 5 to 25 points (a 20 point diff) to 10 to 20 points (a 10 point diff), the Aced versions still have their additional bonuses
 * Deep Pockets aced no longer gives increased armor to light armors. Lighter armors base armor values increased to compensate.
  	* The skill was basically mandatory, should make lighter armors more competitive.
+* Gave half of the total ADS speed bonus of "The Professional" to "Rifleman" aced.
+ 	* "Rifleman" was a relatively weak skill on top of "The Professional" doing too much for other weapon classes that don't have a dedicated ADS speed bonus skill
 * Dodge grace is now based on dodge rating instead of "armor used vs % of damage grace for the current difficulty"
  	* Every point of dodge yields 10ms of dodge grace in addition to the damage grace period; a maximum dodge rating of 45 will yield 450ms of dodge grace
  	 	* Mayhem, Deathwish and Death Sentence will apply their reductions to damage grace periods to your dodge grace cap as well; Mayhem and DW reduce the cap by 100ms (350ms max), DS by 200ms (250ms max)
