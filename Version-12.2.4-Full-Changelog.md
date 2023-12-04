@@ -10,6 +10,7 @@
 * Skills now mention if the Anarchist deck is disabling an aspect of them
 
 # Weapons
+* Improved weapon NATO/Warsaw/Ster Wers weapon tracers
 * Electric grenade self-tase is no longer fixed to 2 meters and its range now matches the tase range for enemies
 * Molotovs and Incendiary grenades (both the throwable and launcher versions) now have an AoE blast
  	* Compared to the 50% burn proc rate of the firepools they create, the AoE blast has a 100% chance to proc burn.
@@ -50,6 +51,9 @@
 * Increased Winters maximum squad size.
 * Blackdozers/MedicDozers receives a speed bonus on Deathwish and Death Sentence. Additionally, Blackdozers will only sprint on Death Sentence.
 * Winters' shields are immune to ECM feedback effects on Death Sentence.
+* Enemies with weapons that apply knockback or concuss/stun you now fire colored tracers
+ 	 * Enemies that apply knockback effects (Titan Gunners, Cpt. Spring) have a red-ish tone to their tracers
+ 	 * Enemies that apply Concussion/Stun effects (Titan Shotgunners, Titan Tasers) have a blue-ish tone to their tracers
 
 # Holdout
 * Added a new modifier starting on wave 6 that allows LPFs and Winters to overheal shield units. 
@@ -99,3 +103,4 @@
 * Fixed reinforce Titan Shields spawning in Budget Costs mutator on DS.
 * Fixed issues relating to armor piercing skills not applying
 * Fixed an issue with the akimbo APS stocks
+* Fixed an issue relating to ADS states and bipod deployment; because of this fix deploying your bipod while already ADS is enabled again
