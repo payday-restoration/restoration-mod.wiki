@@ -46,6 +46,11 @@
  	* Every point of dodge yields 10ms of dodge grace in addition to the damage grace period; a maximum dodge rating of 45 will yield 450ms of dodge grace
  	 	* Mayhem, Deathwish and Death Sentence will apply their reductions to damage grace periods to your dodge grace cap as well; Mayhem and DW reduce the cap by 100ms (350ms max), DS by 200ms (250ms max)
 
+# Perk Decks
+* Yakuza
+ 	* Slight reduction of the additional bonus dodge grace duration from 200% to 150%
+ 	 	* This increases the minimum dodge rating needed to reach the 900ms dodge grace duration cap from 30 to 36 as well needing lower health to reach the full effect
+
 # Difficulty Tweaks
 * Bravo Dozers can now throw frag grenades on all difficulties.
 * Captain Spring/Hatman has 2 more Titan Tasers/Cloakers on DS (from 2 to 4).
