@@ -61,6 +61,9 @@
 * Enemies with weapons that apply knockback or concuss/stun you now fire colored tracers to make it easier to identify the source of these effects
  	 * Enemies that apply knockback effects (Titan Gunners, Cpt. Spring) have a red-ish tone to their tracers
  	 * Enemies that apply Concussion/Stun effects (Titan Shotgunners, Titan Tasers) have a blue-ish tone to their tracers
+* Additional Pro Job miseries:
+ 	 * Auto-reloads are disabled; you must manually press reload to perform a reload, even if your magazine/clip is empty
+ 	 * The blanket ammo pickup and reload speed increases (33% and 10%, respectively) are disabled
 
 # Holdout
 * Added a new modifier starting on wave 6 that allows LPFs and Winters to overheal shield units. 
