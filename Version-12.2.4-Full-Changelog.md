@@ -4,6 +4,9 @@
 # General
 * Updated SH codebase. 
 
+# Extra Options
+* Added a toggle to always enable manual reloads outside of Pro-jobs
+
 # HUD/UI
 * Updated the down counters for the Alpha HUD.
 * Armor descriptions now state the dodge grace period you'll get when you have positive dodge values
@@ -29,8 +32,9 @@
  	* RJC's Payday 3 GM6 Lynx
  	* RJC's BOCW LC10
  	* RJC's BOCW EM2
- 	* Updated support for RJC's BOCW Stoner LMG
- 	* Updated support for RJC's CARV.2
+ 	* Updated support for RJC's BOCW Stoner LMG/AR
+ 	* Updated support for RJC's BOCW CARV.2
+ 	* Updated support for RJC's SIG MCX SPEAR
 
 # Skills
 * Bullseye now has a cooldown reduction upon getting lethal headshots; CD reduction does not apply if you are using Anarchist
@@ -47,6 +51,11 @@
  	 	* Mayhem, Deathwish and Death Sentence will apply their reductions to damage grace periods to your dodge grace cap as well; Mayhem and DW reduce the cap by 100ms (350ms max), DS by 200ms (250ms max)
 
 # Perk Decks
+* Ex-Pres
+ 	* Reduced armor regen delay reductions on kill effects
+* Anarchist
+ 	* Corrected the tick regen values to match the described "equivalent of 8 armor per second"
+ 	 	* Increased the tick delays while also increasing the armor gained per tick
 * Yakuza
  	* Slight reduction of the additional bonus dodge grace duration from 200% to 150%
  	 	* This increases the minimum dodge rating needed to reach the 900ms dodge grace duration cap from 30 to 36 as well needing lower health to reach the full effect
@@ -64,6 +73,9 @@
 * Additional Pro Job miseries:
  	 * Auto-reloads are disabled; you must manually press reload to perform a reload, even if your magazine/clip is empty
  	 * The blanket ammo pickup and reload speed increases (33% and 10%, respectively) are disabled
+ 	 * The automatic starting of reloads when your mag/clip/whatever is empty is disabled; you will have to manually press reload to start one
+ 	 * Dodge grace cap is further reduced by 100ms
+ 	  	 * Playing a DSPJ heist will result in a dodge grace cap of 150ms
 
 # Holdout
 * Added a new modifier starting on wave 6 that allows LPFs and Winters to overheal shield units. 
