@@ -24,12 +24,13 @@
  	* 15% more recoil for LMGs/MMGs when moving while ADS
  	* 10% more recoil for semi-auto snipers when moving while ADS
  	* 5% more recoil for ARs when moving while ADS
- 	* Moving recoil penalty excludes the AKMSU (+ akimbo), MG42 and any LMG/MMG that cannot use a bipod
+ 	* Moving recoil penalty excludes 40 damage ARs, the AKMSU (+ akimbo), MG42 and any MG that cannot use a bipod
 * Moved the HK51b to the 60 damage tier; stats adjusted as needed
  	* The 90 damage MGs already have the HK21 and MG42 competing with each other, having another high RoF MG in that damage tier is a bit much in addition to the RPK having no competition in its tier
 * Increased the concealment rating (now mobility rating) of most weapons
 * BeardLib custom weapons:
  	* RJC's Payday 3 GM6 Lynx
+ 	* RJC's SIG XM250
  	* RJC's BOCW LC10
  	* RJC's BOCW EM2
  	* Updated support for RJC's BOCW Stoner LMG/AR
@@ -72,8 +73,9 @@
  	 * Enemies that apply Concussion/Stun effects (Titan Shotgunners, Titan Tasers) have a blue-ish tone to their tracers
 * Additional Pro Job miseries:
  	 * Auto-reloads are disabled; you must manually press reload to perform a reload, even if your magazine/clip is empty
- 	 * The blanket ammo pickup and reload speed increases (33% and 10%, respectively) are disabled
- 	 * The automatic starting of reloads when your mag/clip/whatever is empty is disabled; you will have to manually press reload to start one
+ 	 * Ammo pickup and reload speeds are reduced
+ 	  	 * The blanket 33% ammo pickup increase is reduced to 16.5%
+ 	  	 * The blanket 10% reload speed increase is removed
  	 * Dodge grace cap is further reduced by 100ms
  	  	 * Playing a DSPJ heist will result in a dodge grace cap of 150ms
 
@@ -111,7 +113,7 @@
 * OMNIA support squads will now spawn on appropriate Jackal Heists when playing on Death Sentence. 
 
 # Bug Fixes
-* Updated for U240.3.
+* Updated for U240.5.
 * Fixed Kickstarter Aced not allowing you to switch weapons.
 * Fixed Crit Chance not showing properly as a stat in stat menus. 
 * Fixed the achievement "Not Hard Enough" not being rewarded properly. 
