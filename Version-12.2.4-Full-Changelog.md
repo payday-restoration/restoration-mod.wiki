@@ -65,6 +65,7 @@
 * Bravo Dozers can now throw frag grenades on all difficulties.
 * Captain Spring/Hatman has 2 more Titan Tasers/Cloakers on DS (from 2 to 4).
 * Autumn now has 1 additional Titan Cloaker on DS (from 3 to 4).
+* Murkywater units are now fully replaced with OMNIA units during PJ PONRs (or with Hardline mutator)
 * Increased Winters maximum squad size.
 * Blackdozers/MedicDozers receives a speed bonus on Deathwish and Death Sentence. Additionally, Blackdozers will only sprint on Death Sentence.
 * Winters' shields are immune to ECM feedback effects on Death Sentence.
