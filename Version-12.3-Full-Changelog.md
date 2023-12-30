@@ -73,7 +73,7 @@
 * Increased Winters maximum squad size.
 * Blackdozers/MedicDozers receives a speed bonus on Deathwish and Death Sentence. Additionally, Blackdozers will only sprint on Death Sentence.
 * Winters' shields are immune to ECM feedback effects on Death Sentence.
-* On Death Sentence, bosses that use machine guns have knockback abilities applied.
+* On Death Sentence, Bosses that use machine guns (such as The Commissar or Gabriel) have knockback abilities applied.
 * Enemies with weapons that apply knockback or concuss/stun you now fire colored tracers to make it easier to identify the source of these effects
  	 * Enemies that apply knockback effects (Titan Gunners, Cpt. Spring) have a red-ish tone to their tracers
  	 * Enemies that apply Concussion/Stun effects (Titan Shotgunners, Titan Tasers) have a blue-ish tone to their tracers
