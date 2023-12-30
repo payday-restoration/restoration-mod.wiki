@@ -7,6 +7,10 @@
 # Extra Options
 * Added a toggle to always enable manual reloads outside of Pro-jobs
 
+# Heists
+* Updated Firestarter heist edit.
+* Added new Four Stores heist edit.
+
 # HUD/UI
 * Updated the down counters for the Alpha HUD.
 * Armor descriptions now state the dodge grace period you'll get when you have positive dodge values
@@ -69,6 +73,7 @@
 * Increased Winters maximum squad size.
 * Blackdozers/MedicDozers receives a speed bonus on Deathwish and Death Sentence. Additionally, Blackdozers will only sprint on Death Sentence.
 * Winters' shields are immune to ECM feedback effects on Death Sentence.
+* On Death Sentence, bosses that use machine guns have knockback abilities applied.
 * Enemies with weapons that apply knockback or concuss/stun you now fire colored tracers to make it easier to identify the source of these effects
  	 * Enemies that apply knockback effects (Titan Gunners, Cpt. Spring) have a red-ish tone to their tracers
  	 * Enemies that apply Concussion/Stun effects (Titan Shotgunners, Titan Tasers) have a blue-ish tone to their tracers
@@ -83,6 +88,9 @@
 # Holdout
 * Added a new modifier starting on wave 6 that allows LPFs and Winters to overheal shield units. 
 
+# Crime Spree
+* Added a new modifier that makes cloakers spawn in their own groups.
+
 # Mutators
 * Mutators now save which ones you have activated and will properly load them when restarting the game. 
 * Added an option to disable the color swap for the Assault Banner if mutators are active.
@@ -92,6 +100,7 @@
 	 * Your Opinion - My Choice (Flashbangs are now indestructible like on DS, includes an option for faster flashbangs explosions)
 	 * Total Carnage (Non-Bravo enemies can now throw frag grenades)
 	 * Everlasting Season (Allows to change captains that may appear in heists, supports multi-day heists as well)
+	 * Sneaky Squad (From Crime Spree, Cloakers now tend to spawn in their own groups) 
 
 # Stealth Tweaks
 * Cameras can now pan their field of view to cover more area. This also allows more counter-play to cameras by taking advantage of their moving field of view.
@@ -104,7 +113,8 @@
 	* Every 3 points of encumbrance over 50 adds 0.25 seconds to your stamina regen delay to a maximum of 2 additional seconds.
 
 # Heists
-* Murky units will now spawn on The Bomb: Forest to take back their bomb from the players and Reapers. 
+* Murky units will now spawn on The Bomb: Forest to take back their bomb from the players and Reapers.
+* Fixed Reaper Titan Snipers not spawning in White Xmas. 
 * Removed Autumn from Green Bridge.
 * Added Autumn to Shacklethrone Auction.
 * Added Winters to Brooklyn Bank and 2nd day of Reservoir Dogs.
