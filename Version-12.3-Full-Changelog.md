@@ -121,7 +121,8 @@
 * Alaskan Deal now has a more lenient PONR on Pro Jobs. 
 * Removed PONR from (Classic) Diamond Heist.
 * Updated various heists. 
-* OMNIA support squads will now spawn on appropriate Jackal Heists when playing on Death Sentence. 
+* OMNIA support squads will now spawn on appropriate Jackal Heists when playing on Mayhem and above.
+* OMNIA Crewmans will now spawn on appropriate Jackal Heists; replacing guards and snipers when playing on Death Sentence.
 
 # Bug Fixes
 * Updated for U240.5.
