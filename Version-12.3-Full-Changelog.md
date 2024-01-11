@@ -44,6 +44,7 @@
  	* RJC's SIG XM250
  	* RJC's BOCW LC10
  	* RJC's BOCW EM2
+ 	* RJC's Auto-9
  	* Updated support for RJC's BOCW Stoner LMG/AR
  	* Updated support for RJC's BOCW CARV.2
  	* Updated support for RJC's SIG MCX SPEAR
@@ -60,7 +61,7 @@
  	* "Rifleman" was a relatively weak skill on top of "The Professional" doing too much for other weapon classes that don't have a dedicated ADS speed bonus skill
 * Dodge grace is now based on dodge rating instead of "armor used vs % of damage grace for the current difficulty"
  	* Every point of dodge yields 10ms of dodge grace in addition to the damage grace period; a maximum dodge rating of 45 will yield 450ms of dodge grace
- 	 	* Mayhem, Deathwish and Death Sentence will apply their reductions to damage grace periods to your dodge grace cap as well; Mayhem and DW reduce the cap by 100ms (350ms max), DS by 200ms (250ms max)
+ 	 	* Mayhem, Deathwish and Death Sentence will apply their reductions to damage grace periods to your dodge grace cap as well; Mayhem and DW reduce the cap by 100ms (350ms max), DS by 200ms (250ms max).
 
 # Perk Decks
 * Ex-Pres
