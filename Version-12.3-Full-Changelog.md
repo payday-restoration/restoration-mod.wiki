@@ -29,6 +29,13 @@
  	* 10% more recoil for semi-auto snipers when moving while ADS
  	* 5% more recoil for ARs when moving while ADS
  	* Moving recoil penalty excludes 40 damage ARs, the AKMSU (+ akimbo), MG42 and any MG that cannot use a bipod
+* Certain weapons have additional recoil mults applied during sustained automatic fire; the multiplier resets when you stop shooting:
+ 	* LMGs/MMGs have their recoil reduced by up to 20%
+ 	* Miniguns have their recoil reduced by up to 40%
+ 	* Flamethrowers have their recoil reduced by up to 75%
+ 	* Battle Rifles have their recoil increased by up to 15%
+ 	* Heavy ARs (60 damage) have their recoil increased by up to 8%
+ 	* Shotguns have their recoil increased by up to 10%
 * Moved the HK51b to the 60 damage tier; stats adjusted as needed
  	* The 90 damage MGs already have the HK21 and MG42 competing with each other, having another high RoF MG in that damage tier is a bit much in addition to the RPK having no competition in its tier
 * Increased the concealment rating (now mobility rating) of most weapons
