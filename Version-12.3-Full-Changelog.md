@@ -75,8 +75,12 @@
 
 # Difficulty Tweaks
 * Bravo Dozers can now throw frag grenades on all difficulties.
+* Skulldozers now take less damage from explosives than other dozers (excluding titandozers)
 * Captain Spring/Hatman has 2 more Titan Tasers/Cloakers on DS (from 2 to 4).
-* Autumn now has 1 additional Titan Cloaker on DS (from 3 to 4).
+* Autumn's squad now has:
+ 	* 3 Cloakers on Mayhem (from 2)
+ 	* 4 Cloakers on Death Wish (from 3)
+ 	* 5 Titan Cloakers from Death Sentence (from 4)
 * Murkywater units are now fully replaced with OMNIA units during PJ PONRs (or with Hardline mutator)
 * Increased Winters maximum squad size.
 * Blackdozers/MedicDozers receives a speed bonus on Deathwish and Death Sentence. Additionally, Blackdozers will only sprint on Death Sentence.
@@ -144,7 +148,7 @@
 * Fixed Veteran Cops being unable to mark on stealth.
 * Fixed LAPD SWAT shields not loading properly for clients.
 * Fixed an issue with some spawngroups sometimes not spawning correctly. (Due to the fix, captain spawn chances has been reduced to 20/30% (from 50/100%))
-* Fixed Gangsters not having any burn pain lines.
+* Fixed Gangsters not having any burn pain/death lines.
 * Fixed reinforce Titan Shields spawning in Budget Costs mutator on DS.
 * Fixed issues relating to armor piercing skills not applying
 * Fixed an issue with the akimbo APS stocks
