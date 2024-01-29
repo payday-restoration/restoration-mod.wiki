@@ -72,7 +72,14 @@
 * Yakuza
  	* Slight reduction of the additional bonus dodge grace duration from 200% to 150%
  	 	* This increases the minimum dodge rating needed to reach the 900ms dodge grace duration cap from 30 to 36 as well needing lower health to reach the full effect
-
+* Hacker
+ 	* Pocket ECM: 
+ 	 	* Duration was reduced from 10 seconds to 8 seconds
+ 	 	* Range was reduced from 15 meters to 10 meters
+ 	 	* Stun intervals were reduced from every 1.2 seconds to every 2 seconds
+ 	 	* Cooldown reduction was reduced from 2.5 seconds per kill to 1.5 seconds per kill
+ 	* Healing from kills with an active PECM was increased from 5 per kill to 6 per kill
+ 
 # Difficulty Tweaks
 * Bravo Dozers can now throw frag grenades on all difficulties.
 * Skulldozers now take less damage from explosives than other dozers (excluding titandozers)
@@ -90,7 +97,7 @@
  	 * Enemies that apply knockback effects (Titan Gunners, Cpt. Spring) have a red-ish tone to their tracers
  	 * Enemies that apply Concussion/Stun effects (Titan Shotgunners, Titan Tasers) have a blue-ish tone to their tracers
 * Additional Pro Job miseries:
- 	 * Auto-reloads are disabled; you must manually press reload to perform a reload, even if your magazine/clip is empty
+ 	 * Reloading drops all the ammo from your magazine and the ammo is lost; weapons that keep retain magazines or otherwise don't throw ammo away when reloading will not be subject to this.
  	 * Ammo pickup and reload speeds are reduced
  	  	 * The blanket 33% ammo pickup increase is reduced to 16.5%
  	  	 * The blanket 10% reload speed increase is removed
