@@ -40,14 +40,19 @@
  	* The 90 damage MGs already have the HK21 and MG42 competing with each other, having another high RoF MG in that damage tier is a bit much in addition to the RPK having no competition in its tier
 * Increased the concealment rating (now mobility rating) of most weapons
 * BeardLib custom weapons:
- 	* RJC's Payday 3 GM6 Lynx
- 	* RJC's SIG XM250
- 	* RJC's BOCW LC10
- 	* RJC's BOCW EM2
- 	* RJC's Auto-9
- 	* Updated support for RJC's BOCW Stoner LMG/AR
- 	* Updated support for RJC's BOCW CARV.2
- 	* Updated support for RJC's SIG MCX SPEAR
+ 	* Added support for:
+ 	 	* RJC's Payday 3 GM6 Lynx
+ 	 	* RJC's SIG XM250
+ 	 	* RJC's BOCW LC10
+ 	 	* RJC's BOCW EM2
+ 	 	* RJC's Auto-9
+ 	* Updated support for:
+ 	 	* RJC's BOCW Stoner LMG/AR
+ 	 	* RJC's BOCW CARV.2
+ 	 	* RJC's SIG MCX SPEAR
+ 	* Incomplete support for:
+ 	 	* RJC's MW2022 TR-76 Geist (Base weapon only)
+ 	 	* RJC's MW2022 Marlin Model 336 (Base weapon + some attachments)
 
 # Skills
 * Bullseye now has a cooldown reduction upon getting lethal headshots; CD reduction does not apply if you are using Anarchist
