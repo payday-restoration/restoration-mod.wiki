@@ -95,7 +95,7 @@
  	* 5 Titan Cloakers from Death Sentence (from 4)
 * Murkywater units are now fully replaced with OMNIA units during PJ PONRs (or with Hardline mutator)
 * Increased Winters maximum squad size.
-* Blackdozers/MedicDozers receives a speed bonus on Deathwish and Death Sentence. Additionally, Blackdozers will only sprint on Death Sentence.
+* Increased Blackdozer sprint speed. 
 * Winters' shields are immune to ECM feedback effects on Death Sentence.
 * On Death Sentence, Bosses that use machine guns (such as The Commissar or Gabriel) have knockback abilities applied.
 * Enemies with weapons that apply knockback or concuss/stun you now fire colored tracers to make it easier to identify the source of these effects
@@ -125,6 +125,7 @@
 	 * Total Carnage (Non-Bravo enemies can now throw frag grenades)
 	 * Everlasting Season (Allows to change captains that may appear in heists, supports multi-day heists as well)
 	 * Sneaky Squad (From Crime Spree, Cloakers now tend to spawn in their own groups) 
+	 * Budget Buffs (All enemies replaced with their titan counterparts.)
 
 # Stealth Tweaks
 * Cameras can now pan their field of view to cover more area. This also allows more counter-play to cameras by taking advantage of their moving field of view.
