@@ -159,8 +159,10 @@
 * Fixed Big Oil Day 1 PONR not triggering correctly.
 * Fixed Veteran Cops being unable to mark on stealth.
 * Fixed LAPD SWAT shields not loading properly for clients.
+* Fixed Captain Autumn not disabling Throwable Cases and Ordnance Bags.
 * Fixed an issue with some spawngroups sometimes not spawning correctly. (Due to the fix, captain spawn chances has been reduced to 20/30% (from 50/100%))
 * Fixed Gangsters not having any burn pain/death lines.
+* Fixed Female Enemies not having any burn pain/death lines.
 * Fixed reinforce Titan Shields spawning in Budget Costs mutator on DS.
 * Fixed issues relating to armor piercing skills not applying
 * Fixed an issue with the akimbo APS stocks
