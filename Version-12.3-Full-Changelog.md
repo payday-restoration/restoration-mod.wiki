@@ -22,7 +22,7 @@
 * Molotovs and Incendiary grenades (both the throwable and launcher versions) now have an AoE blast
  	* Compared to the 50% burn proc rate of the firepools they create, the AoE blast has a 100% chance to proc burn.
  	* Damage of the AoE blast matches that of the firepool's: 60 to enemies, 30 to players
-* HE Slugs (and anything that uses ExplosiveBulletBase, like explosives arrows and bolts) now deal direct damage; the damage is split evenly between the slug/projectile itself and the explosion
+* HE Slugs (and anything that uses ExplosiveBulletBase, like explosives arrows and bolts) now deal direct damage; the damage is split between the slug/projectile itself and the explosion
  	* The direct impact can headshot and proc + benefit from the OVERKILL skill
 * 48+ damage ARs, LMGs/MMGs and semi-auto snipers have increased ADS recoil while moving
  	* 15% more recoil for LMGs/MMGs when moving while ADS
@@ -102,9 +102,8 @@
  	 * Enemies that apply knockback effects (Titan Gunners, Cpt. Spring) have a red-ish tone to their tracers
  	 * Enemies that apply Concussion/Stun effects (Titan Shotgunners, Titan Tasers) have a blue-ish tone to their tracers
 * Additional Pro Job miseries:
- 	 * Reloading drops all the ammo from your magazine and the ammo is lost; weapons that keep retain magazines or otherwise don't throw ammo away when reloading will not be subject to this.
  	 * Ammo pickup and reload speeds are reduced
- 	  	 * The blanket 33% ammo pickup increase is reduced to 16.5%
+ 	  	 * The blanket 33% ammo pickup increase is removed
  	  	 * The blanket 10% reload speed increase is removed
  	 * Dodge grace cap is further reduced by 100ms
  	  	 * Playing a DSPJ heist will result in a dodge grace cap of 150ms
