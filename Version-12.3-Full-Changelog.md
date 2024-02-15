@@ -5,7 +5,7 @@
 * Updated SH codebase. 
 
 # Extra Options
-* Added a toggle to always enable manual reloads outside of Pro-jobs
+* Added a toggle to enable manual reloads
 
 # Heists
 * Updated Firestarter heist edit.
@@ -165,5 +165,5 @@
 * Fixed Female Enemies not having any burn pain/death lines.
 * Fixed reinforce Titan Shields spawning in Budget Costs mutator on DS.
 * Fixed issues relating to armor piercing skills not applying
-* Fixed an issue with the akimbo APS stocks
+* Fixed an issue with stocks on the akimbo APS pistols
 * Fixed an issue relating to ADS states and bipod deployment; because of this fix deploying your bipod while already ADS is enabled again
