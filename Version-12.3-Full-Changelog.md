@@ -132,7 +132,8 @@
 	 * Total Carnage (Non-Bravo enemies can now throw frag grenades)
 	 * Everlasting Season (Allows to change captains that may appear in heists, supports multi-day heists as well)
 	 * Sneaky Squad (From Crime Spree, Cloakers now tend to spawn in their own groups) 
-	 * Budget Buffs (All enemies replaced with their titan counterparts.)
+	 * Budget Buffs (All enemies replaced with their titan counterparts)
+	 * Expert Realism (Majority of outlines are disabled as well as name labels above players/bots)
 
 # Stealth Tweaks
 * Cameras can now pan their field of view to cover more area. This also allows more counter-play to cameras by taking advantage of their moving field of view.
