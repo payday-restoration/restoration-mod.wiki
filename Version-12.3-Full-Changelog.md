@@ -50,7 +50,7 @@
  	 	* RJC's BOCW LC10
  	 	* RJC's BOCW EM2
  	 	* RJC's Auto-9
- 	 	* >:3's M1A1/M2 Carbine
+ 	 	* \>:3's M1A1/M2 Carbine
  	 	 	* Spent casings changed to something more visually appropriate too
  	* Updated support for:
  	 	* RJC's BOCW Stoner LMG/AR
