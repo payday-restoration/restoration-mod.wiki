@@ -18,6 +18,8 @@
 
 # Weapons
 * Improved weapon NATO/Warsaw/Ster Wers weapon tracers
+* Added more fitting spent casings for the Marlin SBL
+* Changed the spent casing effect of the ShAK-12 (and anything using it's spent casing effect) to be consistent with the other spent casing effects
 * Electric grenade self-tase is no longer fixed to 2 meters and its range now matches the tase range for enemies
 * Molotovs and Incendiary grenades (both the throwable and launcher versions) now have an AoE blast
  	* Compared to the 50% burn proc rate of the firepools they create, the AoE blast has a 100% chance to proc burn.
@@ -28,7 +30,7 @@
  	* 15% more recoil for LMGs/MMGs when moving while ADS
  	* 10% more recoil for semi-auto snipers when moving while ADS
  	* 5% more recoil for ARs when moving while ADS
- 	* Moving recoil penalty excludes 40 damage ARs, the AKMSU (+ akimbo), MG42 and any MG that cannot use a bipod
+ 	* Moving recoil penalty excludes 40 damage ARs, the AKMSU (+ akimbo), MG42 and any MG that cannot use a functional bipod
 * Certain weapons have additional recoil mults applied during sustained automatic fire; the multiplier resets when you stop shooting:
  	* LMGs/MMGs have their recoil reduced by up to 20%
  	* Miniguns have their recoil reduced by up to 40%
@@ -36,6 +38,8 @@
  	* Battle Rifles have their recoil increased by up to 15%
  	* Heavy ARs (60 damage) have their recoil increased by up to 8%
  	* Shotguns have their recoil increased by up to 10%
+* Moved the HCAR back to being a machine gun
+ 	* It was made a DMR since it'd be a "DMR with MG ammo pool" but since MGs were made worse at popping heads compared to non-MGs of similar damage tiers, it being an MG should be less of an issue
 * Moved the HK51b to the 60 damage tier; stats adjusted as needed
  	* The 90 damage MGs already have the HK21 and MG42 competing with each other, having another high RoF MG in that damage tier is a bit much in addition to the RPK having no competition in its tier
 * Increased the concealment rating (now mobility rating) of most weapons
@@ -46,6 +50,8 @@
  	 	* RJC's BOCW LC10
  	 	* RJC's BOCW EM2
  	 	* RJC's Auto-9
+ 	 	* >:3's M1A1/M2 Carbine
+ 	 	 	* Spent casings changed to something more visually appropriate too
  	* Updated support for:
  	 	* RJC's BOCW Stoner LMG/AR
  	 	* RJC's BOCW CARV.2
