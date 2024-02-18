@@ -15,6 +15,8 @@
 * Updated the down counters for the Alpha HUD.
 * Armor descriptions now state the dodge grace period you'll get when you have positive dodge values
 * Skills now mention if the Anarchist deck is disabling an aspect of them
+* Added support for [https://modworkshop.net/mod/32196](DrNewbie's "Weapon Rename Tweak Data") mod
+ 	* If names aren't applying, remove/disable "test_1.lua" in that mod's folder
 
 # Weapons
 * Improved weapon NATO/Warsaw/Ster Wers weapon tracers
