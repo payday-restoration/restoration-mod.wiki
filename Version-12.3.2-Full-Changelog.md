@@ -9,6 +9,12 @@
 * Reverted armor regen timers from the "1,1,1,1,3,1,3" pattern back to the standard "1,1,1,1,2,1,2" pattern
 
 # Weapons
+* Overhauled melee weapon behaviors to have something akin to swing arcs + cleave
+	* Generally speaking, all melee weapons that have you swing your weapon (as opposed to making a jab with it) will have an arc
+	* Direction of the swing is considered for any attacks with an arc; if your attack against a line of enemies goes left to right, the right-most enemy will get hit first
+		* Cleave is a new stat for melee weapons which dictates how many enemies can be hit with a single melee attack; geometry is not counted against cleave
+			* If your melee has 1 cleave, then only that right-most enemy in the lineup will get hit.
+			* If your melee has 2 cleave, then the first 2 enemies in the lineup starting from the right will get hit.
 * Anti-Material rifles and a few other snipers now leave white/gray vapor trails
 * Made underbarrel total ammo to be consistently half of the standard\* primary/secondary weapon's total ammo
 	* i.e. A primary weapon typically has enough ammo to deal 7200 raw damage; underbarrels for primaries will only have enough ammo to deal half that at 3600 damage
