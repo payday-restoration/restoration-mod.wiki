@@ -46,8 +46,6 @@ Another pass on non-deployable based HP regen sources:
 	* i.e. A primary weapon typically has enough ammo to deal 7200 raw damage (excluding shotguns and L/MMGs); underbarrels for primaries will only have enough ammo to deal half that at 3600 damage
 	* \*Weapons with an underbarrel have less total ammo than the standard weapon; the total ammo of the underbarrel is based off the total ammo of a standard weapon, not the reduced total ammo a weapon has if they have an underbarrel
 * Added the Hera CQR GEN.2 stock from the SAINT Victor exclusive set as its own attachment for most AR15s
-* Re-enabled the use of sights on the VMP HCAR exclusive set
-* Enabled the use of sights on RJC's RAID Bren (I'm not sorry -DMC)
 * Added two new melee weapons taken from "The Diamond" medieval exhibits
 * More weapon colors:
 	* Splinter Gold (Normal + Dark versions)
@@ -56,6 +54,10 @@ Another pass on non-deployable based HP regen sources:
 	* Flame Gold (Normal + Dark versions)
 	* Laugh on Gold (Smuggler 1)
 	* Laugh on White (Smuggler 1)
+* Beardlib custom weapon stuff:
+	* Re-enabled the use of sights on the VMP HCAR exclusive set
+	* Enabled the use of sights on VMP's M16 exclusive set for the HK417
+	* Enabled the use of sights on RJC's RAID Bren (I'm not sorry -DMC)
 
 # Asset Updates
 * Disabled shoulder pads on some blackdozers to convey that they're lighter/have less HP  ~~if you aren't a cheater that uses healthbar mods like DMC :\^)~~
