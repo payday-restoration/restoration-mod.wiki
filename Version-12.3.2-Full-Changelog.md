@@ -59,9 +59,10 @@ Another pass on non-deployable based HP regen sources:
 
 # Asset Updates
 * Disabled shoulder pads on some blackdozers to convey that they're lighter/have less HP  ~~if you aren't a cheater that uses healthbar mods like DMC :\^)~~
-* Made the Greatsword melee weapon larger in appearance (the grip actually fills out your hand to a degree now)
+* Made the Greatsword melee weapon larger in appearance (the grip actually fills out your hand to a degree now and is no longer pencil-thin)
 
 # Bug Fixes
 * Fixed dead bodies still screaming if you stuck them with Semtex
 * Fixed some weapon parts lacking the "unique" flag in their mat_config files which would result in some parts only adopting the skin/custom color of one weapon if both your primary and secondary had the same attachment
 * Fixed the Goat Sim Scout Knife being partially held by the blade
+* Fixed Sicario smoke grenades having doubled detonation sounds
