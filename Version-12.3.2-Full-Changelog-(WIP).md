@@ -16,7 +16,7 @@ Another pass on non-deployable based HP regen sources:
 * Reduced the low end rolls of Gambler's HP regen from 3,4,5 to 2,3,4 (Copycat's variant is lowered from 2 to 1)
 	* High rolls are unchanged
 
-* PECM changes;  PECM can now be used more frequently but its CC capabilities are more limited:
+* PECM changes; PECM can now be used more frequently for healing but its CC capabilities are more limited:
 	* Cooldown reduced from 80 sec to 60 sec, 1/4th standard ECM feedback cooldown
 	* Stun interval of lowered from one every 1.6 sec to one every 1.2 sec, same as standard ECM
 	* Feedback radius reduced from 10 meters to 6 meters, 1/4th standard ECM feedback range
