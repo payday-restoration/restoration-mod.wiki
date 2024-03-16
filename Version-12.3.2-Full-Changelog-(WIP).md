@@ -9,7 +9,8 @@
 * Reverted armor regen timers from the "1,1,1,1,3,1,3" pattern back to the standard "1,1,1,1,2,1,2" pattern
 
 # Deployables
-* ECM Feedback range reduced from 25 meters down to 24 (-1 meter lmao but it's for the sake of whole number division that'll be explained below)
+* ECM Feedback range reduced from 25 meters down to 24 meters
+	* Was primarily done for clean division with the Pocket ECM
 
 # Skills
 Another pass on non-deployable based HP regen sources:
