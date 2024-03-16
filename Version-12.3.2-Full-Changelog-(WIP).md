@@ -13,6 +13,9 @@
 
 # Skills
 Another pass on non-deployable based HP regen sources:
+<details><summary>test</summary>
+testing<br/>
+</details>
 * Reduced the low end rolls of Gambler's HP regen from 3,4,5 to 2,3,4 (Copycat's variant is lowered from 2 to 1)
 	* High rolls are unchanged
 
