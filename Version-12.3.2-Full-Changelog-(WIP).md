@@ -54,6 +54,7 @@ Another pass on non-deployable based HP regen sources:
 <details><summary>Ex-President</summary>
 
 * HP storage on kill reduced from 4-6-8 per kill to 3-4-5 per kill
+
 	* Max HP storage is unchanged, it's just harder to max out said storage for lighter armor vests
 </details>
 
@@ -85,12 +86,13 @@ Another pass on non-deployable based HP regen sources:
 
 <details><summary>Underbarrel Ammo Changes</summary>
 
-* Made underbarrel total ammo to be consistently half of the standard\* primary/secondary weapon's total ammo
+* Made to be consistently half of the standard\* primary/secondary weapon's total ammo
 
 	* i.e. A primary weapon typically has enough ammo to deal 7200 raw damage (excluding shotguns and L/MMGs); underbarrels for primaries will only have enough ammo to deal half that at 3600 damage
 
 	* \*Weapons with an underbarrel have less total ammo than the standard weapon; the total ammo of the underbarrel is based off the total ammo of a standard weapon, not the reduced total ammo a weapon has if they have an underbarrel
 </details>
+
 <details><summary>Attachments</summary>
 
 * Added the Hera CQR GEN.2 stock from the SAINT Victor exclusive set as its own attachment for most AR15s
