@@ -85,6 +85,18 @@ Another pass on perk deck based HP regen sources:
 	* This is different from Simon/GBBB's custom melee weapon; by the time I knew that it was already made into a custom weapon I had already had a majority of it set up
 </details>
 
+<details><summary>Weapons</summary>
+
+* Sped up handling of revolvers
+
+* Slightly sped up the AA12's reload
+</details>
+
+<details><summary>Attachments</summary>
+
+* Added the Hera CQR GEN.2 stock from the SAINT Victor exclusive set as its own attachment for most AR15s
+</details>
+
 <details><summary>Underbarrel Ammo Changes</summary>
 
 * Made to be consistently half of the standard\* primary/secondary weapon's total ammo
@@ -94,16 +106,6 @@ Another pass on perk deck based HP regen sources:
 	* \*Weapons with an underbarrel have less total ammo than the standard weapon; the total ammo of the underbarrel is based off the total ammo of a standard weapon, not the reduced total ammo a weapon has if they have an underbarrel
 </details>
 
-<details><summary>Attachments</summary>
-
-* Added the Hera CQR GEN.2 stock from the SAINT Victor exclusive set as its own attachment for most AR15s
-</details>
-
-
-<details><summary>Attachments</summary>
-
-* Sped up handling of revolvers
-</details>
 
 <details><summary>Weapon Colors</summary>
 
