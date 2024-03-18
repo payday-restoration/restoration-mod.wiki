@@ -12,8 +12,8 @@
 * ECM Feedback range reduced from 25 meters down to 24 meters
 	* Was primarily done for clean division with the Pocket ECM
 
-# Skills
-Another pass on non-deployable based HP regen sources:
+# Perks
+Another pass on perk deck based HP regen sources:
 <details><summary>Gambler</summary>
 
 * Reduced the low end rolls of Gambler's HP regen from 3,4,5 to 2,3,4 (Copycat's variant is lowered from 2 to 1)
@@ -99,6 +99,12 @@ Another pass on non-deployable based HP regen sources:
 * Added the Hera CQR GEN.2 stock from the SAINT Victor exclusive set as its own attachment for most AR15s
 </details>
 
+
+<details><summary>Attachments</summary>
+
+* Sped up handling of revolvers
+</details>
+
 <details><summary>Weapon Colors</summary>
 
 * Splinter Gold (Normal + Dark versions)
@@ -141,3 +147,4 @@ Another pass on non-deployable based HP regen sources:
 * Fixed the Goat Sim Scout Knife being partially held by the blade
 * Fixed Sicario smoke grenades having doubled detonation sounds
 * Fixed Hostage Taker Aced provided more HP regen than intended
+* Fixed the HP regen AI crew bonus counting towards Hostage Taker Aced's regen multiplier when at max hostages
