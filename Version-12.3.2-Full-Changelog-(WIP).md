@@ -19,7 +19,7 @@
 	* Was primarily done for clean division with the Pocket ECM
 
 # Perks
-Another pass on perk deck based HP regen sources:
+Another pass on perk deck based HP regen sources (most were reduced):
 <details><summary>Gambler</summary>
 
 * Reduced the low end rolls of Gambler's HP regen from 3,4,5 to 2,3,4 (Copycat's variant is lowered from 2 to 1)
