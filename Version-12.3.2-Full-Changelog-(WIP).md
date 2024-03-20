@@ -29,7 +29,7 @@ Another pass on perk deck based HP regen sources:
 
 	* Stun interval of lowered from one every 1.6 sec to one every 1.2 sec, same as standard ECM
 
-	* Feedback radius reduced from 10 meters to 6 meters, 1/4th standard ECM feedback range
+	* Feedback radius reduced from 10 meters to 8 meters, 1/3rd of the standard ECM feedback range
 </details>
 
 <details><summary>Biker</summary>
