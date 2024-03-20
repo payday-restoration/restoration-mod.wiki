@@ -1,6 +1,12 @@
 # Localization
 * Updated localization files.
 
+# Additional Settings
+* Added a toggle to enable/disable de-scoping on fire; disabled by default
+	* Do note that the de-scope is done to prevent/reduce the amount of clipping that may happen when shooting like with the Mosin Nagant
+	* Weapons that explicitly state de-scoping as a mechanic are not affected by this setting (i.e. Dragon Lore(less) Exclusive Set for the AWP, RJC's Cyberpunk 2077 "Guts" shotgun)
+	* This setting also has no bearing on enemies that knock you out of ADS or weapons that get knocked out of ADS when taking damage
+
 # Toggle-Sprint QoL
 * If using toggle-sprint, ceasing any movement inputs will now clear the "running_wanted" flag
 	* The "running_wanted" flag is set whenever you press sprint but otherwise cannot (you are crouched but cannot stand up, not enough stamina, etc.) however there is no way to clear this flag for toggle-sprint without entering a sprint and would lead to a "no-take-backs" scenario. This change allows you to cancel sprint without having to enter it by simply releasing your movement inputs
@@ -83,6 +89,9 @@ Another pass on perk deck based HP regen sources:
 * Added the Headless Bulldozer's Titan Hammer
 
 	* This is different from Simon/GBBB's custom melee weapon; by the time I knew that it was already made into a custom weapon I had already had a majority of it set up
+* Added Almir's Toast
+
+	* Basically a clone of the 50 Blessings Briefcase
 </details>
 
 <details><summary>Weapons</summary>
