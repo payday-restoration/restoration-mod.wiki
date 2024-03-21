@@ -3,9 +3,9 @@
 
 # Additional Settings
 * Added a toggle to enable/disable de-scoping on fire; disabled by default
-	* Do note that the de-scope is done to prevent/reduce the amount of clipping that may happen when shooting like with the Mosin Nagant
+	* Do note that the de-scope is done to prevent/reduce the amount of clipping that may happen when shooting weapons like the Mosin Nagant
 	* Weapons that explicitly state de-scoping as a mechanic are not affected by this setting (i.e. Dragon Lore(less) Exclusive Set for the AWP, RJC's Cyberpunk 2077 "Guts" shotgun)
-	* This setting also has no bearing on enemies that knock you out of ADS or weapons that get knocked out of ADS when taking damage
+	* This setting also has no bearing on enemies that knock you out of ADS (Titan Shotgunners, getting hit with melee) or weapons that get knocked out of ADS when taking damage (HALO custom weapons)
 
 # Toggle-Sprint QoL
 * If using toggle-sprint, ceasing any movement inputs will now clear the "running_wanted" flag
@@ -73,11 +73,11 @@ Another pass on perk deck based HP regen sources (most were reduced):
 # Weapons
 <details><summary>Melee additions</summary>
 
-* Overhauled melee weapon behaviors to have something akin to swing arcs as well as cleave
+* Overhauled melee weapon behaviors to have something akin to swing arcs in addition to a cleave mechanic
 
-	* Generally speaking, all melee weapons that have you swing your weapon (as opposed to making a jab with it) will have a relatively large arc/line
+	* Generally speaking, all melee weapons that have you swing your weapon (as opposed to making a jab with it) will have a relatively large arc/line that roughly follows the swing animation
 
-	* Direction of the swing is considered for any attacks with an arc/line; if your attack against a line of enemies goes left to right, the right-most enemy will get hit first
+	* Direction of the swing is considered for any attacks with an arc/line; if your attack against a line of enemies starts from the left and goes right, the right-most enemy will get hit first
 
 		* Cleave is a new stat for melee weapons which dictates how many enemies can be hit with a single melee attack; only enemies use up cleave
 			* If your melee has 1 cleave, then only that right-most enemy in the lineup will get hit.
@@ -89,6 +89,7 @@ Another pass on perk deck based HP regen sources (most were reduced):
 * Added the Headless Bulldozer's Titan Hammer
 
 	* This is different from Simon/GBBB's custom melee weapon; by the time I knew that it was already made into a custom weapon I had already had a majority of it set up
+
 * Added Almir's Toast
 
 	* Basically a clone of the 50 Blessings Briefcase
@@ -150,12 +151,13 @@ Another pass on perk deck based HP regen sources (most were reduced):
 * Anti-Material rifles and a few other snipers now leave white/gray vapor trails
 
 * Made the Greatsword melee weapon larger in appearance (the grip actually fills out your hand to a degree now and is no longer pencil-thin)
+
+* Fixed the Goat Sim Scout Knife being partially held by the blade
 </details>
 
-# Bug Fixes
+# Other Bug Fixes
 * Fixed dead bodies still screaming if you stuck them with Semtex
 * Fixed some weapon parts lacking the "unique" flag in their mat_config files which would result in some parts only adopting the skin/custom color of one weapon if both your primary and secondary had the same attachment
-* Fixed the Goat Sim Scout Knife being partially held by the blade
 * Fixed Sicario smoke grenades having doubled detonation sounds
-* Fixed Hostage Taker Aced provided more HP regen than intended
+* Fixed Hostage Taker Aced providing more HP regen than intended
 * Fixed the HP regen AI crew bonus counting towards Hostage Taker Aced's regen multiplier when at max hostages
