@@ -100,6 +100,12 @@ Another pass on perk deck based HP regen sources (most were reduced):
 * Sped up handling of revolvers
 
 * Slightly sped up the AA12's reload
+
+* Reduced the base damage of the SAINT Victor and QBU-88 from 120 to 60, gave both a 2x bonus headshot multiplier
+
+* Re-calculated the total ammo of weapons with a bonus headshot multiplier greater than 1x
+
+	* (standard total damage [7200 or 3600 for primary and secondaries, respectively] * 1.2) / (base damage * hs_mult)
 </details>
 
 <details><summary>Attachments</summary>
