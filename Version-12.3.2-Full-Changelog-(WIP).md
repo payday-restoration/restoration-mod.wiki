@@ -47,9 +47,9 @@ Another pass on perk deck based HP regen sources (most were reduced):
 
 * Reduced stack cooldown from 0.7 seconds to 0.5, making it possible to reach max stacks at base stack duration (3 seconds)
 
-	* Increased the armor loss penalty from 30 to 40
+* Increased the armor loss penalty from 30 to 40, reducing Flak Jacket's Armor rating from 130 to 100 to 130 to 90 instead
 
-		* 90 armor means that any source of damage equal or greater than 45 (but less than 90, obviously) will now 2 shot your armor
+	* 90 armor means that any source of damage equal or greater than 45 (but less than 90, obviously) will now 2 shot your armor
 </details>
 
 
