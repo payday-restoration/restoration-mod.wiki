@@ -7,6 +7,9 @@
 	* Weapons that explicitly state de-scoping as a mechanic are not affected by this setting (i.e. Dragon Lore(less) Exclusive Set for the AWP, RJC's Cyberpunk 2077 "Guts" shotgun)
 	* This setting also has no bearing on enemies that knock you out of ADS (Titan Shotgunners, getting hit with melee) or weapons that get knocked out of ADS when taking damage (HALO custom weapons)
 
+# HUD/UI
+* Fixed the suspicion meter not being positioned correctly with ResMod's HUD position and scaling options
+
 # Toggle-Sprint QoL
 * If using toggle-sprint, ceasing any movement inputs will now clear the "running_wanted" flag
 	* The "running_wanted" flag is set whenever you press sprint but otherwise cannot (you are crouched but cannot stand up, not enough stamina, etc.) however there is no way to clear this flag for toggle-sprint without entering a sprint and would lead to a "no-take-backs" scenario. This change allows you to cancel sprint without having to enter it by simply releasing your movement inputs
@@ -20,6 +23,7 @@
 
 # Skills
 <details><summary>Hostage Taker Aced</summary>
+
 * Fixed this skill providing more HP regen than intended
 
 * Fixed the HP regen AI crew bonus counting towards this skill's regen multiplier when at max hostages
@@ -171,7 +175,6 @@ Another pass on perk deck based HP regen sources (most were reduced):
 </details>
 
 # Other Bug Fixes
-* Fixed the suspicion meter not being positioned correctly with ResMod's HUD position and scaling options
 * Fixed dead bodies still screaming if you stuck them with Semtex
 * Fixed some weapon parts lacking the "unique" flag in their mat_config files which would result in some parts only adopting the skin/custom color of one weapon if both your primary and secondary had the same attachment
 * Fixed Sicario smoke grenades having doubled detonation sounds by simply culling them on detonation
