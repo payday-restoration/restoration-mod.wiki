@@ -18,6 +18,13 @@
 * ECM Feedback range reduced from 25 meters down to 24 meters
 	* Was primarily done for clean division with the Pocket ECM
 
+# Skills
+<details><summary>Hostage Taker Aced</summary>
+* Fixed this skill providing more HP regen than intended
+
+* Fixed the HP regen AI crew bonus counting towards this skill's regen multiplier when at max hostages
+</details>
+
 # Perks
 Another pass on perk deck based HP regen sources (most were reduced):
 <details><summary>Gambler</summary>
@@ -93,6 +100,8 @@ Another pass on perk deck based HP regen sources (most were reduced):
 * Added Almir's Toast
 
 	* Basically a clone of the 50 Blessings Briefcase
+
+		* This is different from Zdann's replacer for the suitcase
 </details>
 
 <details><summary>Weapons</summary>
@@ -162,8 +171,8 @@ Another pass on perk deck based HP regen sources (most were reduced):
 </details>
 
 # Other Bug Fixes
+* Fixed the suspicion meter not being positioned correctly with ResMod's HUD position and scaling options
 * Fixed dead bodies still screaming if you stuck them with Semtex
 * Fixed some weapon parts lacking the "unique" flag in their mat_config files which would result in some parts only adopting the skin/custom color of one weapon if both your primary and secondary had the same attachment
-* Fixed Sicario smoke grenades having doubled detonation sounds
-* Fixed Hostage Taker Aced providing more HP regen than intended
-* Fixed the HP regen AI crew bonus counting towards Hostage Taker Aced's regen multiplier when at max hostages
+* Fixed Sicario smoke grenades having doubled detonation sounds by simply culling them on detonation
+	* This also fixes the possibility of having smoke grenades going off multiple times; originally, if the detonated smoke grenade was disturbed just before it gets culled, the next time it becomes stationary it would detonate again
