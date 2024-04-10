@@ -164,9 +164,9 @@ Another pass on perk deck based HP regen sources (most were reduced):
 
 		* Cruelty Squad moment
 
-	* >:3's Big Bad Glock
+	* \>:3's Big Bad Glock
 
-	* >:3's Obrez pistol
+	* \>:3's Obrez pistol
 </details>
 
 # Asset Updates
