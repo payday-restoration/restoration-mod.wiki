@@ -158,6 +158,15 @@ Another pass on perk deck based HP regen sources (most were reduced):
 * Enabled the use of sights on VMP's M16 exclusive set for the HK417
 
 * Enabled the use of sights on RJC's Bren (I'm not sorry)
+
+* Added support for:
+	* RJC's ZiP .22
+
+		* Cruelty Squad moment
+
+	* >:3's Big Bad Glock
+
+	* >:3's Obrez pistol
 </details>
 
 # Asset Updates
@@ -179,3 +188,4 @@ Another pass on perk deck based HP regen sources (most were reduced):
 * Fixed some weapon parts lacking the "unique" flag in their mat_config files which would result in some parts only adopting the skin/custom color of one weapon if both your primary and secondary had the same attachment
 * Fixed Sicario smoke grenades having doubled detonation sounds by simply culling them on detonation
 	* This also fixes the possibility of having smoke grenades going off multiple times; originally, if the detonated smoke grenade was disturbed just before it gets culled, the next time it becomes stationary it would detonate again
+* Fixes towards clients crashing hosts when damaging enemies with the AoE blast of Incendiary Grenades
