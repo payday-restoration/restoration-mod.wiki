@@ -22,6 +22,11 @@
 	* Was primarily done for clean division with the Pocket ECM
 
 # Skills
+<details><summary>Counter Strike</summary>
+
+* Basic now only allows for parrying a Cloaker's jump kick that leaves you cuffed; the Aced version is now required to parry their sprinting attack that downs you
+</details>
+
 <details><summary>Hostage Taker Aced</summary>
 
 * Fixed this skill providing more HP regen than intended
@@ -42,12 +47,12 @@ Another pass on perk deck based HP regen sources (most were reduced):
 
 	* Feedback radius reduced from 10 meters to 8 meters, 1/3rd of the standard ECM feedback range
 
-* This is mostly a revert from the last version's nerf; admittedly said nerf was a bit too heavy handed, however, the pre-nerf values were way too high on the "having your cake and eat it too" level which is why it caught a nerf in the first place
+* This is mostly a revert from the last version's nerf; admittedly said nerf was a bit too heavy handed, however, the pre-nerf values were way too high on the "having your cake and eat it too" level which is why it caught a nerf in the first place; the only standing nerf is the one to stun range which should help against looping PECM charges vs large groups even with the lower cooldown
 </details>
 
 <details><summary>Gambler</summary>
 
-* Reduced the low end rolls of Gambler's HP regen from 3,4,5 to 2,3,4 (Copycat's variant is lowered from 2 to 1)
+* Reduced the low end rolls for HP regen from 3,4,5 to 2,3,4 (Copycat's variant is lowered from 2 to 1)
 
 	* High rolls are unchanged
 </details>
