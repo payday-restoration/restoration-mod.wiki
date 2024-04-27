@@ -177,6 +177,10 @@ Another pass on perk deck based HP regen sources (most were reduced):
 	* \>:3's Obrez pistol
 </details>
 
+# Enemies
+* Maximum Force Responders (The enemies with armor plating on their torsos) can no longer be flung around by explosives and can now only be staggered by explosive damage that exceeds at least 60% of their current health
+	* For reference, their EHP vs explosives on Death Sentence is roughly 500 (400 Base + 25% explosive resistance) meaning the explosive must deal at least 300 damage in order to stagger MFR units at full health
+
 # Asset Updates
 <details><summary>Enemies</summary>
 
