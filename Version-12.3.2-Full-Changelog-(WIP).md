@@ -176,10 +176,28 @@ Another pass on perk deck based HP regen sources (most were reduced):
 
 	* \>:3's Obrez pistol
 </details>
-
+# Heists
+* Edited/updated most of the classic heists; featuring most of the events from PDTH and tweaks in following maps:
+	* First World Bank
+ 	* Diamond Heist
+ 	* Panic Room
+ 	* Slaughterhouse
+ 	* Counterfeit
+* Increased the PONR timers for Counterfeit to compensate slow players
 # Enemies
+* Captain Summers now has glowing eyes with specific color depending on how many allies he has:
+	* Red - 3 allies
+ 	* Orange - 2 allies
+ 	* Yellow - 1 ally
+ 	* His eyes stops glowing if he's the last man standing or getting killed.
 * Maximum Force Responders (The enemies with armor plating on their torsos) can no longer be flung around by explosives and can now only be staggered by explosive damage that exceeds at least 60% of their current health
 	* For reference, their EHP vs explosives on Death Sentence is roughly 500 (400 Base + 25% explosive resistance) meaning the explosive must deal at least 300 damage in order to stagger MFR units at full health
+* Ported scripted spawn system from SH; featuring spawn randomization but also:
+	* Swat 1 scripted spawn points now spawns either Rifle or SMG unit. This results of scripted UMP units (or Rifle units on Hard below) being more common.
+ 	* Overkill and Mayhem now have a mix of SWAT+FBI or FBI+GenSec scripted spawns depending on the difficulty.
+ 	* Death Wish and above features scripted Grenadiers that have chance to replace Tasers.
+ 	* Death Sentence features Titan replacement chance for Special and Heavy SWAT units (Cloaker being replaced with Titan Cloaker, Heavy SWAT being replaced with Titan SWAT etc.).
+* Blackdozers now have increased speed on Death Sentence.
 
 # Asset Updates
 <details><summary>Enemies</summary>
@@ -197,6 +215,10 @@ Another pass on perk deck based HP regen sources (most were reduced):
 
 # Other Bug Fixes
 * Fixed dead bodies still screaming if you stuck them with Semtex
+* Fixed Captain Summers being in t-pose when spawned in
+* Fixed npc anim for uzis (mac-10 specifically)
+* Fixed Titan Cloaker's googles not being turned off after getting killed
+* Fixed Everlasting Season mutator mostly spawning Hatman while having random option enabled
 * Fixed some weapon parts lacking the "unique" flag in their mat_config files which would result in some parts only adopting the skin/custom color of one weapon if both your primary and secondary had the same attachment
 * Fixed Sicario smoke grenades having doubled detonation sounds by simply culling them on detonation
 	* This also fixes the possibility of having smoke grenades going off multiple times; originally, if the detonated smoke grenade was disturbed just before it gets culled, the next time it becomes stationary it would detonate again
