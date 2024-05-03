@@ -176,6 +176,7 @@ Another pass on perk deck based HP regen sources (most were reduced):
 
 	* \>:3's Obrez pistol
 </details>
+
 # Heists
 * Edited/updated most of the classic heists; featuring most of the events from PDTH and tweaks in following maps:
 	* First World Bank
@@ -184,6 +185,7 @@ Another pass on perk deck based HP regen sources (most were reduced):
  	* Slaughterhouse
  	* Counterfeit
 * Increased the PONR timers for Counterfeit to compensate slow players
+
 # Enemies
 * Captain Summers now has glowing eyes with specific color depending on how many allies he has:
 	* Red - 3 allies
