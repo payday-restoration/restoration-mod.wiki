@@ -127,6 +127,8 @@ Another pass on perk deck based HP regen sources (most were reduced):
 * Re-calculated the total ammo of weapons with a bonus headshot multiplier greater than 1x
 
 	* (standard total damage [7200 or 3600 for primary and secondaries, respectively] * 1.2) / (base damage * hs_mult)
+
+* Slightly faster charge times for the "taser" type melee weapons
 </details>
 
 <details><summary>Attachments</summary>
@@ -192,8 +194,13 @@ Another pass on perk deck based HP regen sources (most were reduced):
  	* Orange - 2 allies
  	* Yellow - 1 ally
  	* His eyes stops glowing if he's the last man standing or getting killed.
-* Maximum Force Responders (The enemies with armor plating on their torsos) can no longer be flung around by explosives and can now only be staggered by explosive damage that exceeds at least 60% of their current health
-	* For reference, their EHP vs explosives on Death Sentence is roughly 500 (400 Base + 25% explosive resistance) meaning the explosive must deal at least 300 damage in order to stagger MFR units at full health
+* Changed the stagger behavior of Maximum Force Responders (The enemies with armor plating on their torsos)
+ 	* Bullet: 
+ 	 	* Chances to be "moderately" staggered by damage limited to damage exceeding 60% of their current health
+ 	* Explosive: 
+ 	 	* They are immune to being flung around by explosives and can now only be staggered by explosive damage that exceeds at least 60% of their current health
+	 	* For reference, their EHP vs explosives on Death Sentence is roughly 500 (400 Base + 25% explosive resistance) meaning the explosive must deal at least 300 damage in order to stagger MFR units at full health meaning hitting them at the edge of your explosives will no longer stagger them
+* Titan SWAT units (Gunner and Shotgunner) inherit the explosive stagger behaviors of MFR units
 * Ported scripted spawn system from SH; featuring spawn randomization but also:
 	* Swat 1 scripted spawn points now spawns either Rifle or SMG unit. This results of scripted UMP units (or Rifle units on Hard below) being more common.
  	* Overkill and Mayhem now have a mix of SWAT+FBI or FBI+GenSec scripted spawns depending on the difficulty.
