@@ -138,6 +138,7 @@ Another pass on perk deck based HP regen sources (most were reduced):
 </details>
 
 <details><summary>Attachments</summary>
+
 * Added the Hera CQR GEN.2 stock from the SAINT Victor exclusive set as its own attachment for most AR15s
 
 * Increased the ranges of both 000 Buck and Dragon's Breath shotgun ammo types
