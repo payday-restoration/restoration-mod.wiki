@@ -6,6 +6,7 @@
 	* Do note that the de-scope is done to prevent/reduce the amount of clipping that may happen when shooting weapons like the Mosin Nagant
 	* Weapons that explicitly state de-scoping as a mechanic are not affected by this setting (i.e. Dragon Lore(less) Exclusive Set for the AWP, RJC's Cyberpunk 2077 "Guts" shotgun)
 	* This setting also has no bearing on enemies that knock you out of ADS (Titan Shotgunners, getting hit with melee) or weapons that get knocked out of ADS when taking damage (HALO custom weapons)
+* Added additional options for 
 
 # HUD/UI
 * Fixed the suspicion meter not being positioned correctly with ResMod's HUD position and scaling options
@@ -32,6 +33,11 @@
 * Fixed this skill providing more HP regen than intended
 
 * Fixed the HP regen AI crew bonus counting towards this skill's regen multiplier when at max hostages
+</details>
+
+<details><summary>Moving Target Aced</summary>
+
+* Increased dodge-per-second when sprinting/zip-lining from 15/30% of your dodge per second to 20/60%
 </details>
 
 # Perks
@@ -132,8 +138,15 @@ Another pass on perk deck based HP regen sources (most were reduced):
 </details>
 
 <details><summary>Attachments</summary>
-
 * Added the Hera CQR GEN.2 stock from the SAINT Victor exclusive set as its own attachment for most AR15s
+
+* Increased the ranges of both 000 Buck and Dragon's Breath shotgun ammo types
+	* Max from 1.15x to 1.2x
+	* Min from 0.7x to 0.8x
+
+* DB rounds no longer reach 0 dmg, they just do _really_ low damage
+	* Done to avoid any potential softlocks from lacking a mid-to-long range weapon if you run two DB shotguns
+	 	* Flamethrowers don't have this issue and thus are not getting similar treatment as there are no secondary flamethrowers that would result in a possible softlock
 </details>
 
 <details><summary>Underbarrel Ammo Changes</summary>
@@ -170,13 +183,42 @@ Another pass on perk deck based HP regen sources (most were reduced):
 * Enabled the use of sights on RJC's Bren (I'm not sorry)
 
 * Added support for:
+	* RJC's BOCW KSP 45
+
+	* RJC's TTI Gen-12
+
+	* RJC's MW2022 M4
+
 	* RJC's ZiP .22
 
 		* Cruelty Squad moment
 
+	* PlayBONK's Off-hand Knives
+
+		* The knives were split into three sub-categories: Light, Medium and Heavy
+
+			* Bigger = more range and damage but slower attacks and a bigger handling hit
+
 	* \>:3's Big Bad Glock
 
 	* \>:3's Obrez pistol
+
+	* \>:3's Galil ACE 23
+
+	* \>:3's MW2019 AUG 9mm
+
+	* \>:3's Deus Ex Zenith pistol
+
+	* \>:3's Heavy Metal Muzzle Device Pack
+
+		* They offer no statistical changes over what is already available and merely offers different visual options
+
+	* Mira's M4 w/M203
+
+	* Masavik's .50 Cal Deagle
+
+	* H.H. Hartmann's MDRX
+
 </details>
 
 # Heists
