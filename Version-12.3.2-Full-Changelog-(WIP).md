@@ -6,7 +6,13 @@
 	* Do note that the de-scope is done to prevent/reduce the amount of clipping that may happen when shooting weapons like the Mosin Nagant
 	* Weapons that explicitly state de-scoping as a mechanic are not affected by this setting (i.e. Dragon Lore(less) Exclusive Set for the AWP, RJC's Cyberpunk 2077 "Guts" shotgun)
 	* This setting also has no bearing on enemies that knock you out of ADS (Titan Shotgunners, getting hit with melee) or weapons that get knocked out of ADS when taking damage (HALO custom weapons)
-* Added additional options for 
+
+* Added additional options for Solo Queue Pixy'S Advanced Movement Standalone:
+	* Added an option to disable wall running/jumping
+	* Added multi-choice option for slide/jump kicks
+		* Default (Unchanged kick behavior)
+		* Loud-Only (Kicks can only be done once the heist has gone loud; allows for sliding and wall-jumps during stealth without risk of breaking items or kicking enemies)
+		* Disabled (Completely disables the melee aspect of the mod)
 
 # HUD/UI
 * Fixed the suspicion meter not being positioned correctly with ResMod's HUD position and scaling options
@@ -53,7 +59,7 @@ Another pass on perk deck based HP regen sources (most were reduced):
 
 	* Feedback radius reduced from 10 meters to 8 meters, 1/3rd of the standard ECM feedback range
 
-* This is mostly a revert from the last version's nerf; admittedly said nerf was a bit too heavy handed, however, the pre-nerf values were way too high on the "having your cake and eat it too" level which is why it caught a nerf in the first place; the only standing nerf is the one to stun range which should help against looping PECM charges vs large groups even with the lower cooldown
+* This is mostly a revert from the last version's nerf; admittedly said nerf was a bit too heavy handed, however, the pre-nerf values were way too high on the "having your cake and eat it too" level which is why it caught a nerf in the first place; the only standing nerf is the one to stun range which should help against looping PECM charges vs large groups even with the lower than pre-nerf cooldown
 </details>
 
 <details><summary>Gambler</summary>
@@ -98,7 +104,7 @@ Another pass on perk deck based HP regen sources (most were reduced):
 # Weapons
 <details><summary>Melee additions</summary>
 
-* Overhauled melee weapon behaviors to have something akin to swing arcs in addition to a cleave mechanic
+* Overhauled melee weapon behaviors to have something akin to swing arcs in addition to a cleave mechanic; code was based on the code Offyerocker and Hoxi used for RJC's Malorian Arms 3516 weapon butt melee
 
 	* Generally speaking, all melee weapons that have you swing your weapon (as opposed to making a jab with it) will have a relatively large arc/line that roughly follows the swing animation
 
@@ -184,7 +190,12 @@ Another pass on perk deck based HP regen sources (most were reduced):
 * Enabled the use of sights on RJC's Bren (I'm not sorry)
 
 * Added support for:
+
+	* RJC's Madsen LAR
+
 	* RJC's BOCW KSP 45
+
+	* RJC's TTI 9mm 1911s
 
 	* RJC's TTI Gen-12
 
@@ -200,9 +211,13 @@ Another pass on perk deck based HP regen sources (most were reduced):
 
 			* Bigger = more range and damage but slower attacks and a bigger handling hit
 
+	* \>:3's HOLY GRAIL Martini-Henry
+
 	* \>:3's Big Bad Glock
 
 	* \>:3's Obrez pistol
+
+	* \>:3's Martini–Henry Rifle
 
 	* \>:3's Galil ACE 23
 
@@ -210,11 +225,19 @@ Another pass on perk deck based HP regen sources (most were reduced):
 
 	* \>:3's Deus Ex Zenith pistol
 
+	* \>:3's McMillan CS5
+
 	* \>:3's Heavy Metal Muzzle Device Pack
 
-		* They offer no statistical changes over what is already available and merely offers different visual options
+		* They offer no statistical changes over what is already available and merely offer different visual options
 
 	* Mira's M4 w/M203
+
+	* Mira's FP6
+
+	* Mira's STF-12
+
+	* Mira's MW:R Fang-45
 
 	* Masavik's .50 Cal Deagle
 
@@ -241,8 +264,9 @@ Another pass on perk deck based HP regen sources (most were reduced):
  	* Bullet: 
  	 	* Chances to be "moderately" staggered by damage limited to damage exceeding 60% of their current health
  	* Explosive: 
- 	 	* They are immune to being flung around by explosives and can now only be staggered by explosive damage that exceeds at least 60% of their current health
-	 	* For reference, their EHP vs explosives on Death Sentence is roughly 500 (400 Base + 25% explosive resistance) meaning the explosive must deal at least 300 damage in order to stagger MFR units at full health meaning hitting them at the edge of your explosives will no longer stagger them
+ 	 	* They are immune to being flung around by explosives and can now only be _staggered_ by explosive damage that exceeds at least 60% of their current health
+	 	* For reference, their EHP vs explosives on Death Sentence is roughly 500 (400 Base + 25% explosive resistance) meaning the explosive must deal at least 300 damage in order to stagger MFR units at full health; hitting them at the edge of most explosives will no longer stagger them
+
 * Titan SWAT units (Gunner and Shotgunner) inherit the explosive stagger behaviors of MFR units
 * Ported scripted spawn system from SH; featuring spawn randomization but also:
 	* Swat 1 scripted spawn points now spawns either Rifle or SMG unit. This results of scripted UMP units (or Rifle units on Hard below) being more common.
