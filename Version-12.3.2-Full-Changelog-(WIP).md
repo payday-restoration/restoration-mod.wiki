@@ -299,3 +299,4 @@ Another pass on perk deck based HP regen sources (most were reduced):
 * Fixed Sicario smoke grenades having doubled detonation sounds by simply culling them on detonation
 	* This also fixes the possibility of having smoke grenades going off multiple times; originally, if the detonated smoke grenade was disturbed just before it gets culled, the next time it becomes stationary it would detonate again
 * Fixes towards clients crashing hosts when damaging enemies with the AoE blast of Incendiary Grenades
+* Fixed FBI Light SWATs not receiving a damage bonus as intended on the Deathwish difficulty. 
