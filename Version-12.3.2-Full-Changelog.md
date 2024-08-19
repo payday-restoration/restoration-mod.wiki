@@ -252,6 +252,7 @@ Another pass on perk deck based HP regen sources (most were reduced):
  	* Panic Room
  	* Slaughterhouse
  	* Counterfeit
+ 	* Heat Street
 * Increased the PONR timers for Counterfeit to compensate slow players
 
 # Enemies
