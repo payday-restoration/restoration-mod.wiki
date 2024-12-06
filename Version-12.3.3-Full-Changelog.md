@@ -15,6 +15,10 @@
 * Reduced spawns.
 </details>
 
+<details><summary>Slaughterhouse</summary>
+* Fixed incorrect scripted spawns.
+</details>
+
 <details><summary>Undercover</summary>
 * Reduced spawns.
 </details>
