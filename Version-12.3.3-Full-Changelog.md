@@ -2,6 +2,10 @@
 * Updated localization files.
 
 # Heists
+<details><summary>Rats Day 1</summary>
+* Fixed a critical crash relating to power boxes.
+</details>
+
 <details><summary>Hoxton Breakout Day 1</summary>
 * Reduced spawns.
 * SWAT Turrets now have lowered range to only guard spawn points to make them less obnoxious.
