@@ -1,0 +1,2 @@
+# Localization
+* Updated localization files.
