@@ -31,7 +31,7 @@
 
 <details><summary>Panic Room</summary>
 
-* 
+* Increased roof access blockade to 60%. 
 
 </details>
 
