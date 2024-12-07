@@ -55,7 +55,7 @@
 
 * Reduced spawns.
 
-* Tweaked Dozer chopper spawn more tolerable: 
+* Tweaked Dozer chopper spawn to be more tolerable: 
 	* 4-minute respawn delay.
 	* Bain now warns you about it.
 	* Randomized Dozer variants.
