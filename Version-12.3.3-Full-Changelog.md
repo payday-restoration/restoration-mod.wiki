@@ -3,25 +3,24 @@
 
 # Heists
 <details><summary>Rats Day 1</summary>
-* Fixed a critical crash relating to power boxes.
+Fixed a critical crash relating to power boxes.
 </details>
 
 <details><summary>Hoxton Breakout Day 1</summary>
-* Reduced spawns.
-
-* SWAT Turrets now have lowered range to only guard spawn points to make them less obnoxious.
+Reduced spawns.
+SWAT Turrets now have lowered range to only guard spawn points to make them less obnoxious.
 </details>
 
 <details><summary>Green Bridge</summary>
-* Reduced spawns.
+Reduced spawns.
 </details>
 
 <details><summary>Slaughterhouse</summary>
-* Fixed incorrect scripted spawns.
+Fixed incorrect scripted spawns.
 </details>
 
 <details><summary>Undercover</summary>
-* Reduced spawns.
+Reduced spawns.
 </details>
 
 # Enemies
