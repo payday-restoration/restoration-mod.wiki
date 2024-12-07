@@ -61,6 +61,7 @@ Reduced spawns.
 </details>
 
 <details><summary>Beardlib custom weapons</summary>
+
 * RJC9000's weapons:
 	* ACR (2012 model)
 	* Halo MA40
