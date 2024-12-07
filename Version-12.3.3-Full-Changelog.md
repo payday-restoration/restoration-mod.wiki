@@ -51,19 +51,40 @@ Reduced spawns.
 
 <details><summary>Ranged weapons</summary>
 
+### Global Changes
 * Object damage multipliers now apply to SWAT Turrets
 * All weapons with an object damage multiplier of 2.0x had it reduced down to 1.8x
+
+### Assault Rifles
+* Slightly nerfed the Ak5:
+	* Slower ADS speed (240ms > 260ms)
+	* Reduced recoil control (84 > 78)
+	* Reduced mobility (27 > 26)
+* Adjustments to the AK-74:
+	* Increased minimum damage range (58m > 62m)
+	* Reduced accuracy (79 > 78)
+	* Increased recoil control (78 > 80)
+* Minimum damage range increase for the AK-12 (52m > 55m)
+	* Custom weapons chambered in 5.45x39 were also given a minimum damage range increase
+
+### Attachments
 * Increased the handling and reload speed bonuses/penalties of smaller/larger magazine attachments
 * Added the "AK 5.45 Kit" exclusive set to the AKMSU and RPK
 	* Changes their damage model from 60-36 to 48-24 and scale total ammo appropriately
 * Added support for VMP's custom triggers
 	* They have been restricted to pistols only
+
+</details>
+
+<details><summary>Custom Weapon Skins</summary>
+
 * Added support for soosh's Blue Archive (😭💢💢💢) custom skins that have custom attachments
 	* The custom attachments are treated similarly to Gen 1 Legendary attachments; they override the appearance of w/e attachment slot(s) they occupy
 </details>
 
-<details><summary>Beardlib custom weapons</summary>
+<details><summary>Beardlib Custom Weapon Support</summary>
 
+Added support for the following custom weapons:
 * RJC9000's weapons:
 	* ACR (2012 model)
 	* Halo MA40
