@@ -7,9 +7,10 @@ Fixed a critical crash relating to power boxes.
 </details>
 
 <details><summary>Hoxton Breakout Day 1</summary>
-Reduced spawns.
+* Reduced spawns.
 
-SWAT Turrets now have lowered range to only guard spawn points to make them less obnoxious.
+* SWAT Turrets now have lowered range to only guard spawn points to make them less obnoxious.
+
 </details>
 
 <details><summary>Green Bridge</summary>
