@@ -80,7 +80,7 @@ Reduced spawns.
 </details>
 
 # Enemies
-* Added damage falloff to SWAT Turrets of all variants.
+* Added damage falloff to all SWAT Turret Variants.
 * DRAK LPFs will now spawn on Federales heists instead of DRAK Flamers.
 * DRAK Titandozers now use AA12s on Federales heists and have pushback.
 
