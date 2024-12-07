@@ -2,8 +2,23 @@
 * Updated localization files.
 
 # Heists
+
+<details><summary>Four Stores</summary>
+
+* Added MapAdd updates.
+
+</details>
+
+<details><summary>Firestarter</summary>
+
+* Added MapAdd updates.
+
+</details>
+
 <details><summary>Rats Day 1</summary>
-Fixed a critical crash relating to power boxes.
+
+* Fixed a critical crash relating to power boxes.
+
 </details>
 
 <details><summary>Hoxton Breakout Day 1</summary>
@@ -14,16 +29,37 @@ Fixed a critical crash relating to power boxes.
 
 </details>
 
+<details><summary>Panic Room</summary>
+
+* 
+
+</details>
+
 <details><summary>Green Bridge</summary>
-Reduced spawns.
+
+* Added MapAdd updates.
+
+* Reduced spawns.
+
 </details>
 
 <details><summary>Slaughterhouse</summary>
-Fixed incorrect scripted spawns.
+
+* Fixed incorrect scripted spawns.
+
 </details>
 
 <details><summary>Undercover</summary>
-Reduced spawns.
+
+* Added MapAdd updates.
+
+* Reduced spawns.
+
+* Tweaked Dozer chopper spawn more tolerable: 
+	* 4-minute respawn delay.
+	* Bain now warns you about it.
+	* Randomized Dozer variants.
+
 </details>
 
 # Weapons
