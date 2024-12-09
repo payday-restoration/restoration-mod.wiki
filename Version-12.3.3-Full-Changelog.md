@@ -143,8 +143,8 @@ Added support for the following custom weapons:
 * DRAK LPFs will now spawn on Federales heists instead of DRAK Flamers.
 * DRAK Titandozers now use AA12s on Federales heists and have pushback.
 * Shield enemies can now melee strike the player.
- 	* Shields and Captain Winters have increased knockback and force the player to a crouched state.
- 	* Titanshields apply an additional slowing effect to the players (similar to Titan Tasers).
+ 	* All Shield variants and Captain Winters have increased knockback and force the player to a crouched state.
+ 	 	* Titan Shields apply an additional slowing effect to the players (similar to Titan Tasers).
 
 # Other Bug Fixes
 * Fixed a capitalization issue in GroupAI that may have caused issues.
