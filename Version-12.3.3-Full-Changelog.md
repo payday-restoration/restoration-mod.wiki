@@ -65,7 +65,7 @@
 # Weapons
 <details><summary>Melee weapons</summary>
 
-* 2-handed melee weapons with a charge time of 2 seconds or more and _without_ an existing special trait are swung 25% faster when at least 90% charged up. This applies to the following melee weapons:
+* 2-handed melee weapons with a charge time of 2 seconds or more and _without_ an existing special trait are swung 25% faster when at least 50% charged up. This applies to the following melee weapons:
 	* Ding-Dong Breaching Tool
 	* Alienware Alpha Mauler
 	* Baseball Bat
@@ -83,6 +83,8 @@
 	* Mining Pick (1 > 2)
 
 * Increased the range of the Mining Pick (1.8m > 2m)
+
+* Melee weapons with smaller swing arcs received a slight increase to their swing arc sizes
 </details>
 
 <details><summary>Ranged weapons</summary>
@@ -101,7 +103,7 @@
 	* Reduced accuracy (79 > 78)
 	* Increased recoil control (78 > 80)
 * Minimum damage range increase for the AK-12 (52m > 55m)
-	* Custom weapons chambered in 5.45x39 were also given a minimum damage range increase
+* Custom weapons chambered in 5.45x39 were also given a minimum damage range increase
 
 ### Attachments
 * Increased the handling and reload speed bonuses/penalties of smaller/larger magazine attachments
