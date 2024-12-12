@@ -21,3 +21,4 @@
 
 # Enemies
 * Marshal Shields now spawn in place of Titan Shields on Texas Heists
+* Skulldozers now have increased melee knockback
