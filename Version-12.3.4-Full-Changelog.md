@@ -9,5 +9,15 @@
 		* Upon reloading, ammo from the previous magazine is lost
 			* Animations are respected and reloads for weapons that preserve the ammunition of the previous reload (per-round reloads, retention reloads, etc.) are exempt from this mutator
 
+# Weapons
+<details><summary>Ranged weapons</summary>
+
+* Adjusted the reload timings of the following weapons to better reflect their animations:
+	* SVD
+	* WA2000
+* Increased the reload speed of the WA2000
+
+</details>
+
 # Enemies
 * Marshal Shields now spawn in place of Titan Shields on Texas Heists
