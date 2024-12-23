@@ -22,9 +22,6 @@
 
 * Tweaked the PEOC to be more tolerable.
 	* Added Snipers.
-	* Removed Ceiling Turrets.
-	* Adjusted cover.
-	* Adjusted spawn points.
 
 </details>
 
