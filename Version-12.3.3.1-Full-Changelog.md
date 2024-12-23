@@ -21,7 +21,6 @@
 <details><summary>White House</summary>
 
 * Tweaked the PEOC to be more tolerable.
-	* Added Snipers.
 
 </details>
 
