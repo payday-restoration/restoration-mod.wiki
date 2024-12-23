@@ -18,6 +18,7 @@
 
 # Weapons
 <details><summary>Ranged weapons</summary>
+
 * Semi-auto and burst firemodes should now reliably trigger the auto-reload when empty, similar to full-auto behaviors
 * Adjusted the reload timings of the following weapons to better reflect their animations:
 	* SVD
