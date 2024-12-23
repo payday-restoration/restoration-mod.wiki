@@ -16,6 +16,7 @@
 	* SVD
 	* WA2000
 * Increased the reload speed of the WA2000
+* Added an SPP Sniper kit to the ASVAL
 
 </details>
 
