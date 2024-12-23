@@ -16,6 +16,18 @@
 * Joy has a chance to use the PM9 over her MPX
 * Sokol has a chance to use a suppressed AK-12 with said AK-12 having a chance to be kitted out
 
+# Heists
+
+<details><summary>White House</summary>
+
+* Tweaked the PEOC to be more tolerable.
+	* Added Snipers.
+	* Removed Ceiling Turrets.
+	* Adjusted cover.
+	* Adjusted spawn points.
+
+</details>
+
 # Weapons
 <details><summary>Ranged weapons</summary>
 
