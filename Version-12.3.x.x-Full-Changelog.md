@@ -1,6 +1,7 @@
 # Localization
 * Updated localization files
 
+
 # Heists
 
 <details><summary>PLACEHOLDER</summary>
@@ -8,6 +9,7 @@
 * PLACEHOLDER
 
 </details>
+
 
 # Weapons
 <details><summary>Beardlib Custom Weapon Support</summary>
@@ -19,3 +21,65 @@ Added support for the following custom weapons:
 * Hylie's weapons:
 
 </details>
+
+<details><summary>Bug Fixes</summary>
+
+* Fixed being unable to switch between multiple sights if using the sprint toggle option while downed or using a bipod
+
+</details>
+
+
+# Player
+
+* You are now always capable of sprinting; when reaching low levels of stamina you will instead continue to sprint while "fatigued"
+	* Sprinting while fatigued will only have you sprint at 25% of your standard sprinting speed
+		* Relative to sprinting making you move 65%~ faster than walking, sprinting while fatigued will only have you move 20%~ faster
+	* Moving Target Aced's dodge gain from sprinting is halved when sprinting while fatigued
+
+<details><summary>Interactions with Solo Queue Pixy's "Advanced Movement Standalone" mod</summary>
+
+Did a whole slew of changes to AdvMov when used in tandem with ResMod:
+
+ * In relation to the sprint changes above, you cannot initiate slides, wall stunts or kicks while fatigued; you will retain an active slide or wallrun if you fall below the stamina threshold during one.
+
+<details><summary>Kick adjustments</summary>
+
+* Lowered base damage (180 > 120)
+* Increased base knockdown (200 > 240)
+* Sliding kicks that kill the target(s) you hit no longer bounce you back
+	* Non-sliding jump/wall kicks will always bounce you back
+
+</details>
+
+<details><summary>Slide adjustments</summary>
+
+* You can no longer slide on the near instant you start sprinting; you must be sprinting for at least a *little* bit before initiating a slide
+* Consecutive slides have a fixed cooldown of 800ms instead of having a 1 second cooldown that scaled down the greater the directional difference of your next slide
+* Pro-jobs no longer bar you from cancelling a slide early by standing (or sprinting as that also makes you stand up) and will now instead drain a chunk of stamina and apply a brief slowdown penalty; the new penalty is also not exclusive to Pro-Jobs and is present for standard heists too
+
+</details>
+
+<details><summary>Dash Adjustments (and a pretty major fix)</summary>
+
+* **Fixed dashing using the wrong keybind ID; you can actually dash now**
+* Fixed and normalized diagonal dashes granting more distance than fully straight/horizontal dashes
+* Attempted to fix dashing down inclines sending you flying off the ground
+	* While the likelihood is reduced, it can still happen
+	* This also introduces the issue of having the "double tap" dash option to provide little to no movement, it's highly advised you use the "keybind" option and assign a dedicated key to dash
+* Disabled the ability to dash forwards; forward diagonal dashes will be filtered to be a flat left or right dash, depending on direction
+	* Added a toggle to enable dashing backwards if holding a straight forward input
+* Disabled the melee aspect of dashing
+* Dashing will allow you to avoid direct weapon fire (any hitscan weapon used by enemies) and melee attacks for a short period of time; avoiding attacks this way will not trigger any dodge related skills
+	* A portion of your dodge grace period is added to your dash grace period, to a cap
+		* Dashing with a flashing dodge meter will raise dash grace period cap and all of your dodge grace period (+ a little more) is added to it
+	* A custom screen border effect will show and last for the duration of your dash grace periods: base opacity of the effect can be changed in Mod Options
+	* Performing consecutive dashes too quickly will eventually result in fatigued dashes that have reduced effectiveness
+		* The number of consecutive dashes you can perform before dash fatigue sets in scales with encumbrance
+			* Your last effective dash in a chain as well as the fatigued dashes following it will have different screen effect colors (fatigued dashes will also lack a sound cue)
+
+</details>
+
+</details>
+
+# Other Bug Fixes
+* Fixed the audio fadeout when being targeted by Snipers and Titan Dozers not applying to BeardLib music
