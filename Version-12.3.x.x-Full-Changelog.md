@@ -42,7 +42,7 @@ Did a whole slew of changes to AdvMov when used in tandem with ResMod:
 
  * In relation to the sprint changes above, you cannot initiate slides, wall stunts or kicks while fatigued; you will retain an active slide or wallrun if you fall below the stamina threshold during one.
 
-<details><summary>Kick adjustments</summary>
+<details><summary>Kick Adjustments</summary>
 
 * Lowered base damage (180 > 120)
 * Increased base knockdown (200 > 240)
@@ -51,7 +51,7 @@ Did a whole slew of changes to AdvMov when used in tandem with ResMod:
 
 </details>
 
-<details><summary>Slide adjustments</summary>
+<details><summary>Slide Adjustments</summary>
 
 * You can no longer slide on the near instant you start sprinting; you must be sprinting for at least a *little* bit before initiating a slide
 * Consecutive slides have a fixed cooldown of 800ms instead of having a 1 second cooldown that scaled down the greater the directional difference of your next slide
@@ -65,7 +65,6 @@ Did a whole slew of changes to AdvMov when used in tandem with ResMod:
 * Fixed and normalized diagonal dashes granting more distance than fully straight/horizontal dashes
 * Attempted to fix dashing down inclines sending you flying off the ground
 	* While the likelihood is reduced, it can still happen
-	* This also introduces the issue of having the "double tap" dash option to provide little to no movement, it's highly advised you use the "keybind" option and assign a dedicated key to dash
 * Disabled the ability to dash forwards; forward diagonal dashes will be filtered to be a flat left or right dash, depending on direction
 	* Added a toggle to enable dashing backwards if holding a straight forward input
 * Disabled the melee aspect of dashing
@@ -73,9 +72,17 @@ Did a whole slew of changes to AdvMov when used in tandem with ResMod:
 	* A portion of your dodge grace period is added to your dash grace period, to a cap
 		* Dashing with a flashing dodge meter will raise dash grace period cap and all of your dodge grace period (+ a little more) is added to it
 	* A custom screen border effect will show and last for the duration of your dash grace periods: base opacity of the effect can be changed in Mod Options
-	* Performing consecutive dashes too quickly will eventually result in fatigued dashes that have reduced effectiveness
+	* Performing consecutive dashes too quickly will eventually result in fatigued dashes that have reduced effectiveness and drain dodge
 		* The number of consecutive dashes you can perform before dash fatigue sets in scales with encumbrance
 			* Your last effective dash in a chain as well as the fatigued dashes following it will have different screen effect colors (fatigued dashes will also lack a sound cue)
+
+</details>
+
+<details><summary>Wall Stunt Adjustments</summary>
+
+* Starting a wall run will now make you stand up; if you cannot stand up, you will not start the wall run until you're able to stand up
+* Crouching no longer initiates a "slide" during your wall run and will instead cancel your wall run
+	* Its still possible to combo slides with wall stunds, just *after* you jump off walls
 
 </details>
 
