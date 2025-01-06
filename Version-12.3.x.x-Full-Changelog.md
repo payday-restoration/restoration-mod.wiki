@@ -41,7 +41,7 @@ Added support for the following custom weapons:
 
 Did a whole slew of changes to AdvMov when used in tandem with ResMod:
 
- * In relation to the sprint changes above, you cannot initiate slides, wall stunts or kicks while fatigued; you will retain an active slide or wallrun if you fall below the stamina threshold during one.
+ * In relation to the sprint changes above, you cannot initiate slides, wall stunts or kicks while fatigued; you will retain an active slide or wallrun if you fall below the stamina threshold (the red line on the stamina bar if you have it enabled) during one.
 
 <details><summary>Kick Adjustments</summary>
 
@@ -84,7 +84,7 @@ Did a whole slew of changes to AdvMov when used in tandem with ResMod:
 <details><summary>Wall Stunt Adjustments</summary>
 
 * Starting a wall run will now make you stand up; if you cannot stand up, you will not start the wall run until you're able to stand up
-* Crouching no longer initiates a "slide" during your wall run and will instead cancel your wall run
+* Crouching no longer initiates a "slide" during your wall run and will instead cancel your wall run; mainly done to circumvent some issues I haven't been able to fix
 	* Its still possible to combo slides with wall stunts, just *after* you jump off walls
 
 </details>
