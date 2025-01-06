@@ -16,6 +16,7 @@
 
 Added support for the following custom weapons:
 * RJC9000's weapons:
+	* MW2019 PKM
 	* Vanguard "PTRS-41"
 
 * Hylie's weapons:
@@ -44,8 +45,10 @@ Did a whole slew of changes to AdvMov when used in tandem with ResMod:
 
 <details><summary>Kick Adjustments</summary>
 
-* Lowered base damage (180 > 120)
-* Increased base knockdown (200 > 240)
+* Lowered base damage (180 > 60)
+* Lowered base knockdown (200 > 120)
+* Doing a wall kick gives a 2x mult, a slide kick also gives a 2x mult, doing both grants a 4x mult
+* Sprinting kicks (if enabled on AdvMov's end) have a 0.5x mult to damage and a 0x mult to knockdown
 * Sliding kicks that kill the target(s) you hit no longer bounce you back
 	* Non-sliding jump/wall kicks will always bounce you back
 
@@ -54,7 +57,7 @@ Did a whole slew of changes to AdvMov when used in tandem with ResMod:
 <details><summary>Slide Adjustments</summary>
 
 * You can no longer slide on the near instant you start sprinting; you must be sprinting for at least a *little* bit before initiating a slide
-* Consecutive slides have a fixed cooldown of 800ms instead of having a 1 second cooldown that scaled down the greater the directional difference of your next slide
+* Consecutive slides have a fixed cooldown of 800ms instead of having a 1 second cooldown that scaled down the greater the directional difference of your next slide vs your previous one
 * Pro-jobs no longer bar you from cancelling a slide early by standing (or sprinting as that also makes you stand up) and will now instead drain a chunk of stamina and apply a brief slowdown penalty; the new penalty is also not exclusive to Pro-Jobs and is present for standard heists too
 
 </details>
@@ -70,7 +73,7 @@ Did a whole slew of changes to AdvMov when used in tandem with ResMod:
 * Disabled the melee aspect of dashing
 * Dashing will allow you to avoid direct weapon fire (any hitscan weapon used by enemies) and melee attacks for a short period of time; avoiding attacks this way will not trigger any dodge related skills
 	* A portion of your dodge grace period is added to your dash grace period, to a cap
-		* Dashing with a flashing dodge meter will raise dash grace period cap and all of your dodge grace period (+ a little more) is added to it
+		* Dashing with a flashing dodge meter will raise dash grace period cap and all of your dodge grace period (+ an extra mult) is added to it
 	* A custom screen border effect will show and last for the duration of your dash grace periods: base opacity of the effect can be changed in Mod Options
 	* Performing consecutive dashes too quickly will eventually result in fatigued dashes that have reduced effectiveness and drain dodge
 		* The number of consecutive dashes you can perform before dash fatigue sets in scales with encumbrance
@@ -82,7 +85,7 @@ Did a whole slew of changes to AdvMov when used in tandem with ResMod:
 
 * Starting a wall run will now make you stand up; if you cannot stand up, you will not start the wall run until you're able to stand up
 * Crouching no longer initiates a "slide" during your wall run and will instead cancel your wall run
-	* Its still possible to combo slides with wall stunds, just *after* you jump off walls
+	* Its still possible to combo slides with wall stunts, just *after* you jump off walls
 
 </details>
 
