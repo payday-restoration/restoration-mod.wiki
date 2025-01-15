@@ -10,22 +10,25 @@
 
 </details>
 
+
 # Skills
+<details><summary>Bug Fixes</summary>
 
 <details><summary>Stockholm Syndrome</summary>
 
-* Fixed clients being able to call escort targets to revive them that would sometimes lead to a soft-lock
+* Fixed clients being able to soft-lock heists by calling escort targets to revive them
 
 </details>
 
-# Perks
+</details>
 
+
+# Perks
 <details><summary>Muscle</summary>
 
 * Changed panic chance to be based off of a skill value instead of a per-weapon basis; no changes gameplay-wise
 
 </details>
-
 <details><summary>Copycat</summary>
 
 * The panic chance given by mimicking Muscle has reduced effectiveness (5% > 1%)
@@ -67,7 +70,6 @@ The flip-up iron sights as seen on the XM25, MPX, CZ BREN and some other weapons
 (*) Marked weapons no longer bum the iron sight attachment off the Model 70; they replace it as an option. Apologies for any weapons lost due to the removal of the Model 70 iron sights from the marked weapons
 
 </details>
-
 <details><summary>Beardlib Custom Weapon Support</summary>
 
 Added support for the following custom weapons:
@@ -78,7 +80,6 @@ Added support for the following custom weapons:
 * Hylie's weapons:
 
 </details>
-
 <details><summary>Bug Fixes</summary>
 
 * Fixed being unable to switch between multiple sights if using the sprint toggle option while downed or using a bipod
@@ -109,7 +110,6 @@ Did a whole slew of changes to AdvMov when used in tandem with ResMod:
 	* Non-sliding jump/wall kicks will always bounce you back
 
 </details>
-
 <details><summary>Slide Adjustments</summary>
 
 * You can no longer slide on the near instant you start sprinting; you must be sprinting for at least a *little* bit before initiating a slide
@@ -117,7 +117,6 @@ Did a whole slew of changes to AdvMov when used in tandem with ResMod:
 * Pro-jobs no longer bar you from cancelling a slide early by standing (or sprinting as that also makes you stand up) and will now instead drain a chunk of stamina and apply a brief slowdown penalty; the new penalty is also not exclusive to Pro-Jobs and is present for standard heists too
 
 </details>
-
 <details><summary>Dash Adjustments (and a pretty major fix)</summary>
 
 * **Fixed dashing using the wrong keybind ID; you can actually dash now**
@@ -136,7 +135,6 @@ Did a whole slew of changes to AdvMov when used in tandem with ResMod:
 			* Your last effective dash in a chain as well as the fatigued dashes following it will have different screen effect colors (fatigued dashes will also lack a sound cue)
 
 </details>
-
 <details><summary>Wall Stunt Adjustments</summary>
 
 * Starting a wall run will now make you stand up; if you cannot stand up, you will not start the wall run until you're able to stand up
