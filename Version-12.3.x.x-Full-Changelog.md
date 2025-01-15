@@ -10,6 +10,14 @@
 
 </details>
 
+# Skills
+
+<details><summary>Stockholm Syndrome</summary>
+
+* Fixed clients being able to call escort targets to revive them that would sometimes lead to a soft-lock
+
+</details>
+
 # Perks
 
 <details><summary>Muscle</summary>
