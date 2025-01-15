@@ -10,8 +10,56 @@
 
 </details>
 
+# Perks
+
+<details><summary>Muscle</summary>
+
+* Changed panic chance to be based off of a skill value instead of a per-weapon basis; no changes gameplay-wise
+
+</details>
+
+<details><summary>Copycat</summary>
+
+* The panic chance given by mimicking Muscle has reduced effectiveness (5% > 1%)
+
+</details>
+
 
 # Weapons
+<details><summary>"New" Iron Sights Attachments</summary>
+
+Added the irons sights as seen on some weapons as separate attachments
+
+The iron sights as seen on the KSG and Vector are available to:
+* Striker
+* P90
+* AUG
+* SKO-12
+* Saiga
+All of these weapons can also use the KSG's Magpul BUIS that came with the release of the Gage Shotgun DLC
+
+The fixed iron sights as seen on the Airbow are available to:
+* R700(*)
+
+The flip-up iron sights as seen on the CAR-4 are available to:
+* TTI AR-10
+	* Also allowed it to use the SAINT Victor's iron sights
+
+The flip-up iron sights as seen on the XM25, MPX, CZ BREN and some other weapons are available to:
+* FAMAS(*)
+* MSR(*)
+	* Also allowed it to use the SAINT Victor's Irons
+* R93(*)
+* M95(*)
+* DT SRS(*)
+* R700(*)
+* VHS
+* P90
+
+(*) Marked weapons no longer bum the iron sight attachment off the Model 70; they replace it as an option. Apologies for any weapons lost due to the removal of the Model 70 iron sights from the marked weapons
+
+</details>
+
 <details><summary>Beardlib Custom Weapon Support</summary>
 
 Added support for the following custom weapons:
