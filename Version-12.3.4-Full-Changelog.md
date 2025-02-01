@@ -48,6 +48,40 @@
 
 </details>
 
+<details><summary>Burnout</summary>
+
+* Re-enabled the heist.
+
+* Fixed the unbaggable money.
+
+* Changed objective flow to encourage using the camera laptop (first objective tells the player to find the laptop. Objective is completed when player stands next to the laptop or picks up a server).
+
+* Added a waypoint for the whiteboard (appears 5 seconds after exiting the truck, disappears once all servers are secured).
+
+* Added a waypoint for the camera laptop (appears when player stands next to the laptop or 60 seconds pass without player finding the laptop, disappears when all 3 servers are secured).
+
+* Added a waypoint for the gas cans.
+
+* Added heavy delays on enemies spawning from the main gate and medium delays on enemies spawning from sides.
+
+* Added rear spawn locations with no delays.
+
+* Fixed the blackhawk sniper floating sometimes.
+
+* Fixed one spot where an enemy could rappel into an obstacle.
+
+* Fixed player collision on stairs (prevents getting stuck).
+
+* Changed the briefing text to clear up the plan.
+
+* Fixed that one civ just standing there.
+
+* Captain Spring can now spawn.
+
+* Other minor changes.
+
+</details>
+
 <details><summary>Undercover</summary>
 
 * Changed default player outfit.
