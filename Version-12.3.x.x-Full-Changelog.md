@@ -11,8 +11,33 @@
 </details>
 
 
+# Crew AI
+
+* Crew AI equipped with LMG/MMGs will more frequently lay down fire
+
 # Skills
-<details><summary>Bug Fixes</summary>
+
+<details><summary>Increased critical damage back to 100%; adjusted some crit chance skills to compensate for having more impactful crits (expand for more details)</summary>
+
+<details><summary>Unseen Strike</summary>
+
+* Lowered Crit chance (15% > 10%)
+	* Lowered as to avoid granting too many crits given how passive this skill is
+* Raised Basic effect duration (0.01s > 0.2s)
+	* So you're not completely screwed out of the skill when getting shot milliseconds before you attack
+* Lowered Aced effect duration (4s > 3s)
+</details>
+
+<details><summary>Low Blow</summary>
+
+* Lowered the crit chance on attacks from behind (50% > 35%)
+	* Lowered as to avoid granting too many crits given how passive this part of the skill is, even as a T4 Ace skill
+		* IMO this is what got crit damage nerfed to 50% in the first place* since this nearly guaranteed crits when used in tandem with Unseen Strike
+			* *That and crits no longer being nearly exclusive to dodge builds
+
+</details>
+
+</details>
 
 <details><summary>Stockholm Syndrome</summary>
 
@@ -20,7 +45,6 @@
 
 </details>
 
-</details>
 
 
 # Perks
@@ -29,14 +53,31 @@
 * Changed panic chance to be based off of a skill value instead of a per-weapon basis; no changes gameplay-wise
 
 </details>
+
+<details><summary>Sociopath</summary>
+
+* Added a 20% stamina regen that's triggered alongside the HP regen on melee kill
+
+</details>
 <details><summary>Copycat</summary>
 
 * The panic chance given by mimicking Muscle has reduced effectiveness (5% > 1%)
 
 </details>
 
-
 # Weapons
+
+* Stowing a low mobility weapon to switch to a high mobility weapon will be faster and vice-versa
+	* i.e. with a low mobility primary and a high mobility secondary:
+
+		* BEFORE: switching off your primary has you stow your primary slowly and pull our your secondary quickly; switching off your secondary has you stow your secondary quickly and pull our your primary slowly
+
+		* AFTER: switching off your primary has you stow your primary quickly and pull our your secondary quickly; switching off your secondary has you stow your secondary slowly and pull our your primary slowly
+
+* Added 2 internal mods
+	* Burst kit for the Glock 17 (something something Rush B)
+	* Hyperburst kit for the AK12 (we have AN94 at home)
+
 <details><summary>"New" Iron Sights Attachments</summary>
 
 Added the irons sights as seen on some weapons as separate attachments
@@ -76,13 +117,13 @@ Added support for the following custom weapons:
 * RJC9000's weapons:
 	* MW2019 PKM
 	* Vanguard "PTRS-41"
-
-* Hylie's weapons:
+	* BO6 Goblin Mk2/RMC No.2
 
 </details>
 <details><summary>Bug Fixes</summary>
 
 * Fixed being unable to switch between multiple sights if using the sprint toggle option while downed or using a bipod
+* Fixed another occurrence where loss-of-input could occur with weapons that have a firing delay
 
 </details>
 
@@ -136,6 +177,10 @@ Did a whole slew of changes to AdvMov when used in tandem with ResMod:
 
 </details>
 <details><summary>Wall Stunt Adjustments</summary>
+
+* Wall stunts now reset your fall origin for the purpose of fall damage calcs
+	* Doing wall jumps to go to a lower level will no longer hurt you upon landing on the ground
+	* Doing wall jumps to a high position without landing and then falling from there will now hurt you like any other fall
 
 * Starting a wall run will now make you stand up; if you cannot stand up, you will not start the wall run until you're able to stand up
 * Crouching no longer initiates a "slide" during your wall run and will instead cancel your wall run; mainly done to circumvent some issues I haven't been able to fix
