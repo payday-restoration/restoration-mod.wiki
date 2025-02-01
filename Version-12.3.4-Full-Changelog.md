@@ -222,6 +222,9 @@ Did a whole slew of changes to AdvMov when used in tandem with ResMod:
 
 </details>
 
+# Enemies and Difficulty
+* Reduced Titan Sniper spawn caps and slightly reduced their rates on Deathwish and Death Sentence Difficulties.
+
 # Holiday Effects
 * Snowman Dozers now replace Skulldozers during January (if Holiday Effects are enabled).
 
