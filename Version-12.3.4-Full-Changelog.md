@@ -152,6 +152,7 @@ Added support for the following custom weapons:
 </details>
 <details><summary>Bug Fixes</summary>
 
+* Fixed "chainsaw" type melee weapons not counting as melee for the purpose of skill/perk activation conditions
 * Fixed shooting with a deployed bipod blocking several inputs
 * Fixed being unable to switch between multiple sights if using the sprint toggle option while downed or using a bipod
 * Fixed another occurrence where loss-of-input could occur with weapons that have a firing delay
