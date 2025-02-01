@@ -30,6 +30,12 @@
 
 </details>
 
+<details><summary>Henry's Rock</summary>
+
+* Moved hackboxes back to their original positions.
+
+</details>
+
 <details><summary>Undercover</summary>
 
 * Changed default player outfit.
@@ -266,6 +272,7 @@ Did a whole slew of changes to AdvMov when used in tandem with ResMod:
 
 # Mutators
 * Amplified Response can now reduce spawns by half.
+* Fixed a crash with Double Trouble. 
 
 # Holiday Effects
 * Snowman Dozers now replace Skulldozers during January (if Holiday Effects are enabled).
