@@ -4,9 +4,9 @@
 
 # Heists
 
-<details><summary>PLACEHOLDER</summary>
+<details><summary>Brooklyn Bank</summary>
 
-* PLACEHOLDER
+* Removed Winters from Brooklyn Bank
 
 </details>
 
