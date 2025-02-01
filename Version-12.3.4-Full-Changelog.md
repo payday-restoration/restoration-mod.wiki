@@ -133,6 +133,15 @@ Added support for the following custom weapons:
 	* MW2019 PKM
 	* Vanguard "PTRS-41"
 	* BO6 Goblin Mk2/RMC No.2
+	* L119A2
+		* The weapon had built-in support and only a few fixes were applied like reload timers, sight alignment and default attachments appearing in menus and/or having stats
+	* L403A1
+
+* Hylie's weapons:
+	* MW2023 Haymaker/Origin-12
+
+* Tangerine Paint's weapons:
+	* CZ Accushadow II (but actually and not the weird "Czech 92" we got that's built on the Auto CZ-75 concept)
 
 </details>
 <details><summary>Bug Fixes</summary>
