@@ -8,6 +8,8 @@
 
 * Removed Winters from Brooklyn Bank
 
+* Brooklyn Bank's endless assault now triggers regardless of being in Pro Job or not.
+
 </details>
 
 
@@ -192,3 +194,4 @@ Did a whole slew of changes to AdvMov when used in tandem with ResMod:
 
 # Other Bug Fixes
 * Fixed the audio fadeout when being targeted by Snipers and Titan Dozers not applying to BeardLib music
+* Fixed Headless Titandozers not replacing Winters' Titandozers on October while having Holiday Effects on or via mutator.
