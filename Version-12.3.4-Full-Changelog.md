@@ -226,5 +226,6 @@ Did a whole slew of changes to AdvMov when used in tandem with ResMod:
 * Snowman Dozers now replace Skulldozers during January (if Holiday Effects are enabled).
 
 # Other Bug Fixes
-* Fixed the audio fadeout when being targeted by Snipers and Titan Dozers not applying to BeardLib music
+* Fixed the audio fadeout when being targeted by Snipers and Titan Dozers not applying to BeardLib music.
+* Fixed a crash relating to OMNIA support squads on relevant heists (Wetworks, Burnout.)
 * Potential fix for edge case of the ASU crashing the game when buffing a unit that can be blown up (Flamer etc.)
