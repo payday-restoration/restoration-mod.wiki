@@ -34,6 +34,22 @@
 
 * Changed default player outfit.
 
+* Reduced Sniper spawns, now scales with difficulty.
+
+* Vents now only spawn cloakers.
+
+* Fixed issues with the limo staying open.
+
+* Fixed Taxman repeating his chair line.
+
+* Added a failsafe for Taxman getting stuck in the intro. 
+
+* Fixed cops being hostile to the undercover agents.
+
+* Fixed Bob (the civilian) not fleeing correctly.
+
+* FBI agents in the intro will now properly participate in assaults.
+
 </details>
 
 <details><summary>Hotline Miami</summary>
