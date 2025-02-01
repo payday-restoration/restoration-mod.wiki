@@ -36,6 +36,18 @@
 
 </details>
 
+<details><summary>Wetworks</summary>
+
+* Fixed collision on the 4 metal stairs so players won't get stuck on them.
+
+* The C4 trap objective will only start when a player is in the area around the door.
+
+* Bots will now follow the player into the basement.
+
+* Bots will no longer kick open an already opened gate.
+
+</details>
+
 <details><summary>Undercover</summary>
 
 * Changed default player outfit.
