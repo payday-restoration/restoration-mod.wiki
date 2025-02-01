@@ -315,6 +315,8 @@ Did a whole slew of changes to AdvMov when used in tandem with ResMod:
 # Enemies and Difficulty
 * Reduced Titan Sniper spawn caps and slightly reduced their rates on Deathwish and Death Sentence Difficulties.
 * Slightly increased the damage of the Deagles used by Marshal shields so they're at least somewhat competitive compared to their regular variants.
+* Slightly lowered Titan Sniper HP. 
+* Captain Winters can now spawn with LMG wielding Titandozers on DS Pro Job. 
 
 # Mutators
 * Amplified Response can now reduce spawns by half.
