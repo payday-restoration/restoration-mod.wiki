@@ -243,7 +243,7 @@ Did a whole slew of changes to AdvMov when used in tandem with ResMod:
 * Slightly increased the damage of the Deagles used by Marshal shields so they're at least somewhat competitive compared to their regular variants.
 
 # Mutators
-* Amplified Response can now reduce spawns by half. Not responsible for any empty assault waves.
+* Amplified Response can now reduce spawns by half.
 
 # Holiday Effects
 * Snowman Dozers now replace Skulldozers during January (if Holiday Effects are enabled).
