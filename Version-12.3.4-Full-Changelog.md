@@ -24,6 +24,18 @@
 
 </details>
 
+<details><summary>Firestarter</summary>
+
+* Changed default player outfit.
+
+</details>
+
+<details><summary>Undercover</summary>
+
+* Changed default player outfit.
+
+</details>
+
 # Crew AI
 
 * Crew AI equipped with LMG/MMGs will more frequently lay down fire
