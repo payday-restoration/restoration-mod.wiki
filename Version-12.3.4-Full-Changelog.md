@@ -227,5 +227,4 @@ Did a whole slew of changes to AdvMov when used in tandem with ResMod:
 
 # Other Bug Fixes
 * Fixed the audio fadeout when being targeted by Snipers and Titan Dozers not applying to BeardLib music
-* Fixed Headless Titandozers not replacing Winters' Titandozers in October while having Holiday Effects on or via mutator.
 * Potential fix for edge case of the ASU crashing the game when buffing a unit that can be blown up (Flamer etc.)
