@@ -240,6 +240,10 @@ Did a whole slew of changes to AdvMov when used in tandem with ResMod:
 
 # Enemies and Difficulty
 * Reduced Titan Sniper spawn caps and slightly reduced their rates on Deathwish and Death Sentence Difficulties.
+* Slightly increased the damage of the Deagles used by Marshal shields so they're at least somewhat competitive compared to their regular variants.
+
+# Mutators
+* Amplified Response can now reduce spawns by half. Not responsible for any empty assault waves.
 
 # Holiday Effects
 * Snowman Dozers now replace Skulldozers during January (if Holiday Effects are enabled).
