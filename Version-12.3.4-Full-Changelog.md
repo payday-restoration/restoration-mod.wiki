@@ -48,6 +48,12 @@
 
 </details>
 
+<details><summary>Iron Man</summary>
+
+* The Basic skill is now required to be able to parry Shields; Titan Shields and Cpt. Winters cannot be parried
+
+</details>
+
 <details><summary>Stockholm Syndrome</summary>
 
 * Fixed clients being able to soft-lock heists by calling escort targets to revive them
