@@ -37,12 +37,6 @@
 * Lowered Aced effect duration (4s > 3s)
 </details>
 
-<details><summary>Rifleman </summary>
-
-* Reduced the range and accuracy bonus (15-30% > 10-20%)
-
-</details>
-
 <details><summary>Low Blow</summary>
 
 * Lowered the crit chance on attacks from behind (50% > 35%)
@@ -51,6 +45,12 @@
 			* *That and crits no longer being nearly exclusive to dodge builds
 
 </details>
+
+</details>
+
+<details><summary>Rifleman </summary>
+
+* Reduced the range and accuracy bonus (15-30% > 10-20%)
 
 </details>
 
