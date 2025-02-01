@@ -18,7 +18,11 @@
 
 </details>
 
+<details><summary>Election Day</summary>
 
+* Tweaked scripted spawns.
+
+</details>
 
 # Crew AI
 
