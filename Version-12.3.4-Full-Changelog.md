@@ -12,6 +12,13 @@
 
 </details>
 
+<details><summary>Ukrainian Prisoner</summary>
+
+* Fixed a potential crash when moving to the second half of the map.
+
+</details>
+
+
 
 # Crew AI
 
