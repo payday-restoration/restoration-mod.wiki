@@ -36,6 +36,12 @@
 
 </details>
 
+<details><summary>Hotline Miami</summary>
+
+* Yellow Gates can now be opened with shaped charges.
+
+</details>
+
 # Crew AI
 
 * Crew AI equipped with LMG/MMGs will more frequently lay down fire
