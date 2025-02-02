@@ -333,3 +333,4 @@ Did a whole slew of changes to AdvMov when used in tandem with ResMod:
 * Fixed Black Dozers not being counted on heist-end statistics. 
 * Fixed not being able to buy masks with continental coins.
 * Fixed Chainsaw weapons not properly counting for relevant melee skills/perks. 
+* Fixed Sensor Trip Mines not correctly syncing marks to other players during stealth.
