@@ -112,7 +112,8 @@
 
 # Crew AI
 
-* Crew AI equipped with LMG/MMGs will more frequently lay down fire
+* Crew AI equipped with LMG/MMGs will more frequently lay down fire over all ranges
+* Crew AI equipped with SMGs will more frequently lay down fire in close range
 
 # Skills
 
