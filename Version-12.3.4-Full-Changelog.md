@@ -318,6 +318,9 @@ Did a whole slew of changes to AdvMov when used in tandem with ResMod:
 * Slightly increased the damage of the Deagles used by Marshal shields so they're at least somewhat competitive compared to their regular variants.
 * Slightly lowered Titan Sniper HP. 
 * Captain Winters can now spawn with LMG wielding Titandozers on DS Pro Job. 
+* Increased the melee damage and push force of Captain Spring and the Horseless Headless Titandozer From Hell.
+* Increased the melee damage and push force of Skulldozers.
+* Increased the melee damage and push force of Titandozers.
 
 # Mutators
 * Amplified Response can now reduce spawns by half.
@@ -334,3 +337,4 @@ Did a whole slew of changes to AdvMov when used in tandem with ResMod:
 * Fixed not being able to buy masks with continental coins.
 * Fixed Chainsaw weapons not properly counting for relevant melee skills/perks. 
 * Fixed Sensor Trip Mines not correctly syncing marks to other players during stealth.
+* Fixed the player being able to parry Spring/Headless Titandozer from Hell's melee attacks. 
