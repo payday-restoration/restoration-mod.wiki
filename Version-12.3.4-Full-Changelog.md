@@ -338,3 +338,4 @@ Did a whole slew of changes to AdvMov when used in tandem with ResMod:
 * Fixed Chainsaw weapons not properly counting for relevant melee skills/perks. 
 * Fixed Sensor Trip Mines not correctly syncing marks to other players during stealth.
 * Fixed the player being able to parry Spring/Headless Titandozer from Hell's melee attacks. 
+* Fixed Titan/Bravo Burn Death voicelines. 
