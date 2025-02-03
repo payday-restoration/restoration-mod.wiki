@@ -190,6 +190,11 @@
 	* Burst kit for the Glock 17 (something something Rush B)
 	* Hyperburst kit for the AK12 (we have AN94 at home)
 
+* Altered Vanilla Mod Pack's "Canted Aim" secondary sight to work as a point-shooting mode; while active:
+	* ADS speeds are 25% faster
+	* ADS movement speed reduction is reduced by 50%
+	* ADS accuracy gets a large reduction (for reference, base ADS spread is 0.08 - point shooting spread is approximately 1.05)
+
 <details><summary>"New" Iron Sights Attachments</summary>
 
 Added the irons sights as seen on some weapons as separate attachments
