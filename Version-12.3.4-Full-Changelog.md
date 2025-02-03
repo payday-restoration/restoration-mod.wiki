@@ -2,6 +2,11 @@
 * Updated localization files
 
 
+# HUD/UI options
+
+* Added a slider to adjust the intensity of the screen effect when hit with slowdown or knockback
+	* Option can be found in Options > Mod Options > Resmod Options > HUD/UI Options > More HUD Options
+
 # Heists
 
 <details><summary>Brooklyn Bank</summary>
