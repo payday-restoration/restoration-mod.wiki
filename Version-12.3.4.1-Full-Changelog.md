@@ -1,3 +1,6 @@
+# Localization
+* Updated localization files
+
 # Heists
 
 <details><summary>Election Day</summary>
