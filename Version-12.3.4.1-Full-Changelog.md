@@ -14,9 +14,6 @@
 * The Gate Doors can now be shaped charge-blasted or sawed open.
 
 </details>
-# Localization
-* Updated localization files
-
 
 # Skills
 
