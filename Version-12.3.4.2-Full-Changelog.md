@@ -13,6 +13,12 @@
 
 # Heists
 
+<details><summary>Election Day</summary>
+
+* Fixed a crash when loading into Day 2 (Warehouse).
+
+</details>
+
 <details><summary>Hoxton Breakout</summary>
 
 * Slightly increased the firing range of SWAT Turrets.
