@@ -35,3 +35,4 @@
 
 # Other Bug Fixes
 * Removed outdated instance edits for some heists that caused crashes. 
+* Fixed some interactions being difficult/impossible due to Resmod height changes for the player camera by slightly increasing default interaction range.
