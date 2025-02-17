@@ -9,6 +9,7 @@
 
 # HUD and UI
 * Enabled an option to allow you to set font size of briefings when using Alpha Loadouts.
+* Fixed Russian Font on Alpha UI when locale was set to Russian.
 
 # Heists
 
@@ -25,3 +26,5 @@
 * Backported sniper count reductions
 
 </details>
+
+# Other Bug Fixes
