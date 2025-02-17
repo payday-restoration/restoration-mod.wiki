@@ -28,3 +28,4 @@
 </details>
 
 # Other Bug Fixes
+* Removed outdated instance edits for some heists that caused crashes. 
