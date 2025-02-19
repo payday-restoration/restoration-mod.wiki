@@ -1,11 +1,13 @@
 # Localization
 * Updated localization files
 
-# Input
+# Gamepad Changes
 * Increased the speed and reliability of 'snap aiming' when ADSing with weapons while using a gamepad.
 * Look speeds when hip firing and in iron sights are now consistent to make using a gamepad feel better.
 * Aim assist is a bit more aggressive than vanilla to make controllers feel a bit easier to pick up and use.
 * Damage grace is now doubled when using a gamepad, since you'll be much slower to react overall.
+* Recoil is reduced by 25%
+* Base Ammo Pickup rates are increased by 15%; this is currently not reflected in menus
 
 # HUD and UI
 * Enabled an option to allow you to set font size of briefings when using Alpha Loadouts.
