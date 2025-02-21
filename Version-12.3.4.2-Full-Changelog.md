@@ -86,3 +86,4 @@ Added support for the following custom weapons:
 	* Ammo pickup rates are cached in the weapon bases *before* crew AI is initialized meaning you would often never benefit from this bonus until doing something to reload the weapon bases of your guns after crew AI is initialized, like leaving custody or joining an online session with crew AI mid-heist.
 * Removed outdated instance edits for some heists that caused crashes. 
 * Fixed some interactions being difficult/impossible due to Resmod height changes for the player camera by slightly increasing default interaction range.
+* Fixed the Titandozer minions that spawn with Winters on DSPJ not correctly taking damage from bullet weapons.
