@@ -15,6 +15,12 @@
 
 # Heists
 
+<details><summary>Firestarter Day 2</summary>
+
+* Fixed some units clipping through the floor during stealth.
+
+</details>
+
 <details><summary>Election Day</summary>
 
 * Fixed a crash when loading into Day 2 (Warehouse).
@@ -62,7 +68,6 @@
 
 </details>
 
-
 # Weapons
 
 * Fixed rare instances of OVK's fire input buffering bleeding past Resmod's version, resulting in a doubled inputs when firing weapons set to semi-auto
@@ -90,9 +95,14 @@ Added support for the following custom weapons:
 
 </details>
 
+# Enemies and Difficulty
+* Reduced Winters' invulnerability after his shield breaks to 5 seconds (from 15).
+
+
 # Other Bug Fixes
 * Removed the made-default crew AI skill that boosts ammo pickup rates due to it mostly being non-functional
 	* Ammo pickup rates are cached in the weapon bases *before* crew AI is initialized meaning you would often never benefit from this bonus until doing something to reload the weapon bases of your guns after crew AI is initialized, like leaving custody or joining an online session with crew AI mid-heist.
 * Removed outdated instance edits for some heists that caused crashes. 
 * Fixed some interactions being difficult/impossible due to Resmod height changes for the player camera by slightly increasing default interaction range.
 * Fixed the Titandozer minions that spawn with Winters on DSPJ not correctly taking damage from bullet weapons.
+* Fixed LPF overheal effect being misaligned on Federales units. 
