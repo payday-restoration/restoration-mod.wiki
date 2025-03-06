@@ -97,6 +97,7 @@ Added support for the following custom weapons:
 
 # Enemies and Difficulty
 * Reduced Winters' invulnerability after his shield breaks to 5 seconds (from 15).
+* Added an OMNIA Dozer variant for use with the Medic Dozer mutator/modifier (Thanks IareAwesome17!)
 * Tweaked some enemy names when using Kill Feed mod to be less wordy.
 
 # Other Bug Fixes
