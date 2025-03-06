@@ -100,10 +100,9 @@ Added support for the following custom weapons:
 * ECMs are no longer disabled by Captain Autumn.
 
 # Enemies and Difficulty
-* Captains will now have their health scale based on number of players.
+* Captains/Other Bosses will now have their health scale based on number of players.
 * Titan ASUs no longer receive increased damage with difficulty like actual HRTs. This was deemed unnecessary given their support role (and dinky little mp9).
 * Titan Gunners/Shotgunners now take an additional 25% damage from electric damage.
-* Gangster bosses now have scaling HP per player, similar to captains.
 * Rocket launchers now deal 500% extra damage to non-Titan bulldozers.
 * Titan Bulldozers now receive 500% extra damage from electric damage.
 * Titan Cloakers and Captain Autumn can now be lit on fire, but won't 'panic'. This is to enable 'marking' them with fire weapons.
