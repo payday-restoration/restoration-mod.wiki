@@ -97,7 +97,7 @@ Added support for the following custom weapons:
 
 # Enemies and Difficulty
 * Reduced Winters' invulnerability after his shield breaks to 5 seconds (from 15).
-
+* Tweaked some enemy names when using Kill Feed mod to be less wordy.
 
 # Other Bug Fixes
 * Removed the made-default crew AI skill that boosts ammo pickup rates due to it mostly being non-functional
