@@ -95,7 +95,20 @@ Added support for the following custom weapons:
 
 </details>
 
+# Equipment
+* ECM feedback now disables Titan Cloaker and Autumn's cloaking.
+* ECMs are no longer disabled by Captain Autumn.
+
 # Enemies and Difficulty
+* Titan ASUs no longer receive increased damage with difficulty like actual HRTs. This was deemed unnecessary given their support role (and dinky little mp9).
+* Titan Gunners/Shotgunners now take an additional 25% damage from electric damage.
+* Gangster bosses now have scaling HP per player, similar to captains.
+* Rocket launchers now deal 500% extra damage to non-Titan bulldozers.
+* Titan Bulldozers now receive 500% extra damage from electric damage.
+* Titan Cloakers and Captain Autumn can now be lit on fire, but won't 'panic'. This is to enable 'marking' them with fire weapons.
+* Titan Cloakers now take 300% more damage from electric attacks.
+* Autumn decloaking with shooting will now scale with difficulty.
+* Autumn and Titancloakers are now guaranteed to uncloak when melee striking.
 * Reduced Winters' invulnerability after his shield breaks to 5 seconds (from 15).
 * Added an OMNIA Dozer variant for use with the Medic Dozer mutator/modifier (Thanks IareAwesome17!)
 * Tweaked some enemy names when using Kill Feed mod to be less wordy.
@@ -107,3 +120,4 @@ Added support for the following custom weapons:
 * Fixed some interactions being difficult/impossible due to Resmod height changes for the player camera by slightly increasing default interaction range.
 * Fixed the Titandozer minions that spawn with Winters on DSPJ not correctly taking damage from bullet weapons.
 * Fixed LPF overheal effect being misaligned on Federales units. 
+* Fixed ASU buff values being incorrect on DW.
