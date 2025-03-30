@@ -43,6 +43,18 @@
 
 # Skills
 
+<details><summary>Crit Chance Skills</summary>
+
+* Altered the descriptions to mention that indirect damage cannot crit
+
+</details>
+
+<details><summary>Cleaner</summary>
+
+* Changed the "Kills from behind/headshot kills grant dodge" to apply to direct fire damage (i.e. Dragons Breath shotties and flamethrowers)
+
+</details>
+
 <details><summary>Ammo Efficiency</summary>
 
 * Ammo refund amount is now your half weapon's average ammo pickup (i.e. half of the weapon's listed "ammo pickup" stat), to a minimum of 1 round
@@ -89,6 +101,9 @@ Added support for the following custom weapons:
 * Weapons from carl ruins everything:
 	* FAL L1A1
 
+* Weapons from \>:3:
+	* Mars Automatic (was missing stats for attachments)
+
 * Other weapons:
 	* Akimbo Mosconi
 	* Akimbo Claire 12G
@@ -121,3 +136,4 @@ Added support for the following custom weapons:
 * Fixed the Titandozer minions that spawn with Winters on DSPJ not correctly taking damage from bullet weapons.
 * Fixed LPF overheal effect being misaligned on Federales units. 
 * Fixed ASU buff values being incorrect on DW.
+* Fixed landing multiple hits with a single shot from a multishot capable weapon not allowing you to exceed 100% accuracy
