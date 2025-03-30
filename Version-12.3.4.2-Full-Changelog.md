@@ -45,7 +45,7 @@
 
 <details><summary>Crit Chance Skills</summary>
 
-* Altered the descriptions to mention that indirect damage cannot crit
+* Altered the descriptions to mention that indirect damage (i.e. AoE and DoT damage) cannot crit
 
 </details>
 
