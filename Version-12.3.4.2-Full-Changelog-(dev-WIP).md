@@ -101,6 +101,9 @@ Added support for the following custom weapons:
 * Weapons from carl ruins everything:
 	* FAL L1A1
 
+* Weapons from RJC9000:
+	* Nerf N-Strike Stampede ECS
+
 * Weapons from \>:3:
 	* Mars Automatic (was missing stats for attachments)
 
@@ -136,4 +139,4 @@ Added support for the following custom weapons:
 * Fixed the Titandozer minions that spawn with Winters on DSPJ not correctly taking damage from bullet weapons.
 * Fixed LPF overheal effect being misaligned on Federales units. 
 * Fixed ASU buff values being incorrect on DW.
-* Fixed landing multiple hits with a single shot from a multishot capable weapon not allowing you to exceed 100% accuracy
+* Fixed landing multiple hits with a single shot from a multishot capable weapon (i.e a non-slug shotgun) not allowing you to exceed 100% accuracy
