@@ -84,6 +84,10 @@
 
 * Fixed rare instances of OVK's fire input buffering bleeding past Resmod's version, resulting in a doubled inputs when firing weapons set to semi-auto
 
+* Fixed issues with the desync of moving parts during empty reloads
+
+* Fixed timing of the M16's empty reload
+
 * Slight reduction of the slowdown duration after you stop shooting LMGs
 
 <details><summary>Beardlib Custom Weapon Support</summary>
@@ -97,6 +101,8 @@ Added support for the following custom weapons:
 	* Helldivers 2 BR-14 Adjudicator
 		* All HD2 weapons (including the AR-23 and LAS-16) have low ammo pickup (none for the LAS-16) and most attachments not specific to them are not available to use
 	* Payday 3 Bullkick 500
+	* MW2023 Riveter/Omni .410
+	* MW2023 SOA Subverter/ARX-200
 
 * Weapons from carl ruins everything:
 	* FAL L1A1
