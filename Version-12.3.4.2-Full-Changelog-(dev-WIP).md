@@ -86,6 +86,8 @@
 
 * Fixed issues with the desync of moving parts during empty reloads
 
+* Fixed issues of "battery/recharge" weapons not regenerating ammo
+
 * Fixed timing of the M16's empty reload
 
 * Slight reduction of the slowdown duration after you stop shooting LMGs
