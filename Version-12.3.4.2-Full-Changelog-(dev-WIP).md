@@ -104,7 +104,8 @@ Added support for the following custom weapons:
 		* All HD2 weapons (including the AR-23 and LAS-16) have low ammo pickup (none for the LAS-16) and most attachments not specific to them are not available to use
 	* Payday 3 Bullkick 500
 	* MW2023 Riveter/Omni .410
-	* MW2023 SOA Subverter/ARX-200
+	* MW2023 SOA Subverter/ARX-200410
+	* BO6 Tanto .22/Grendel R31
 
 * Weapons from carl ruins everything:
 	* FAL L1A1
