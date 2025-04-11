@@ -113,6 +113,7 @@ Added support for the following custom weapons:
 	* MW2023 Riveter/Omni .410
 	* MW2023 SOA Subverter/ARX-200410
 	* BO6 Tanto .22/Grendel R31
+	* BO6 (CETME) Model L
 
 * Weapons from carl ruins everything:
 	* FAL L1A1
