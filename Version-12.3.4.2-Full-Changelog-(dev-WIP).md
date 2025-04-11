@@ -46,12 +46,19 @@
 <details><summary>Crit Chance Skills</summary>
 
 * Altered the descriptions to mention that indirect damage (i.e. AoE and DoT damage) cannot crit
+	* This was always the case, even in vanilla, there was just no mention of this anywhere in-game
 
 </details>
 
 <details><summary>Cleaner</summary>
 
 * Changed the "Kills from behind/headshot kills grant dodge" to apply to direct fire damage (i.e. Dragons Breath shotties and flamethrowers)
+
+</details>
+
+<details><summary>The Professional</summary>
+
+* Changed the Aced version's extra ammo drop on special/elite enemy kill require you kill with a heasdshot
 
 </details>
 
