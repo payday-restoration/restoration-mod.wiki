@@ -47,6 +47,12 @@
 
 </details>
 
+<details><summary>White House</summary>
+
+* Fixed bots sometimes getting stuck when returning from custody in some areas.
+
+</details>
+
 <details><summary>Crude Awakening</summary>
 
 * Reworked pipe puzzle area spawns to be less oppressive.
