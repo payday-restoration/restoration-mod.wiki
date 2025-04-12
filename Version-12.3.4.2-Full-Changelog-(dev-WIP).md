@@ -133,6 +133,7 @@ Added support for the following custom weapons:
 # Equipment
 * ECM feedback now disables Titan Cloaker and Autumn's cloaking.
 * ECMs are no longer disabled by Captain Autumn.
+* Lower bag pickup cooldown and make it consistent (From SH).
 
 # Enemies and Difficulty
 * Captains/Other Bosses will now have their health scale based on number of players.
@@ -147,6 +148,11 @@ Added support for the following custom weapons:
 * Reduced Winters' invulnerability after his shield breaks to 5 seconds (from 15).
 * Added an OMNIA Dozer variant for use with the Medic Dozer mutator/modifier (Thanks IareAwesome17!)
 * Tweaked some enemy names when using Kill Feed mod to be less wordy.
+* PONRs will now count players in the 'escape zone' as escaping when the timer reaches 0, and players outside will count as being in custody rather than the entire heist failing if everyone is not present.
+* Improve Shield attack logic update interval.
+
+## Solo
+* Added an option to disable boons/bonuses players receive when playing in solo (Crime.net offline).
 
 # Other Bug Fixes
 * Removed the made-default crew AI skill that boosts ammo pickup rates due to it mostly being non-functional
@@ -159,3 +165,5 @@ Added support for the following custom weapons:
 * Fixed ASU buff values being incorrect on DW.
 * Fixed landing multiple hits with a single shot from a multishot capable weapon (i.e a non-slug shotgun) not allowing you to exceed 100% accuracy
 * Fixed a few achievements not being obtainable.
+* Fix a vanilla issue in team AI animation stances (from SH)
+* 
