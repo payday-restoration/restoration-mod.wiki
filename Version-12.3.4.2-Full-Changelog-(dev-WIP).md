@@ -158,3 +158,4 @@ Added support for the following custom weapons:
 * Fixed LPF overheal effect being misaligned on Federales units. 
 * Fixed ASU buff values being incorrect on DW.
 * Fixed landing multiple hits with a single shot from a multishot capable weapon (i.e a non-slug shotgun) not allowing you to exceed 100% accuracy
+* Fixed a few achievements not being obtainable.
