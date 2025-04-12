@@ -150,6 +150,8 @@ Added support for the following custom weapons:
 * Tweaked some enemy names when using Kill Feed mod to be less wordy.
 * PONRs will now count players in the 'escape zone' as escaping when the timer reaches 0, and players outside will count as being in custody rather than the entire heist failing if everyone is not present.
 * Improve Shield attack logic update interval.
+* Winters will now drop a gas grenade when his shield breaks.
+* Spring is now slightly weak to electrical damage.
 
 ## Solo
 * Added an option to disable boons/bonuses players receive when playing in solo (Crime.net offline).
