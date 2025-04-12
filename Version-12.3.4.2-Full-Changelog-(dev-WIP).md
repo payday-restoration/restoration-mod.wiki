@@ -62,6 +62,14 @@
 
 </details>
 
+# Holdout
+
+<details><summary>Heat Street</summary>
+
+* Fixed the wave completion achievements not working correctly.
+
+</details>
+
 # Skills
 
 <details><summary>Crit Chance Skills</summary>
