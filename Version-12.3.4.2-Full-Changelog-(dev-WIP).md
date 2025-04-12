@@ -27,6 +27,12 @@
 
 </details>
 
+<details><summary>Hotline Miami Day 2</summary>
+
+* Gates present leading up to the Commissar can now be opened by alternative means, such as shaped charges and the Saw.
+
+</details>
+
 <details><summary>Hoxton Breakout</summary>
 
 * Slightly increased the firing range of SWAT Turrets.
@@ -38,6 +44,15 @@
 * Reverted to the old edit
 * Backported lighting from secret_stash (MapAdds Version)
 * Backported sniper count reductions
+
+</details>
+
+<details><summary>Crude Awakening</summary>
+
+* Reworked pipe puzzle area spawns to be less oppressive.
+* Enemies are no longer allowed on pipe puzzle area catwalk.
+* Replaced escape sequence scripted dozers with titan swats.
+* Replaced sea-level enemies with security guards to prevent titan sniper spam there.
 
 </details>
 
