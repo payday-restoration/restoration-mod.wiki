@@ -199,3 +199,4 @@ Added support for the following custom weapons:
 * Fix a vanilla issue in team AI animation stances (from SH)
 * Fixed Muscle Panic not working with suppressed weapons.
 * Fix floating point errors with bulletproof aced.
+* Fixed NPC Peacemaker using wrong firing sound.
