@@ -147,6 +147,8 @@
 
 * Fixed timing of the M16's empty reload
 
+* Found a fix towards auto-reloads not triggering on queued shots or for burstfire volleys that leave the mag empty while simultaneously not breaking the interaction with Ammo Efficiency Aced
+
 * Slight reduction of the slowdown duration after you stop shooting LMGs
 
 <details><summary>Beardlib Custom Weapon Support</summary>
