@@ -119,9 +119,7 @@
 <details><summary>Mind Blown</summary>
 
 * Chained headshots can only occur once every 0.25 seconds (240 RPM limit, assuming you proc this skill ASAP)
-
 * Rifles set to burst can benefit from the Aced effect of headshots having no falloff
-
 * No falloff headshots can only occur once every 0.5 seconds (120 RPM limit, assuming you proc this skill ASAP)
 
 </details>
