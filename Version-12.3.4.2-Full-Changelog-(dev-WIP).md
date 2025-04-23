@@ -87,7 +87,7 @@
 
 <details><summary>The Professional</summary>
 
-* Changed the Aced version's extra ammo drop on special/elite enemy kill require you kill with a heasdshot
+* Changed the Aced version's extra ammo drop on special/elite enemy kill require you kill with a headshot
 
 </details>
 
@@ -113,6 +113,29 @@
 	* Fixed crashes tied to triggering the skill after leaving custody
 	* Removed the extended time window for the Aced version of the skill since that was only done to partially mitigate the loss of the original effect
 * Fixed being able to refund ammo to the point of exceeding the weapon's maximum total ammo.
+
+</details>
+
+<details><summary>Mind Blown</summary>
+
+* Chained headshots can only occur once every 0.25 seconds (240 RPM limit, assuming you proc this skill ASAP)
+
+* Rifles set to burst can benefit from the Aced effect of headshots having no falloff
+
+* No falloff headshots can only occur once every 0.5 seconds (120 RPM limit, assuming you proc this skill ASAP)
+
+</details>
+
+<details><summary>Equilibrium</summary>
+
+* Aced skill now also allows for Akimbo weapons to be drawn and holstered 50% faster
+
+</details>
+
+<details><summary>Gun Nut</summary>
+
+* Basic skill now also allows for Akimbo weapons to have 20% tighter hipfire accuracy
+* Aced skill now also allows for Akimbo weapons to deal 50% of their damage through armor
 
 </details>
 
