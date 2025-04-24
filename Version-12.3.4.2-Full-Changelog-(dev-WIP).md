@@ -118,9 +118,8 @@
 
 <details><summary>Mind Blown</summary>
 
-* Chained headshots can only occur once every 0.25 seconds (240 RPM limit, assuming you proc this skill ASAP)
+* Chained headshots can only occur once every 0.5 seconds (120 RPM limit, assuming you proc this skill ASAP)
 * Rifles set to burst can benefit from the Aced effect of headshots having no falloff
-* No falloff headshots can only occur once every 0.5 seconds (120 RPM limit, assuming you proc this skill ASAP)
 
 </details>
 
@@ -148,6 +147,8 @@
 * Fixed timing of the M16's empty reload
 
 * Found a fix towards auto-reloads not triggering on queued shots or for burstfire volleys that leave the mag empty while simultaneously not breaking the interaction with Ammo Efficiency Aced
+
+* Increased the shooting movement speed reduction for semi-auto snipers
 
 * Slight reduction of the slowdown duration after you stop shooting LMGs
 
