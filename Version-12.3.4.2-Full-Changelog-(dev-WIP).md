@@ -173,6 +173,7 @@ Added support for the following custom weapons:
 
 * Weapons from RJC9000:
 	* Nerf N-Strike Stampede ECS
+	* A lot of unreleased weapons :^)
 
 * Weapons from \>:3:
 	* Mars Automatic (was missing stats for attachments)
@@ -182,6 +183,10 @@ Added support for the following custom weapons:
 	* Akimbo Claire 12G
 
 </details>
+
+# Advanced Movement Adjustments
+* Slightly reduced slide distance, with a speed stat of 35 while on level ground, from around 9~ meters to 7~ meters
+	* Faster/slower speed stats will scale slide distance up/down, respectively
 
 # Equipment
 * ECM feedback now disables Titan Cloaker and Autumn's cloaking.
