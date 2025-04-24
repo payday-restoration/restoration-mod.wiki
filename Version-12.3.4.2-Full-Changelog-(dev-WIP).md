@@ -136,6 +136,14 @@
 
 </details>
 
+<details><summary>Spray N' Pray</summary>
+
+* Stacks now drain 1 at a time
+* Lowered damage per stack from 16.67% to 12.5%
+* Increased max stacks from 3 to 4
+
+</details>
+
 # Weapons
 
 * Fixed rare instances of OVK's fire input buffering bleeding past Resmod's version, resulting in a doubled inputs when firing weapons set to semi-auto
