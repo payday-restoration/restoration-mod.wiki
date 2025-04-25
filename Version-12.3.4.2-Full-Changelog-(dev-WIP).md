@@ -152,7 +152,7 @@
 
 * Fixed issues of "battery/recharge" weapons not regenerating ammo
 
-* Fixed timing of the M16's empty reload
+* Adjusted the empty reload timings of a lot of weapons to further incentives reload cancelling tech
 
 * Found a fix towards auto-reloads not triggering on queued shots or for burstfire volleys that leave the mag empty while simultaneously not breaking the interaction with Ammo Efficiency Aced
 
