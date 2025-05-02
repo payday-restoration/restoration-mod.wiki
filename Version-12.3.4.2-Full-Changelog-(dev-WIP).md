@@ -158,6 +158,8 @@
 
 * Increased the shooting movement speed reduction for semi-auto snipers
 
+* Reduced hipfire accuracy of snipers
+
 * Slight reduction of the slowdown duration after you stop shooting LMGs
 
 <details><summary>Beardlib Custom Weapon Support</summary>
