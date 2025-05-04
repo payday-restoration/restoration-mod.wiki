@@ -216,7 +216,7 @@ Added support for the following custom weapons:
 * Reduced Winters' invulnerability after his shield breaks to 5 seconds (from 15).
 * Added an OMNIA Dozer variant for use with the Medic Dozer mutator/modifier (Thanks IareAwesome17!)
 * Tweaked some enemy names when using Kill Feed mod to be less wordy.
-* PONRs will now count players in the 'escape zone' as escaping when the timer reaches 0, and players outside will count as being in custody rather than the entire heist failing if everyone is not present.
+* PONRs will now count players in the 'escape zone' as escaping when the timer reaches 0, and players outside will count as being in custody rather than the entire heist failing if everyone is not present (Thanks, Miki!).
 * Improve Shield attack logic update interval.
 * Winters will now drop a gas grenade when his shield breaks.
 * Spring is now slightly weak to electrical damage.
