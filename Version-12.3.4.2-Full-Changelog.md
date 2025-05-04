@@ -211,7 +211,7 @@ Added support for the following custom weapons:
 * Titan Bulldozers now receive 500% extra damage from electric damage.
 * Titan Cloakers and Captain Autumn can now be lit on fire, but won't 'panic'. This is to enable 'marking' them with fire weapons.
 * Titan Cloakers now take 300% more damage from electric attacks.
-* Autumn decloaking with shooting will now scale with difficulty.
+* Autumn decloaking when shooting will now scale with difficulty, meaning he is more likely to uncloak when attacking on lower difficulties.
 * Autumn and Titancloakers are now guaranteed to uncloak when melee striking.
 * Reduced Winters' invulnerability after his shield breaks to 5 seconds (from 15).
 * Added an OMNIA Dozer variant for use with the Medic Dozer mutator/modifier (Thanks IareAwesome17!)
