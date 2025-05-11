@@ -41,3 +41,27 @@ Do note, this skill was never meant to be an effective source of HP regen, just 
 * Slight increase to total ammo on shotguns when using slugs
 
 * Fixed snowballs double dipping on AoE damage + it using the wrong effect
+
+* Re-added the akimbo MPXs so you can make proper use of soosh's ~~Cunny~~ Blue Archive "Logic & Reason" skin 
+
+<details><summary>BeardLib Custom Weapons</summary>
+
+* RJC9000's mods
+
+	* [HK416D](https://modworkshop.net/mod/42046) (Thanks Lumnyl!)
+
+* Hylie's mods
+
+	* [TOZ-81](https://modworkshop.net/mod/50307) (Updated support for V3)
+
+* \>:3's mods
+
+	* [SKS](https://modworkshop.net/mod/17243) (Fixed magazine compatibility)
+	* [XM8](https://modworkshop.net/mod/18998) (Thanks Lumnyl!)
+		* Needs the use of Zdann's [Normal Map Converter](https://modworkshop.net/mod/27459) to fix its appearance
+
+* Silent Enforcer's mods
+
+	* [QBZ-95](https://modworkshop.net/mod/19933)
+
+</details>
