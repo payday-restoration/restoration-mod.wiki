@@ -30,7 +30,7 @@
 <details><summary>Sneaky Bastard (Aced)</summary>
 
 * On proc, now provides armor equal to your dodge rating in addition to the 2% HP regen
-* Removed "on first dodge after armor breaks" and changed it to a cooldown of 12 seconds; cooldown is reduced by 3 seconds with every attack you dodge while your armor is broken
+* Removed "on first dodge after armor breaks" and changed it to a cooldown of 15 seconds; cooldown is reduced by 3 seconds with every attack you dodge while your armor is broken
 
 Do note, this skill was never meant to be an effective source of HP regen, just a "safety net" if you get caught in a bad spot; hopefully this change extends the scope of said safety net.
 
