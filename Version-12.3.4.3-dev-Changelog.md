@@ -39,15 +39,18 @@ Do note, this skill was never meant to be an effective source of HP regen, just 
 # Weapons
 
 * Slight increase to total ammo on shotguns when using slugs
-
+* Adjustments to flechette ammo on shotguns:
+	* Base damage is now consistently halved across all shotgun damage tiers
+	* Increased headshot damage from 100% to 200%
+	* Slightly lowered total ammo
 * Fixed snowballs double dipping on AoE damage + it using the wrong effect
-
 * Re-added the akimbo MPXs so you can make proper use of soosh's ~~Cunny~~ Blue Archive "Logic & Reason" skin 
 
 <details><summary>BeardLib Custom Weapons</summary>
 
 * RJC9000's mods
 
+	* [MW2022 Lockwood Mk2](https://modworkshop.net/mod/42220)\* (Completed attachment support)
 	* [HK416D](https://modworkshop.net/mod/42046) (Thanks Lumnyl!)
 
 * Hylie's mods
@@ -56,7 +59,7 @@ Do note, this skill was never meant to be an effective source of HP regen, just 
 
 * \>:3's mods
 
-	* [SKS](https://modworkshop.net/mod/17243) (Fixed magazine compatibility)
+	* [SKS](https://modworkshop.net/mod/17243)\* (Fixed magazine compatibility)
 	* [XM8](https://modworkshop.net/mod/18998) (Thanks Lumnyl!)
 		* Needs the use of Zdann's [Normal Map Converter](https://modworkshop.net/mod/27459) to fix its appearance
 
@@ -64,4 +67,5 @@ Do note, this skill was never meant to be an effective source of HP regen, just 
 
 	* [QBZ-95](https://modworkshop.net/mod/19933)
 
+\* Missed changes from 12.3.4.2
 </details>
