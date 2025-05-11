@@ -14,7 +14,7 @@
 
 <details><summary>Kilmer (Aced)</summary>
 
-* Now has non-stacking +25% AP for rifles
+* Now has +25% AP for rifles; does not stack with any AP already present on your rifle(s)
 * Lowered reload speed bonus from 25% to 15%
 
 </details>
