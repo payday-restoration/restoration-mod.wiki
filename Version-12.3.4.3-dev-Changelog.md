@@ -45,7 +45,7 @@ Do note, this skill was never meant to be an effective source of HP regen, just 
 	* Slightly lowered total ammo
 * Fixed snowballs double dipping on AoE damage + it using the wrong effect
 * Re-added the akimbo MPXs so you can make proper use of soosh's ~~Cunny~~ Blue Archive "Logic & Reason" skin 
-* Hylie's HELLDIVERS 2 weapons now take twice as much ammo from Ammo Bags to account for them having normal damage mults + having a combat load worth of ammo
+* Hylie's HELLDIVERS 2 weapons now take twice as much ammo from Ammo Bags to account for them having normal damage mults (vs shotguns and LMGs having lowered headshot mults) + having a combat load worth of ammo
 	* i.e. With an empty HD2 weapon, using an Ammo Bag with 200% ammo will use the entire bag to fill the weapon to 100% ammo
 
 <details><summary>BeardLib Custom Weapons</summary>
