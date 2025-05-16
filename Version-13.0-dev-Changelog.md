@@ -36,6 +36,20 @@ Do note, this skill was never meant to be an effective source of HP regen, just 
 
 </details>
 
+# Perk Decks
+
+<details><summary>PLACEHOLDER</summary>
+
+* PLACEHOLDER
+
+</details>
+
+<details><summary>PLACEHOLDER</summary>
+
+* PLACEHOLDER
+
+</details>
+
 # Weapons
 
 * Slight increase to total ammo on shotguns when using slugs
