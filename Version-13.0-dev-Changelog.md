@@ -38,15 +38,15 @@ Do note, this skill was never meant to be an effective source of HP regen, just 
 
 # Perk Decks
 
-<details><summary>PLACEHOLDER</summary>
+<details><summary>Crook</summary>
 
 * PLACEHOLDER
 
 </details>
 
-<details><summary>PLACEHOLDER</summary>
+<details><summary>Sociopath</summary>
 
-* PLACEHOLDER
+* bing bing wahoo funni combo meter
 
 </details>
 
