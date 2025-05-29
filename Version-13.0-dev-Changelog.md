@@ -38,17 +38,54 @@ Do note, this skill was never meant to be an effective source of HP regen, just 
 
 # Perk Decks
 
-<details><summary>Crook</summary>
-
-* PLACEHOLDER
-
-</details>
-
 <details><summary>Sociopath</summary>
 
 Sociopath has received a full rework to (hopefully) better capture the combo-based gameplay of Hotline Miami
 
-* 
+* Card 1
+	* PLACEHOLDER
+
+* Card 3
+	* PLACEHOLDER
+
+* Card 5
+	* PLACEHOLDER
+
+* Card 7
+	* PLACEHOLDER
+
+* Card 9
+	* PLACEHOLDER
+	* Features a multi-choice "Mask" option to alter how the perk deck functions:
+		* Richard - No additional effects
+		* Tony - Bolsters the damage of the "Fists" melee weapon in exchange for lower total ammo and ammo pickup
+		* Rufus - Doubles the conditions, effects and cap of damage resistance gained through combo; more combo is lost when taking heath damage
+
+		* Tony's Revenge - Bolsters the damage of the "Brass Knuckles" melee weapon in exchange for even lower total ammo and ammo pickup
+
+		* Alex & Ash - Gain combo for alternating between melee and non-melee kills; kills without alternating will only reset your combo decay timer
+		* Corey - Doubles the conditions, effects and cap of dodge-on-kill gained through combo; more combo is lost when taking heath damage
+
+</details>
+
+<details><summary>Crook</summary>
+
+Crook was reworked to receive the armor and panic based perks of the original Sociopath to turn the deck into an armor-gate focused perk deck
+
+* Card 1
+	* PLACEHOLDER
+
+* Card 3
+	* PLACEHOLDER
+
+* Card 5
+	* PLACEHOLDER
+
+* Card 7
+	* PLACEHOLDER
+
+* Card 9
+	* PLACEHOLDER
 
 </details>
 
