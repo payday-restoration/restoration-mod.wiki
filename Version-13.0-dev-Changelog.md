@@ -46,7 +46,9 @@ Do note, this skill was never meant to be an effective source of HP regen, just 
 
 <details><summary>Sociopath</summary>
 
-* bing bing wahoo funni combo meter
+Sociopath has received a full rework to (hopefully) better capture the combo-based gameplay of Hotline Miami
+
+* 
 
 </details>
 
