@@ -6,6 +6,12 @@
 
 # Skills
 
+<details><summary>Stun Resistance</summary>
+
+* Fixed the display value of the melee knockback reduction; the effect itself is unchanged
+* Aced skill now grants a 0.25% knockback reduction to enemy gunfire for every point of armor you have
+
+</details>
 <details><summary>OVERKILL</summary>
 
 * Additional trigger on lethal headshots; has no range limitation like non-headshot kills do
@@ -14,7 +20,7 @@
 
 <details><summary>Kilmer (Aced)</summary>
 
-* Now has +25% AP for rifles; does not stack with any AP already present on your rifle(s)
+* Now grants a minimum of 25% AP for rifles; does not stack with any AP already present on your rifle(s)
 * Lowered reload speed bonus from 25% to 15%
 
 </details>
@@ -43,22 +49,32 @@ Do note, this skill was never meant to be an effective source of HP regen, just 
 Sociopath has received a full rework to (hopefully) better capture the combo-based gameplay of Hotline Miami
 
 * Card 1
-	* PLACEHOLDER
+	* Gain a combo meter.
+	* Earn a base value of 1 point for every melee kill you perform, up to a maximum of 100 points
+		* Elite and Special enemy kills multiply the amount of points earned, with Dozers and Captains granting even more points.
+	* Combo lasts for 5 seconds and decays at a rate of 10 points.
+	* Lose 10 points when taking health damage; can only happen once every 1.5 seconds as to not have your combo wipe before you can react
+	* Lose 30 points when going into bleedout (health is 0)
+	* Gain damage resistance the more combo points you have
 
 * Card 3
-	* PLACEHOLDER
+	* Non-melee kills will refresh your combo decay timer
+	* Gain movement speed the more combo points you have
 
 * Card 5
-	* PLACEHOLDER
+	* Gain stamina on melee kill
+	* Regen HP the more combo points you have
 
 * Card 7
-	* PLACEHOLDER
+	* Combo decay rate is reduced to 5 points
+	* Gain dodge-on-melee-kill the more combo points you have
 
 * Card 9
-	* PLACEHOLDER
+	* Gain panic-chance-on-melee-kill the more combo points you have
 	* Features a multi-choice "Mask" option to alter how the perk deck functions:
 		* Richard - No additional effects
 		* Tony - Bolsters the damage of the "Fists" melee weapon in exchange for lower total ammo and ammo pickup
+		* Aubrey - Non-melee kills now contribute to earning points; Non-melee kills will not refresh the decay timer of an active combo
 		* Rufus - Doubles the conditions, effects and cap of damage resistance gained through combo; more combo is lost when taking heath damage
 
 		* Tony's Revenge - Bolsters the damage of the "Brass Knuckles" melee weapon in exchange for even lower total ammo and ammo pickup
