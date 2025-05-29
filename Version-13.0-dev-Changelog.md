@@ -52,35 +52,38 @@ Sociopath has received a full rework to (hopefully) better capture the combo-bas
 	* Gain a combo meter.
 	* Earn a base value of 1 point for every melee kill you perform, up to a maximum of 100 points
 		* Elite and Special enemy kills multiply the amount of points earned, with Dozers and Captains granting even more points.
-	* Combo lasts for 5 seconds and decays at a rate of 10 points.
-	* Lose 10 points when taking health damage; can only happen once every 1.5 seconds as to not have your combo wipe before you can react
+	* Combo decays at a rate of 10 points every 5 seconds.
+	* Lose 10 points when taking health damage; can only happen once every 1.5 seconds
 	* Lose 30 points when going into bleedout (health is 0)
-	* Gain damage resistance the more combo points you have
+	* Gain 1.5% damage resistance for every 2 combo points you have, up to 15% 
 
 * Card 3
 	* Non-melee kills will refresh your combo decay timer
-	* Gain movement speed the more combo points you have
+	* Gain 1% faster movement speed for every 2 combo points you have, up to 10%
 
 * Card 5
-	* Gain stamina on melee kill
-	* Regen HP the more combo points you have
+	* Regen 10% of your stamina on melee kill
+	* Regen 1 HP on melee kill for every 10 combo points you have, up to 5 HP
 
 * Card 7
 	* Combo decay rate is reduced to 5 points
-	* Gain dodge-on-melee-kill the more combo points you have
+	* Gain 4% of your dodge rating on melee kill for every 5 combo points you have, up to 20%
 
 * Card 9
-	* Gain panic-chance-on-melee-kill the more combo points you have
-	* Features a multi-choice "Mask" option to alter how the perk deck functions:
+	* Melee kills gain a 5% chance to spread panic in a 12 meter radius for every 10 combo points you have, up to 25%
+	* You can choose a "Mask" to alter certain aspects of the perk deck:
 		* Richard - No additional effects
 		* Tony - Bolsters the damage of the "Fists" melee weapon in exchange for lower total ammo and ammo pickup
-		* Aubrey - Non-melee kills now contribute to earning points; Non-melee kills will not refresh the decay timer of an active combo
-		* Rufus - Doubles the conditions, effects and cap of damage resistance gained through combo; more combo is lost when taking heath damage
-
+		* Aubrey - Non-melee kills now contribute to earning combo points; Non-melee kills will not refresh the decay timer of an active combo
+		* Rufus - Doubles the combo step requirements, effect and cap of damage resistance gained through combo; more combo points are lost when taking heath damage
+		* Zack - Longer combo decay timer but combo decay rate is higher
+		* Rick - More combo points per kill; lower max combo
+		* Brandon - Doubles the combo step requirements, effect and cap of movement speed gained through combo
+		* Earl - Lose no combo points upon taking health damage; lose all combo points upon going into bleedout (health is 0)
 		* Tony's Revenge - Bolsters the damage of the "Brass Knuckles" melee weapon in exchange for even lower total ammo and ammo pickup
-
-		* Alex & Ash - Gain combo for alternating between melee and non-melee kills; kills without alternating will only reset your combo decay timer
-		* Corey - Doubles the conditions, effects and cap of dodge-on-kill gained through combo; more combo is lost when taking heath damage
+		* Mark - Trade dodge-on-kill for armor regen speed
+		* Alex & Ash - You instead gain combo for alternating between melee and non-melee kills; kills without alternating will only reset your combo decay timer
+		* Corey - Doubles the combo step requirements, effect and cap of dodge-on-kill gained through combo; more combo points are lost when taking heath damage
 
 </details>
 
@@ -89,19 +92,28 @@ Sociopath has received a full rework to (hopefully) better capture the combo-bas
 Crook was reworked to receive the armor and panic based perks of the original Sociopath to turn the deck into an armor-gate focused perk deck
 
 * Card 1
-	* PLACEHOLDER
+	* Damage resistance when in close range of an enemy
+	* +5 dodge
 
 * Card 3
-	* PLACEHOLDER
+	* Regenerate 20 armor on kill
+		* 5 second cooldown with kills reducing it by 0.5 seconds; melee kills reduce it by 3 seconds
+		* If armor is full, there is no cooldown
+	* +5 dodge
 
 * Card 5
-	* PLACEHOLDER
+	* Melee kills regenerate 20% of your stamina
+		* Shares its cooldown with Card 3, even if not triggered prior
+	* +5 dodge for ballistic vests
 
 * Card 7
-	* PLACEHOLDER
+	* Kills within 18 meters regenerates 15 armor; regen is doubled for melee kills
+		* Shares its cooldown with Card 3, even if not triggered prior
+	* 10% faster armor regen speeds
 
 * Card 9
-	* PLACEHOLDER
+	* Kills within 18 meters has a 20% chance to spread panic; panic chance is doubled for melee kills
+		* Shares its cooldown with Card 3, even if not triggered prior
 
 </details>
 
