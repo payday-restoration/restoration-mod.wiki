@@ -136,7 +136,7 @@ Armorer was given some of Crook's "armor and dodge for vests"
 	* +5 dodge for Ballistic Vests
 
 * Card 9
-	* +% armor regen speed
+	* +5% armor regen speed
 	* +15% more armor for Ballistic Vests
 
 </details>
@@ -167,12 +167,12 @@ Armorer was given some of Crook's "armor and dodge for vests"
 * \>:3's mods
 
 	* [SKS](https://modworkshop.net/mod/17243)\* (Fixed magazine compatibility)
-	* [XM8](https://modworkshop.net/mod/18998) (Thanks Lumnyl!)
-		* Needs the use of Zdann's [Normal Map Converter](https://modworkshop.net/mod/27459) to fix its appearance
+	* [XM8](https://modworkshop.net/mod/18998)\*\* (Thanks Lumnyl!)
 
 * Silent Enforcer's mods
 
 	* [QBZ-95](https://modworkshop.net/mod/19933)
 
 \* Missed changes from 12.3.4.2
+\*\* Needs the use of Zdann's [Normal Map Converter](https://modworkshop.net/mod/27459) to fix its appearance
 </details>
