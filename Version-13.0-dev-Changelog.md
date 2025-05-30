@@ -130,8 +130,6 @@ Armorer was given some of Crook's "armor and dodge for vests"
 
 * Card 5
 	* +5% more armor
-	* Melee kills regenerate 2% HP and 20% of your stamina
-		* Shares its cooldown with Card 3, even if not triggered prior
 
 * Card 7
 	* +10% armor regen speed
