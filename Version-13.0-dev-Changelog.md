@@ -50,7 +50,7 @@ Sociopath has received a full rework to (hopefully) better capture the combo-bas
 
 * Card 1
 	* Gain a combo meter.
-	* Earn a base value of 1 point for every melee kill you perform, up to a maximum of 100 points
+	* Earn a base value of 2 points for every melee kill you perform, up to a maximum of 100 points
 		* Elite and Special enemy kills multiply the amount of points earned, with Dozers and Captains granting even more points.
 	* Combo decays at a rate of 10 points every 5 seconds.
 	* Lose 10 points when taking health damage; can only happen once every 1.5 seconds
@@ -74,15 +74,15 @@ Sociopath has received a full rework to (hopefully) better capture the combo-bas
 	* You can choose a "Mask" to alter certain aspects of the perk deck:
 		* Richard - No additional effects
 		* Tony - Bolsters the damage of the "Fists" melee weapon in exchange for lower total ammo and ammo pickup
-		* Aubrey - Non-melee kills now contribute to earning combo points; Non-melee kills will not refresh the decay timer of an active combo
+		* Aubrey - Non-melee kills now build up your combo by a base value of 1 point; Non-melee kills will not refresh the decay timer of an active combo
 		* Rufus - Increases the combo step requirements, effect and cap of damage resistance gained through combo; more combo points are lost when taking heath damage
 		* Zack - Longer combo decay timer but combo decay rate is higher
-		* Rick - More combo points per kill; lower max combo
+		* Rick - Base point value is increased to 4; lower max combo
 		* Brandon - Increases the combo step requirements, effect and cap of movement speed gained through combo; Combo decays 1 second faster
 		* Earl - Lose no combo points upon taking health damage; lose all combo points upon going into bleedout (health is 0)
 		* Tony's Revenge - Bolsters the damage of the "Brass Knuckles" melee weapon in exchange for even lower total ammo and ammo pickup
 		* Mark - Trade dodge-on-kill for armor regen speed
-		* Alex & Ash - You instead gain combo for alternating between melee and non-melee kills; kills without alternating will only reset your combo decay timer
+		* Alex & Ash - You instead build up your combo by a base value of 6 points for alternating between melee and non-melee kills; kills without alternating will only reset your combo decay timer
 		* Corey - Increases the combo step requirements, effect and cap of dodge-on-kill gained through combo; more combo points are lost when taking heath damage
 
 </details>
