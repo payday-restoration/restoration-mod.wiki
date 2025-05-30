@@ -89,7 +89,7 @@ Sociopath has received a full rework to (hopefully) better capture the combo-bas
 
 <details><summary>Crook</summary>
 
-Crook was reworked to receive the armor and panic based perks of the original Sociopath to turn the deck into an armor-gate focused perk deck
+Crook was basically turned into old Sociopath
 
 * Card 1
 	* Damage resistance when in close range of an enemy
@@ -97,23 +97,47 @@ Crook was reworked to receive the armor and panic based perks of the original So
 
 * Card 3
 	* Regenerate 20 armor on kill
-		* 5 second cooldown with kills reducing it by 0.5 seconds; melee kills reduce it by 3 seconds
-		* If armor is full, there is no cooldown
-	* +5 dodge
+		* 5 second cooldown with kills reducing it by 0.5 seconds; melee kills reduce it by 1.5 seconds
 
 * Card 5
-	* Melee kills regenerate 20% of your stamina
+	* Melee kills regenerate 2% HP and 20% of your stamina
 		* Shares its cooldown with Card 3, even if not triggered prior
-	* +5 dodge for ballistic vests
 
 * Card 7
 	* Kills within 18 meters regenerates 15 armor; regen is doubled for melee kills
 		* Shares its cooldown with Card 3, even if not triggered prior
-	* 10% faster armor regen speeds
+	* +5 dodge
 
 * Card 9
 	* Kills within 18 meters has a 20% chance to spread panic; panic chance is doubled for melee kills
 		* Shares its cooldown with Card 3, even if not triggered prior
+
+</details>
+
+<details><summary>Armorer</summary>
+
+Armorer was given some of Crook's "armor and dodge for vests"
+
+* Card 1
+	* +10% more armor
+	* +15% more armor for Ballistic Vests
+
+* Card 3
+	* +10% more armor
+	* +5 dodge
+
+* Card 5
+	* +5% more armor
+	* Melee kills regenerate 2% HP and 20% of your stamina
+		* Shares its cooldown with Card 3, even if not triggered prior
+
+* Card 7
+	* +10% armor regen speed
+	* +5 dodge for Ballistic Vests
+
+* Card 9
+	* +% armor regen speed
+	* +15% more armor for Ballistic Vests
 
 </details>
 
