@@ -92,6 +92,7 @@ Sociopath has received a full rework to (hopefully) better capture the combo-bas
 Crook was basically turned into old Sociopath
 
 * Card 1
+	* Renamed to Caught for fluff reasons (Fitting Hox thematically + being a HM level name)
 	* Damage resistance when in close range of an enemy
 	* +5 dodge
 
@@ -109,6 +110,7 @@ Crook was basically turned into old Sociopath
 	* +5 dodge
 
 * Card 9
+	* Renamed to Release for fluff reasons (Fitting Hox thematically + being a HM level name)
 	* Kills within 18 meters has a 20% chance to spread panic; panic chance is doubled for melee kills
 		* Shares its cooldown with Card 3, even if not triggered prior
 
@@ -174,5 +176,6 @@ Armorer was given some of Crook's "armor and dodge for vests"
 	* [QBZ-95](https://modworkshop.net/mod/19933)
 
 \* Missed changes from 12.3.4.2
+
 \*\* Needs the use of Zdann's [Normal Map Converter](https://modworkshop.net/mod/27459) to fix its appearance
 </details>
