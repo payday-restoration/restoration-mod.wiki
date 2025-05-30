@@ -75,15 +75,15 @@ Sociopath has received a full rework to (hopefully) better capture the combo-bas
 		* Richard - No additional effects
 		* Tony - Bolsters the damage of the "Fists" melee weapon in exchange for lower total ammo and ammo pickup
 		* Aubrey - Non-melee kills now contribute to earning combo points; Non-melee kills will not refresh the decay timer of an active combo
-		* Rufus - Doubles the combo step requirements, effect and cap of damage resistance gained through combo; more combo points are lost when taking heath damage
+		* Rufus - Increases the combo step requirements, effect and cap of damage resistance gained through combo; more combo points are lost when taking heath damage
 		* Zack - Longer combo decay timer but combo decay rate is higher
 		* Rick - More combo points per kill; lower max combo
-		* Brandon - Doubles the combo step requirements, effect and cap of movement speed gained through combo
+		* Brandon - Increases the combo step requirements, effect and cap of movement speed gained through combo; Combo decays 1 second faster
 		* Earl - Lose no combo points upon taking health damage; lose all combo points upon going into bleedout (health is 0)
 		* Tony's Revenge - Bolsters the damage of the "Brass Knuckles" melee weapon in exchange for even lower total ammo and ammo pickup
 		* Mark - Trade dodge-on-kill for armor regen speed
 		* Alex & Ash - You instead gain combo for alternating between melee and non-melee kills; kills without alternating will only reset your combo decay timer
-		* Corey - Doubles the combo step requirements, effect and cap of dodge-on-kill gained through combo; more combo points are lost when taking heath damage
+		* Corey - Increases the combo step requirements, effect and cap of dodge-on-kill gained through combo; more combo points are lost when taking heath damage
 
 </details>
 
