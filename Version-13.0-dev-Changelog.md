@@ -59,7 +59,7 @@ Sociopath has received a full rework to (hopefully) better capture the combo-bas
 
 * Card 3
 	* Non-melee kills will refresh your combo decay timer
-	* Gain 1% faster movement speed for every 2 combo points you have, up to 10%
+	* Gain 1.5% faster movement speed for every 2 combo points you have, up to 15%
 
 * Card 5
 	* Regen 10% of your stamina on melee kill
