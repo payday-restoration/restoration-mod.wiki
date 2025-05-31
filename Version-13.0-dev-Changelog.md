@@ -58,7 +58,7 @@ Sociopath has received a full rework to (hopefully) better capture the combo-bas
 	* Gain 1.5% damage resistance for every 2 combo points you have, up to 15% 
 
 * Card 3
-	* Non-melee kills will refresh your combo decay timer
+	* Non-lethal melee strikes and non-melee kills will refresh your combo decay timer
 	* Gain 1.5% faster movement speed for every 2 combo points you have, up to 15%
 
 * Card 5
@@ -67,14 +67,14 @@ Sociopath has received a full rework to (hopefully) better capture the combo-bas
 
 * Card 7
 	* Combo decay rate is reduced to 5 points
-	* Gain 4% of your dodge rating on melee kill for every 5 combo points you have, up to 20%
+	* Gain 3% of your dodge rating on melee kill for every 2 combo points you have, up to 30%; melee kills double the amount
 
 * Card 9
 	* Melee kills gain a 5% chance to spread panic in a 12 meter radius for every 10 combo points you have, up to 25%
 	* You can choose a "Mask" to alter certain aspects of the perk deck:
 		* Richard - No additional effects
 		* Tony - Bolsters the damage of the "Fists" melee weapon in exchange for lower total ammo and ammo pickup
-		* Aubrey - Non-melee kills now build up your combo by a base value of 1 point; Non-melee kills will not refresh the decay timer of an active combo
+		* Aubrey - Non-melee kills using direct damage now build up your combo by a base value of 1 point; Will only add 1 second to the decay timer of an active combo while explosive and DoT kills will no longer refresh the decay timer of an active combo
 		* Rufus - Increases the combo step requirements, effect and cap of damage resistance gained through combo; more combo points are lost when taking heath damage
 		* Zack - Longer combo decay timer but combo decay rate is higher
 		* Rick - Base point value is increased to 4; lower max combo
