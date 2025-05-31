@@ -122,7 +122,7 @@ Armorer was given some of Crook's "armor and dodge for vests"
 
 * Card 1
 	* +10% more armor
-	* +15% more armor for Ballistic Vests
+	* +10% more armor for Ballistic Vests
 
 * Card 3
 	* +10% more armor
@@ -130,6 +130,7 @@ Armorer was given some of Crook's "armor and dodge for vests"
 
 * Card 5
 	* +5% more armor
+	* +5 dodge for Ballistic Vests
 
 * Card 7
 	* +10% armor regen speed
@@ -137,7 +138,7 @@ Armorer was given some of Crook's "armor and dodge for vests"
 
 * Card 9
 	* +5% armor regen speed
-	* +15% more armor for Ballistic Vests
+	* +10% more armor for Ballistic Vests
 
 </details>
 
