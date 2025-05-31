@@ -53,7 +53,7 @@ Sociopath has received a full rework to (hopefully) better capture the combo-bas
 	* Earn a base value of 2 points for every melee kill you perform, up to a maximum of 100 points
 		* Elite and Special enemy kills multiply the amount of points earned, with Dozers and Captains granting even more points.
 	* Combo decays at a rate of 10 points every 5 seconds.
-	* Lose 10 points when taking health damage; can only happen once every 1.5 seconds
+	* Lose 5 points when taking health damage; can only happen once every 2 seconds
 	* Lose 30 points when going into bleedout (health is 0)
 	* Gain 1.5% damage resistance for every 2 combo points you have, up to 15% 
 
