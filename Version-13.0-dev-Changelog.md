@@ -50,7 +50,7 @@ Sociopath has received a full rework to (hopefully) better capture the combo-bas
 
 * Card 1
 	* Gain a combo meter.
-	* Earn a base value of 2 points for every melee kill you perform, up to a maximum of 100 points
+	* Earn a base value of 3 points for every melee kill you perform, up to a maximum of 100 points
 		* Elite and Special enemy kills multiply the amount of points earned, with Dozers and Captains granting even more points.
 	* Combo decays at a rate of 10 points every 5 seconds.
 	* Lose 5 points when taking health damage; can only happen once every 2 seconds
@@ -63,21 +63,23 @@ Sociopath has received a full rework to (hopefully) better capture the combo-bas
 
 * Card 5
 	* Regen 10% of your stamina on melee kill
-	* Regen 1 HP on melee kill for every 10 combo points you have, up to 5 HP
+	* Regen 1 HP on melee kill for every 5 combo points you have, up to 10 HP
 
 * Card 7
 	* Combo decay rate is reduced to 5 points
 	* Gain 3% of your dodge rating on melee kill for every 2 combo points you have, up to 30%; melee kills double the amount
+		* Melee kills will double the amount
 
 * Card 9
-	* Melee kills gain a 5% chance to spread panic in a 12 meter radius for every 10 combo points you have, up to 25%
+	* Kills gain a 2% chance to spread panic in a 12 meter radius for every 5 combo points you have, up to 20%
+		* Melee kills will triple the chance
 	* You can choose a "Mask" to alter certain aspects of the perk deck:
 		* Richard - No additional effects
 		* Tony - Bolsters the damage of the "Fists" melee weapon in exchange for lower total ammo and ammo pickup
 		* Aubrey - Non-melee kills using direct damage now build up your combo by a base value of 1 point; Will only add 1 second to the decay timer of an active combo while explosive and DoT kills will no longer refresh the decay timer of an active combo
 		* Rufus - Increases the combo step requirements, effect and cap of damage resistance gained through combo; more combo points are lost when taking heath damage
 		* Zack - Longer combo decay timer but combo decay rate is higher
-		* Rick - Base point value is increased to 4; lower max combo
+		* Rick - Base point value is increased to 5; lower max combo
 		* Brandon - Increases the combo step requirements, effect and cap of movement speed gained through combo; Combo decays 1 second faster
 		* Earl - Lose no combo points upon taking health damage; lose all combo points upon going into bleedout (health is 0)
 		* Tony's Revenge - Bolsters the damage of the "Brass Knuckles" melee weapon in exchange for even lower total ammo and ammo pickup
