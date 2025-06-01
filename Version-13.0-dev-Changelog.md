@@ -67,7 +67,7 @@ Sociopath has received a full rework to (hopefully) better capture the combo-bas
 
 * Card 7
 	* Combo decay rate is reduced to 5 points
-	* Gain 3% of your dodge rating on melee kill for every 2 combo points you have, up to 30%; melee kills double the amount
+	* Gain 3% of your dodge rating on kill for every 2 combo points you have, up to 30%; melee kills double the amount
 		* Melee kills will double the amount
 
 * Card 9
@@ -76,7 +76,7 @@ Sociopath has received a full rework to (hopefully) better capture the combo-bas
 	* You can choose a "Mask" to alter certain aspects of the perk deck:
 		* Richard - No additional effects
 		* Tony - Bolsters the damage of the "Fists" melee weapon in exchange for lower total ammo and ammo pickup
-		* Aubrey - Non-melee kills using direct damage now build up your combo by a base value of 1 point; Will only add 1 second to the decay timer of an active combo while explosive and DoT kills will no longer refresh the decay timer of an active combo
+		* Aubrey - Non-melee kills using direct damage now build up your combo by a base value of 1 point; Will only add 2 seconds to the decay timer of an active combo while explosive and DoT kills will no longer refresh the decay timer of an active combo
 		* Rufus - Increases the combo step requirements, effect and cap of damage resistance gained through combo; more combo points are lost when taking heath damage
 		* Zack - Longer combo decay timer but combo decay rate is higher
 		* Rick - Base point value is increased to 5; lower max combo
