@@ -75,16 +75,16 @@ Sociopath has received a full rework to (hopefully) better capture the combo-bas
 		* Melee kills will triple the chance
 	* You can choose a "Mask" to alter certain aspects of the perk deck:
 		* Richard - No additional effects
-		* Tony - Bolsters the damage of the "Fists" melee weapon in exchange for lower total ammo and ammo pickup
-		* Aubrey - Non-melee kills using direct damage now build up your combo by a base value of 1 point; Will only add 2 seconds to the decay timer of an active combo while explosive and DoT kills will no longer refresh the decay timer of an active combo
+		* Tony - Bolsters the damage of the "Fists" melee weapon in exchange for lower total ammo, ammo pickup and other penalties
+		* Aubrey - Non-melee kills using direct damage now build up your combo by a base value of 1 point; Non-melee kills using direct damage will only add 2 seconds to the decay timer of an active combo while explosive and DoT kills will no longer refresh the decay timer of an active combo
 		* Rufus - Increases the combo step requirements, effect and cap of damage resistance gained through combo; more combo points are lost when taking heath damage
 		* Zack - Longer combo decay timer but combo decay rate is higher
 		* Rick - Base point value is increased to 5; lower max combo
 		* Brandon - Increases the combo step requirements, effect and cap of movement speed gained through combo; Combo decays 1 second faster
 		* Earl - Lose no combo points upon taking health damage; lose all combo points upon going into bleedout (health is 0)
-		* Tony's Revenge - Bolsters the damage of the "Brass Knuckles" melee weapon in exchange for even lower total ammo and ammo pickup
+		* Tony's Revenge - Bolsters the damage of the "Brass Knuckles" melee weapon in exchange for even lower total ammo, ammo pickup and other penalties
 		* Mark - Trade dodge-on-kill for armor regen speed
-		* Alex & Ash - You instead build up your combo by a base value of 6 points for alternating between melee and non-melee kills; kills without alternating will only reset your combo decay timer
+		* Alex & Ash - You instead build up your combo by a base value of 4 points for alternating between melee and non-melee kills; kills without alternating will only reset your combo decay timer
 		* Corey - Increases the combo step requirements, effect and cap of dodge-on-kill gained through combo; more combo points are lost when taking heath damage
 
 </details>
@@ -113,7 +113,7 @@ Crook was basically turned into old Sociopath
 
 * Card 9
 	* Renamed to Release for fluff reasons (Fitting Hox thematically + being a HM level name)
-	* Kills within 18 meters has a 20% chance to spread panic; panic chance is doubled for melee kills
+	* Kills within 18 meters have a 20% chance to spread panic; panic chance is doubled for melee kills
 		* Shares its cooldown with Card 3, even if not triggered prior
 
 </details>
@@ -177,6 +177,10 @@ Armorer was given some of Crook's "armor and dodge for vests"
 * Silent Enforcer's mods
 
 	* [QBZ-95](https://modworkshop.net/mod/19933)
+
+* Tangerine Paint's mods
+
+	* [DDR5](https://modworkshop.net/mod/52265)
 
 \* Missed changes from 12.3.4.2
 
