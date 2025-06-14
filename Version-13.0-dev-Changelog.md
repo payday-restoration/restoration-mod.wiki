@@ -6,20 +6,22 @@
 
 # Player
 
-* Your choice of armor has an additional effect on your ammo pickup:
-	* 
-	* 
-	* 
-	* 
-	* 
-	* 
+* Your choice of armor now has an additional effect on your ammo pickup rate:
+	* Suit: 85%
+	* Light Ballistic Vest: 92.5%
+	* Ballistic Vest: 100%
+	* Heavy Ballistic Vest: 105%
+	* Flak Jacket: 107.5%
+	* Combined Tactical Vest: 112.5%
+	* Improved Combined Tactical Vest: 115%
 * CTV and ICTV have slightly more deflection (15% and 10% > 17.5% and 12.5%)
+* You take 50% less damage while seated in a vehicle
 
 # Skills
 
 <details><summary>Stun Resistance</summary>
 
-* Fixed the display value of the melee knockback reduction; the effect itself is unchanged
+* Fixed the display value of the melee knockback reduction being way higher than intended; the effect itself is unchanged
 * Aced skill now grants a 0.25% knockback reduction to enemy gunfire for every point of armor you have
 
 </details>
@@ -74,15 +76,16 @@ Sociopath has received a full rework to (hopefully) better capture the combo-bas
 
 * Card 5
 	* Regen 10% of your stamina on melee kill
-	* Regen 1 HP on melee kill for every 5 combo points you have, up to 10 HP
+	* Regen 0.5 HP on melee kill for every 5 combo points you have, up to 5 HP
 
 * Card 7
-	* Combo decay rate is reduced to 5 points
-	* Gain 3% of your dodge rating on kill for every 2 combo points you have, up to 30%; melee kills double the amount
+	* Increase your base point value by 1 for every 100 points of armor you have
+	* Gain 3% of your dodge rating on kill for every 2 combo points you have, up to 30%
 		* Melee kills will double the amount
 
 * Card 9
-	* Kills gain a 2% chance to spread panic in a 12 meter radius for every 5 combo points you have, up to 20%
+	* Combo decay rate is reduced to 5 points
+	* Kills gain a 1.5% chance to spread panic in a 12 meter radius for every 5 combo points you have, up to 15%
 		* Melee kills will triple the chance
 	* You can choose a "Mask" to alter certain aspects of the perk deck:
 		* Richard - No additional effects
@@ -92,10 +95,10 @@ Sociopath has received a full rework to (hopefully) better capture the combo-bas
 		* Zack - Longer combo decay timer but combo decay rate is higher
 		* Rick - Base point value is increased to 5; lower max combo
 		* Brandon - Increases the combo step requirements, effect and cap of movement speed gained through combo; Combo decays 1 second faster
-		* Earl - Lose no combo points upon taking health damage; lose all combo points upon going into bleedout (health is 0)
+		* Earl - Lose no combo points upon taking health damage; lose all combo points upon going into bleedout (health is 0) and healing from Card 5 is halved
 		* Tony's Revenge - Bolsters the damage of the "Brass Knuckles" melee weapon in exchange for even lower total ammo, ammo pickup and other penalties
 		* Mark - Trade dodge-on-kill for armor regen speed
-		* Alex & Ash - You instead build up your combo by a base value of 4 points for alternating between melee and non-melee kills; kills without alternating will only reset your combo decay timer
+		* Alex & Ash - You instead build up your combo by a base value of 2 points for alternating between melee and non-melee kills; kills without alternating will only reset your combo decay timer
 		* Corey - Increases the combo step requirements, effect and cap of dodge-on-kill gained through combo; more combo points are lost when taking heath damage
 
 </details>
@@ -131,7 +134,7 @@ Crook was basically turned into old Sociopath
 
 <details><summary>Armorer</summary>
 
-Armorer was given some of Crook's "armor and dodge for vests"
+Armorer was given some of Crook's "armor and dodge for vests", giving Armorer a dodge aspect
 
 * Card 1
 	* +10% more armor
