@@ -4,6 +4,17 @@
 # HUD/UI Options
 * Sorted the buff trackers
 
+# Player
+
+* Your choice of armor has an additional effect on your ammo pickup:
+	* 
+	* 
+	* 
+	* 
+	* 
+	* 
+* CTV and ICTV have slightly more deflection (15% and 10% > 17.5% and 12.5%)
+
 # Skills
 
 <details><summary>Stun Resistance</summary>
