@@ -55,6 +55,19 @@ Do note, this skill was never meant to be an effective source of HP regen, just 
 
 </details>
 
+<details><summary>Spray 'N' Pray (Aced)</summary>
+
+* Consolidated the stacks to be shared between your primary and secondary (S)MGs instead of stacks being per-weapon based
+* Removed refresh on shooting
+* Lowered damage per stack from 12.5% to 5%
+* Increased max stacks from 4 to 10
+	* This means the damage cap is still 50%
+* Increased stack decay rate from 1.2 seconds to 4 seconds
+
+The prior buff to Spray N Pray Aced that made stacks decay one at a time made it way too easy to maintain if only demanding you waste a shot every now and then; this should hopefully put some degree maintenance back in it. Also, while stack build up is slower, stack decay is slower too. 
+
+</details>
+
 # Perk Decks
 
 <details><summary>Sociopath</summary>
