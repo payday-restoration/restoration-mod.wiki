@@ -80,7 +80,7 @@ Sociopath has received a full rework to (hopefully) better capture the combo-bas
 		* Elite and Special enemy kills multiply the amount of points earned, with Dozers and Captains granting even more points.
 	* Combo decays at a rate of 10 points every 5 seconds.
 	* Lose 5 points when taking health damage; can only happen once every 2 seconds
-	* Lose 30 points when going into bleedout (health is 0)
+	* Lose 40 points when going into bleedout (health is 0)
 	* Gain 1.5% damage resistance for every 2 combo points you have, up to 15% 
 
 * Card 3
@@ -174,6 +174,7 @@ Armorer was given some of Crook's "armor and dodge for vests", giving Armorer a 
 # Weapons
 
 * Accuracy stat has a small impact on horizontal recoil
+* Hipfire accuracy is capped to a minimum of 1° in most instances
 * Slight increase to total ammo on shotguns when using slugs
 * Adjustments to flechette ammo on shotguns:
 	* Base damage is now consistently halved across all shotgun damage tiers
