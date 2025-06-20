@@ -21,7 +21,7 @@
 
 <details><summary>Stun Resistance</summary>
 
-* Fixed the display value of the melee knockback reduction being way higher than intended; the effect itself is unchanged
+* Fixed the displayed value of melee knockback reductions in the description being way higher than what it actually was; the effect itself in gameplay is unchanged
 * Aced skill now grants a 0.25% knockback reduction to enemy gunfire for every point of armor you have
 
 </details>
@@ -31,17 +31,20 @@
 
 </details>
 
-<details><summary>Kilmer (Aced)</summary>
+<details><summary>Kilmer</summary>
 
-* Now grants a minimum of 25% AP for rifles; does not stack with any AP already present on your rifle(s)
 * Lowered reload speed bonus from 25% to 15%
+	* Split the reload speed bonus between Basic and Aced (5% and 10%, respectively)
+* Aced now grants a minimum of 25% AP for rifles; does NOT stack with any AP already present on your rifle(s)
+
 
 </details>
 
-<details><summary>Rifleman (Basic)</summary>
+<details><summary>Rifleman</summary>
 
-* Lowered accuracy and range bonus from 12.5% to 10%
 * Added +2 Stability
+* Skewed the range and accuracy bonus for favor the Aced skill more, from 12.5% for Basic and Aced to 10% and 15%
+	* For clarity, it still adds up to a total of 25% more range and accuracy and the felt effect when Aced is unchanged
 
 </details>
 
