@@ -38,11 +38,26 @@
 
 </details>
 
+<details><summary>Rifleman (Basic)</summary>
+
+* Lowered accuracy and range bonus from 12.5% to 10%
+* Added +2 Stability
+
+</details>
+
 <details><summary>Aggressive Reload</summary>
 
 * Removed headshot requirement
 * Lowered reload speed bonus from 25-50% to 15-30% 
 * Lowered duration from 10 seconds to 4 seconds
+
+</details>
+
+<details><summary>Mind Blown</summary>
+
+* Allow automatic rifles to receive limited effects of this skill
+	* Basic allows for chaining to one additional enemy but does NOT provide the additional chains over range
+	* Ace extends the chaining range but does NOT remove falloff for headshots or increase chain damage over range
 
 </details>
 
@@ -180,7 +195,7 @@ Armorer was given some of Crook's "armor and dodge for vests", giving Armorer a 
 	* Base damage is now consistently halved across all shotgun damage tiers
 	* Increased headshot damage from 100% to 200%
 	* Slightly lowered total ammo
-* Fixed snowballs double dipping on AoE damage + it using the wrong effect
+* Fixed snowballs double dipping on AoE damage + it using the wrong effect (effect is still bugged for clients)
 * Re-added the akimbo MPXs so you can make proper use of soosh's ~~Cunny~~ Blue Archive "Logic & Reason" skin 
 	* Also Steam release :sob:
 * Hylie's HELLDIVERS 2 weapons now take twice as much ammo from Ammo Bags to account for them having normal damage mults (vs shotguns and LMGs having lowered headshot mults) + having a combat load worth of ammo
