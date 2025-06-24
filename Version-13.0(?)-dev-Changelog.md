@@ -191,10 +191,10 @@ Armorer was given some of Crook's "armor and dodge for vests", giving Armorer a 
 
 <details><summary>Stoic</summary>
 
-A big issue Stoic faced in Resmod is the chip damage taken from enemies; it gets applied at a pace that negating it with the Flask isn't worth it while simultaneously draining your health.
-To make up for the reduced damage of common enemy units, Stoic now reduces grace periods by 50% to allow for chip damage to build up into something worth negating
+A big issue Stoic faced in Resmod is the chip damage taken from enemies; it gets dealt at a pace that negating it with the Flask isn't worth it while it would simultaneously drain your health.
+To make up for the reduced damage of common enemy units, Stoic now reduces grace periods by 50% to allow for chip damage to build up into something worth negating.
 
-When negating damage, either via Flask or via auto-negation once unlocked, you have a grace period that lasts for its standard duration as to not have the regenerated health get immediately demolished
+When negating damage, either via Flask or via auto-negation once unlocked, you have a grace period that lasts for the standard duration (depends on difficulty) as to not have the regenerated health get immediately demolished
 
 Stoic's damage-over-time also no longer resets armor regen delays.
 
