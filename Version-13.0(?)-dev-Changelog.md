@@ -77,12 +77,11 @@ Do note, this skill was never meant to be an effective source of HP regen, just 
 
 * Consolidated the stacks to be shared between your primary and secondary (S)MGs instead of stacks being per-weapon based
 * Removed refresh on shooting
-* Lowered damage per stack from 12.5% to 5%
-* Increased max stacks from 4 to 10
+* Lowered damage per stack from 12.5% to 5% but increased max stacks from 4 to 10
 	* This means the damage cap is still 50%
 * Increased stack decay rate from 1.2 seconds to 4 seconds
 
-The prior buff to Spray N Pray Aced that made stacks decay one at a time made it way too easy to maintain if only demanding you waste a shot every now and then; this should hopefully put some degree maintenance back in it. Also, while stack build up is slower, stack decay is slower too. 
+The prior buff to Spray N Pray Aced that made stacks decay one at a time made it way too easy to maintain if only demanding you waste a shot every now and then; this should hopefully put some degree of maintenance back in it. Also, while stack build up is slower, stack decay is slower too. 
 
 </details>
 
@@ -111,6 +110,7 @@ Sociopath has received a full rework to (hopefully) better capture the combo-bas
 
 * Card 7
 	* Increase your base point value by 1 for every 100 points of armor you have
+		* i.e. killing an enemy wearing only the Suit will give you the base value of 3 points before being multiplied by w/e enemy you killed; killing an enemy wearing ICTV (200 armor) will increase your base point value up to 5
 	* Gain 3% of your dodge rating on kill for every 2 combo points you have, up to 30%
 		* Melee kills will double the amount
 
