@@ -75,6 +75,13 @@ Do note, this skill was never meant to be an effective source of HP regen, just 
 
 <details><summary>Spray 'N' Pray (Aced)</summary>
 
+* Ammo capacity increase no longer applies to recharge weapons 
+	* i.e. Historic DLC weapons with the Star Wars attachments, Hylie's HD2 Sickle
+
+</details>
+
+<details><summary>Spray 'N' Pray (Aced)</summary>
+
 * Consolidated the stacks to be shared between your primary and secondary (S)MGs instead of stacks being per-weapon based
 * Removed refresh on shooting
 * Lowered damage per stack from 12.5% to 5% but increased max stacks from 4 to 10
