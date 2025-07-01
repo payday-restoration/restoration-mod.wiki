@@ -96,7 +96,7 @@ Sociopath has received a full rework to (hopefully) better capture the combo-bas
 	* Earn a base value of 3 points for every melee kill you perform, up to a maximum of 100 points
 		* Elite and Special enemy kills multiply the amount of points earned, with Dozers and Captains granting even more points.
 	* Combo decays at a rate of 10 points every 5 seconds.
-	* Lose 5 points when taking health damage; can only happen once every 2 seconds
+	* Lose 5 points when taking health damage; can only happen once every 1 second
 	* Lose 40 points when going into bleedout (health is 0)
 	* Gain 1.5% damage resistance for every 2 combo points you have, up to 15% 
 
@@ -106,17 +106,16 @@ Sociopath has received a full rework to (hopefully) better capture the combo-bas
 
 * Card 5
 	* Regen 10% of your stamina on melee kill
-	* Regen 0.5 HP on melee kill for every 5 combo points you have, up to 5 HP
+	* Regen 0.3 HP on melee kill for every 5 combo points you have, up to 3 HP
 
 * Card 7
-	* Increase your base point value by 1 for every 100 points of armor you have
-		* i.e. killing an enemy wearing only the Suit will give you the base value of 3 points before being multiplied by w/e enemy you killed; killing an enemy wearing ICTV (200 armor) will increase your base point value up to 5
+	* For every 100 points of armor you have, your base point value is increased by 1 and it takes 0.5 seconds longer to lose combo between instances of taking health damage.
 	* Gain 3% of your dodge rating on kill for every 2 combo points you have, up to 30%
 		* Melee kills will double the amount
 
 * Card 9
 	* Combo decay rate is reduced to 5 points
-	* Kills gain a 1.5% chance to spread panic in a 12 meter radius for every 5 combo points you have, up to 15%
+	* Kills gain a 1% chance to spread panic in a 12 meter radius for every 5 combo points you have, up to 10%
 		* Melee kills will triple the chance
 	* You can choose a "Mask" to alter certain aspects of the perk deck:
 		* Richard - No additional effects
@@ -204,6 +203,8 @@ Stoic's damage-over-time also no longer resets armor regen delays.
 
 * Accuracy stat has a small impact on horizontal recoil
 * Hipfire accuracy is capped to a minimum of 1° in most instances
+* Hipfire accuracy for all rifles was lowered to make them less reliable in close quarters; use a pistol or SMG.
+* Range for all SMGs was lowered to make them less reliable at range; use a rifle or MG.
 * Slight increase to total ammo on shotguns when using slugs
 * Adjustments to flechette ammo on shotguns:
 	* Base damage is now consistently halved across all shotgun damage tiers
@@ -238,6 +239,8 @@ Stoic's damage-over-time also no longer resets armor regen delays.
 * Tangerine Paint's mods
 
 	* [DDR5](https://modworkshop.net/mod/52265)
+
+* Lumnyl also added support for a multitude of older weapons
 
 \* Missed changes from 12.3.4.2
 
