@@ -73,7 +73,7 @@ Do note, this skill was never meant to be an effective source of HP regen, just 
 
 </details>
 
-<details><summary>Spray 'N' Pray (Aced)</summary>
+<details><summary>Shock and Awe</summary>
 
 * Ammo capacity increase no longer applies to recharge weapons 
 	* i.e. Historic DLC weapons with the Star Wars attachments, Hylie's HD2 Sickle
