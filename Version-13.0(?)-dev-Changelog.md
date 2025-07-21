@@ -1,6 +1,10 @@
 # Localization
 * Updated localization files
 
+# Enemy Units
+*
+* Tasers and Grenadiers now have a weak spot on their right side in the form of a battery/grenade bag; dealing damage to this weak spot will cause it to detonate, dealing damage while electrocuting/stunning enemies in range of the Taser/Grenadier
+
 # HUD/UI Options
 * Sorted the buff trackers
 
@@ -118,15 +122,15 @@ Sociopath has received a full rework to (hopefully) better capture the combo-bas
 * Card 7
 	* For every 100 points of armor you have, your base point value is increased by 1 and it takes 0.5 seconds longer to lose combo between instances of taking health damage.
 	* Gain 3% of your dodge rating on kill for every 2 combo points you have, up to 30%
-		* Melee kills will double the amount
+		* Melee kills will increase the amount
 
 * Card 9
 	* Combo decay rate is reduced to 5 points
 	* Kills gain a 1% chance to spread panic in a 12 meter radius for every 5 combo points you have, up to 10%
-		* Melee kills will triple the chance
+		* Melee kills will increase the chance
 	* You can choose a "Mask" to alter certain aspects of the perk deck:
 		* Richard - No additional effects
-		* Tony - Bolsters the damage of the "Fists" melee weapon in exchange for lower total ammo, ammo pickup and other penalties
+		* Tony - Bolsters the damage of the "Fists" melee weapon (And Open Palm Kata) in exchange for lower total ammo, ammo pickup and other penalties
 		* Aubrey - Non-melee kills using direct damage now build up your combo by a base value of 1 point; Non-melee kills using direct damage will only add 2 seconds to the decay timer of an active combo while explosive and DoT kills will no longer refresh the decay timer of an active combo
 		* Rufus - Increases the combo step requirements, effect and cap of damage resistance gained through combo; more combo points are lost when taking heath damage
 		* Zack - Longer combo decay timer but combo decay rate is higher
@@ -135,8 +139,8 @@ Sociopath has received a full rework to (hopefully) better capture the combo-bas
 		* Earl - Lose no combo points upon taking health damage; lose all combo points upon going into bleedout (health is 0) and healing from Card 5 is halved
 		* Tony's Revenge - Bolsters the damage of the "Brass Knuckles" melee weapon in exchange for even lower total ammo, ammo pickup and other penalties
 		* Mark - Trade dodge-on-kill for armor regen speed
-		* Alex & Ash - You instead build up your combo by a base value of 2 points for alternating between melee and non-melee kills; kills without alternating will only reset your combo decay timer
-		* Corey - Increases the combo step requirements, effect and cap of dodge-on-kill gained through combo; more combo points are lost when taking heath damage
+		* Alex & Ash - You instead build up your combo by alternating between melee and non-melee kills; kills without alternating will only reset your combo decay timer and melee kills no longer boost the amount of dodge-on-kill
+		* Corey - Increases the combo step requirements, effect and cap of dodge-on-kill gained through combo; Melee kills no longer boost panic chance and more combo points are lost when taking heath damage
 
 </details>
 
