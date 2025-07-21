@@ -43,7 +43,7 @@
 <details><summary>Rifleman</summary>
 
 * Added +2 Stability
-* Skewed the range and accuracy bonus for favor the Aced skill more, from 12.5% for Basic and Aced to 10% and 15%
+* Skewed the range and accuracy bonus for favor the Aced skill more, from an even 12.5% split between Basic and Aced to 10% on Basic and 15% on Aced
 	* For clarity, it still adds up to a total of 25% more range and accuracy and the felt effect when Aced is unchanged
 
 </details>
@@ -69,7 +69,7 @@
 * On proc, now provides armor equal to your dodge rating in addition to the 2% HP regen
 * Removed "on first dodge after armor breaks" and changed it to a cooldown of 15 seconds; cooldown is reduced by 3 seconds with every attack you dodge while your armor is broken
 
-Do note, this skill was never meant to be an effective source of HP regen, just a "safety net" if you get caught in a bad spot; hopefully this change extends the scope of said safety net.
+Do note, this skill was never meant to be an effective source of HP regen, just a "safety net" if you get caught in a bad spot; hopefully this change extends the scope of said safety net while keeping it as only a safety net.
 
 </details>
 
