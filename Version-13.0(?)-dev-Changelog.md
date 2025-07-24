@@ -8,6 +8,12 @@
 # HUD/UI Options
 * Sorted the buff trackers
 
+# Weapon Options
+* Added toggles for some weapon animations; disabling them allows you to use the vanilla anims or use an animation replacer for them
+	* Update 65 reload anims for the G3
+	* Alternative reload foley for the M1911 (Crosskill Chunky)
+* Moved the options pertaining to weapons under the "Extra" sub-menu to here instead to reduce clutter in the "Extra" sub-menu; the settings moved here will be reset, sorry
+
 # Player
 
 * Your choice of armor now has an additional effect on your ammo pickup rate:
