@@ -29,37 +29,95 @@
 
 # Skills
 
-<details><summary>Stun Resistance</summary>
+## Mastermind
 
-* Fixed the displayed value of melee knockback reductions in the description being way higher than what it actually was; the effect itself in gameplay is unchanged
-* Aced skill now grants a 0.25% knockback reduction to enemy gunfire for every point of armor you have
+<details><summary>Shock and Awe</summary>
+
+#### General
+* Magazine capacity bonus is now exclusive to MG class weapons
+	* Ammo capacity increase no longer applies to recharge weapons 
+		* i.e. Historic DLC weapons with the Star Wars attachments, Hylie's HD2 Sickle
+#### Aced
+* Moved the universal 'shoot while sprinting' effect to Moving Target
 
 </details>
+
+<details><summary>Spray 'N' Pray</summary>
+
+#### Basic
+* Universal weapon AP was moved to Rip And Tear
+
+#### Aced
+* Consolidated the stacks to be shared between your primary and secondary (S)MGs instead of stacks being per-weapon based
+* Removed refresh on shooting
+* Lowered damage per stack from 12.5% to 5% but increased max stacks from 4 to 10
+	* This means the damage cap is still 50%
+* Increased stack decay rate from 1.2 seconds to 4 seconds
+
+The prior buff to Spray N Pray Aced that made stacks decay one at a time made it way too easy to maintain if only demanding you waste a shot every now and then; this should hopefully put some degree of maintenance back in it. Also, while stack build up is slower, stack decay is slower too. 
+
+</details>
+
+## Enforcer
+
 <details><summary>OVERKILL</summary>
 
+#### General
 * Additional trigger on lethal headshots; has no range limitation like non-headshot kills do
 
 </details>
 
+<details><summary>Stun Resistance</summary>
+
+#### General
+* Fixed the displayed value of melee knockback reductions in the description being way higher than what it actually was; the effect itself in gameplay is unchanged
+
+#### Aced
+* Added a 0.25% knockback reduction to enemy gunfire for every point of armor you have
+
+</details>
+
+<details><summary>Rip And Tear</summary>
+
+#### Basic
+* Added the universal AP originally from Spray 'N' Pray; effect has been reduced from 50% to 25%
+
+#### Aced
+* Added a magazine capacity bonus of 25% for all non-special\* weapons
+	* \*Weapons that are NOT saws, bows or launchers
+
+</details>
+
+## Technician
+
 <details><summary>Kilmer</summary>
 
+#### General
 * Lowered reload speed bonus from 25% to 15%
 	* Split the reload speed bonus between Basic and Aced (5% and 10%, respectively)
-* Aced now grants a minimum of 25% AP for rifles; does NOT stack with any AP already present on your rifle(s)
 
+#### Aced
+* Added a minimum of 25% AP for rifles; does NOT stack with any AP already present on your rifle(s)
 
 </details>
 
 <details><summary>Rifleman</summary>
 
+#### General
+* Skewed the range and accuracy bonus to favor the Aced skill more, from an even 12.5% split between Basic and Aced to 10% on Basic and 15% on Aced
+	* For clarity, it still adds up to a total of 25% more range and accuracy; the total effect when Aced is unchanged
+
+#### Basic
 * Added +2 Stability
-* Skewed the range and accuracy bonus for favor the Aced skill more, from an even 12.5% split between Basic and Aced to 10% on Basic and 15% on Aced
-	* For clarity, it still adds up to a total of 25% more range and accuracy and the felt effect when Aced is unchanged
+
+#### Aced
+* Increased the ADS speed bonus from 7.5% to 10%
 
 </details>
 
 <details><summary>Aggressive Reload</summary>
 
+#### General
 * Removed headshot requirement
 * Lowered reload speed bonus from 25-50% to 15-30% 
 * Lowered duration from 10 seconds to 4 seconds
@@ -68,14 +126,29 @@
 
 <details><summary>Mind Blown</summary>
 
-* Allow automatic rifles to receive limited effects of this skill
-	* Basic allows for chaining to one additional enemy but does NOT provide the additional chains over range
-	* Ace extends the chaining range but does NOT remove falloff for headshots or increase chain damage over range
+#### General
+* Allow automatic rifles to receive limited effects of this skill:
+
+#### Basic
+* Allows for chaining to one additional enemy but does NOT provide the additional chains over range
+
+#### Aced
+* Extends the chaining range but does NOT remove falloff for headshots or increase chain damage over range
 
 </details>
 
-<details><summary>Sneaky Bastard (Aced)</summary>
+## Ghost
 
+<details><summary>Moving Target</summary>
+
+#### Aced
+* Now has the universal 'shoot while sprinting' effect that was originally from Shock And Awe
+
+</details>
+
+<details><summary>Sneaky Bastard</summary>
+
+#### Aced
 * On proc, now provides armor equal to your dodge rating in addition to the 2% HP regen
 * Removed "on first dodge after armor breaks" and changed it to a cooldown of 15 seconds; cooldown is reduced by 3 seconds with every attack you dodge while your armor is broken
 
@@ -83,22 +156,15 @@ Do note, this skill was never meant to be an effective source of HP regen, just 
 
 </details>
 
-<details><summary>Shock and Awe</summary>
+## Fugitive
 
-* Ammo capacity increase no longer applies to recharge weapons 
-	* i.e. Historic DLC weapons with the Star Wars attachments, Hylie's HD2 Sickle
+<details><summary>Akimbo</summary>
 
-</details>
+#### Basic
+* Grants all pistols, including akimbo pistols, the ability to shoot while sprinting
 
-<details><summary>Spray 'N' Pray (Aced)</summary>
-
-* Consolidated the stacks to be shared between your primary and secondary (S)MGs instead of stacks being per-weapon based
-* Removed refresh on shooting
-* Lowered damage per stack from 12.5% to 5% but increased max stacks from 4 to 10
-	* This means the damage cap is still 50%
-* Increased stack decay rate from 1.2 seconds to 4 seconds
-
-The prior buff to Spray N Pray Aced that made stacks decay one at a time made it way too easy to maintain if only demanding you waste a shot every now and then; this should hopefully put some degree of maintenance back in it. Also, while stack build up is slower, stack decay is slower too. 
+#### Aced
+* Grants all akimbo weapons the ability to shoot while sprinting
 
 </details>
 
