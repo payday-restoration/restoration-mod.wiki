@@ -85,6 +85,16 @@ The prior buff to Spray N Pray Aced that made stacks decay one at a time made it
 
 </details>
 
+<details><summary>Specialist Training (formerly Specialist Equipment)</summary>
+
+#### Basic
+* Added a universal 5% reload speed boost
+
+#### Aced
+* Added a 25% boost to your minimum ammo pickup i.e. if a weapon has a pickup rate of 4 to 9 rounds (6.5 avg), it now becomes 5 to 9 rounds (7 avg)
+
+</details>
+
 <details><summary>Rip And Tear</summary>
 
 #### Basic
