@@ -42,6 +42,14 @@
 
 </details>
 
+<details><summary>Heavy Impact</summary>
+
+#### Aced
+* Added a 'shoot while sprinting' effect that's exclusive to MGs 
+
+</details>
+
+
 <details><summary>Spray 'N' Pray</summary>
 
 #### Basic
