@@ -312,6 +312,29 @@ Stoic's damage-over-time also no longer resets armor regen delays.
 
 </details>
 
+<details><summary>Ex-Presidents</summary>
+
+Slightly bumped up the amount of stored HP and armor regen speed on kill for heavier armor sets
+	* Flak Jacket
+		* Armor regen speed from 6% to 8%
+	* CTV
+		* Armor regen speed from 4% to 6%
+	* ICTV
+		* Armor regen speed from 2% to 4%
+		* Stored HP from 8 to 12
+
+</details>
+
+<details><summary>Leech</summary>
+
+While the Ampule is active, segment regen is now always worth 10% of your HP (20 HP at 200 base):
+* To explain, the original segment regen was worth exactly 1 segment of health; this scales with the health segmentation the perk deck provides, depending on perk deck level
+	* Base segmentation was in chunks of 10% - triggering regen would have you regen 10% HP
+	* Card 7 would increase segmentation to 5% - While this does increase EHP while the Ampule is active (20 hits until down vs the base 10) this also halves the amount of HP regen you get from kills (5% HP is only 10 HP)
+* As a fix for this, Card 7 now also increases the regen to 2 segments worth 10% HP total, removing the downside the increased segmentation originally had
+
+</details>
+
 # Weapons
 
 * Accuracy stat has a small impact on horizontal recoil
