@@ -133,14 +133,14 @@ The prior buff to Spray N Pray Aced that made stacks decay one at a time made it
 
 <details><summary>Rifleman</summary>
 
-#### General
-* Skewed the range and accuracy bonus to favor the Aced skill more, from an even 12.5% split between Basic and Aced to 10% on Basic and 15% on Aced
-	* For clarity, it still adds up to a total of 25% more range and accuracy; the total effect when Aced is unchanged
+Separated the ADS spread and range bonuses between Basic and Aced, respectively, in addition to an extra Basic benefit
 
 #### Basic
+* Spread while aiming is reduced by 50%
 * Added +2 Stability
 
 #### Aced
+* Range while aiming is increased by 25%
 * Increased the ADS speed bonus from 7.5% to 10%
 
 </details>
@@ -312,26 +312,26 @@ Stoic's damage-over-time also no longer resets armor regen delays.
 
 </details>
 
-<details><summary>Ex-Presidents</summary>
+<details><summary>Ex-President</summary>
 
 Slightly bumped up the amount of stored HP and armor regen speed on kill for heavier armor sets
-	* Flak Jacket
-		* Armor regen speed from 6% to 8%
-	* CTV
-		* Armor regen speed from 4% to 6%
-	* ICTV
-		* Armor regen speed from 2% to 4%
-		* Stored HP from 8 to 12
+* Flak Jacket
+	* Armor regen speed from 6% to 8%
+* CTV
+	* Armor regen speed from 4% to 6%
+* ICTV
+	* Armor regen speed from 2% to 4%
+	* Stored HP from 8 to 12
 
 </details>
 
 <details><summary>Leech</summary>
 
-While the Ampule is active, segment regen is now always worth 10% of your HP (20 HP at 200 base):
+While the Ampule is active, segment regen is now always worth 10% of your HP (20 HP at 200 base) regardless of segmentation amount:
 * To explain, the original segment regen was worth exactly 1 segment of health; this scales with the health segmentation the perk deck provides, depending on perk deck level
-	* Base segmentation was in chunks of 10% - triggering regen would have you regen 10% HP
-	* Card 7 would increase segmentation to 5% - While this does increase EHP while the Ampule is active (20 hits until down vs the base 10) this also halves the amount of HP regen you get from kills (5% HP is only 10 HP)
-* As a fix for this, Card 7 now also increases the regen to 2 segments worth 10% HP total, removing the downside the increased segmentation originally had
+	* Base segmentation was in chunks of 10% - triggering regen would have you regen 10%/20 HP
+	* Card 7 would increase segmentation to 5% - While this does increase EHP while the Ampule is active (20 hits until down vs the base 10) this also halves the amount of HP regen you get from kills to 5%/10 HP
+* As a fix for this, Card 7 now also increases the regen to 2 segments worth 10%/20 HP total, removing the downside the increased segmentation originally had
 
 </details>
 
