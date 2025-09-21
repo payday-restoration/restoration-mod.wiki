@@ -358,10 +358,25 @@ While the Ampule is active, segment regen is now always worth 10% of your HP (20
 
 	* [MW2022 Lockwood Mk2](https://modworkshop.net/mod/42220)\* (Completed attachment support)
 	* [HK416D](https://modworkshop.net/mod/42046) (Thanks Lumnyl!)
+	* [Howa Type 20](https://modworkshop.net/mod/52587)
+	* [Howa Type 89](https://modworkshop.net/mod/52466)
+	* [AK-15 (2020 Model)](https://modworkshop.net/mod/53522)
+	* [MAS-38](https://modworkshop.net/mod/53418)
+	* [Bioshock Infinite Crank Gun](https://modworkshop.net/mod/52763)
+	* [MW2023 CZ Bren Family](https://modworkshop.net/mod/51770)
+	* More unreleased weapons
 
 * Hylie's mods
 
 	* [TOZ-81](https://modworkshop.net/mod/50307) (Updated support for V3)
+	* [AK-19](https://modworkshop.net/mod/53538)
+	* [VSK-94](https://modworkshop.net/mod/53540)
+	* [PD3 FSA-12G](https://modworkshop.net/mod/53517)
+	* [MGSΔ Mk22](https://modworkshop.net/mod/53677)
+	* [PASAM SMG](https://modworkshop.net/mod/53794)
+	* [HD2 R-6 Deadeye](https://modworkshop.net/mod/51915)
+	* [HD2 R-2 Amendment](https://modworkshop.net/mod/52300)
+	* [HD2 AR-2 Coyote](https://modworkshop.net/mod/53689)
 
 * \>:3's mods
 
@@ -375,6 +390,8 @@ While the Ampule is active, segment regen is now always worth 10% of your HP (20
 * Tangerine Paint's mods
 
 	* [DDR5](https://modworkshop.net/mod/52265)
+	* [Eagle Light](https://modworkshop.net/mod/52744)
+	* [Commando 556](https://modworkshop.net/mod/52430)
 
 * Lumnyl also added support for a multitude of older weapons
 
