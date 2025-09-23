@@ -118,6 +118,13 @@ The prior buff to Spray N Pray Aced that made stacks decay one at a time made it
 
 </details>
 
+<details><summary>Fully Loaded</summary>
+
+#### Aced
+* The throwable pickup increase it provides is now an additive 5% to base pickup instead of setting base pickup to 5%
+
+</details>
+
 ## Technician
 
 <details><summary>Kilmer</summary>
@@ -337,6 +344,16 @@ While the Ampule is active, segment regen is now always worth 10% of your HP (20
 
 # Weapons
 
+* Gave non-explosive, non-perk deck throwables an increased ammo box pickup chance over their original 1%:
+	* Ace of Spades and Throwing Knives: 12%
+	* Throwing Axe: 8%
+	* Javelin and Throwing Stars/Shuriken: 6%
+* Adjusted the stats of the Javelin due to it being significantly slower to use than the Throwing Axe:
+	* Damage from 360 to 540
+	* Carry capacity from 6 to 4
+* Adjusted the stats of the Snowball so they require a bit more activity on the user's end to get the most out of them:
+	* Regen cooldown from 25 seconds to 35 seconds
+	* Picking up ammo boxes now speeds reduces cooldown by 2.5 seconds
 * Accuracy stat has a small impact on horizontal recoil
 * Hipfire accuracy is capped to a minimum of 1° in most instances
 * Hipfire accuracy for all rifles was lowered to make them less reliable in close quarters; use a pistol or SMG.
