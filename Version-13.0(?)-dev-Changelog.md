@@ -28,6 +28,31 @@
 
 # Player
 
+* Increased minimum armor regen speed from 2.25s to 2.75s
+	* Suit: 2.25 > 2.75
+	* Light Ballistic Vest: 2.5 > 3
+	* Ballistic Vest: 2.75 > 3.25
+	* Heavy Ballistic Vest: 3 > 3.5
+	* Flak Jacket: 3.5 > 3.75
+	* Combined Tactical Vest: 3.75 > 4
+	* Improved Combined Tactical Vest: Unchanged at 4.25
+* Lowered max movement speed from 35 to 30:
+	* Suit: 35 > 30
+	* Light Ballistic Vest: >
+	* Ballistic Vest: >
+	* Heavy Ballistic Vest: >
+	* Flak Jacket: >
+	* Combined Tactical Vest: >
+	* Improved Combined Tactical Vest: Unchanged at 21
+* Lowered max stamina from 55 to 45 and increased minimum from 33 to 36
+	* Suit: 55 > 45
+	* Light Ballistic Vest: >
+	* Ballistic Vest: >
+	* Heavy Ballistic Vest: >
+	* Flak Jacket: >
+	* Combined Tactical Vest: >
+	* Improved Combined Tactical Vest: 33 > 36
+* Dodging attacks will drain stamina by 6.5 points; dodging attacks for extended periods of time will hasten the rate at which you will reach the "fatigued" sprinting threshold, lowering sprinting speeds and the rate of dodge gained while sprinting from Moving Target Aced
 * Your choice of armor now has an additional effect on your ammo pickup rate:
 	* Suit: 85%
 	* Light Ballistic Vest: 92.5%
@@ -36,17 +61,28 @@
 	* Flak Jacket: 107.5%
 	* Combined Tactical Vest: 112.5%
 	* Improved Combined Tactical Vest: 115%
-* CTV and ICTV have slightly more deflection (15% and 10% > 17.5% and 12.5%)
+* Flak Jacket, CTV and ICTV have slightly more deflection:
+	* Flak Jacket: 20% > 25%
+	* Combined Tactical Vest: 15% > 20%
+	* Improved Combined Tactical Vest: 10% > 15%
 * You take 50% less damage while seated in a vehicle
 
 # Skills
 
 ## Mastermind
 
+<details><summary>Uppers</summary>
+
+* Increased cooldown from 60 seconds to 120 seconds
+* Fixed a vanilla issue where the cooldown was effectively active at the start of a heist
+	* To explain the bug/oversight: if you were to go down within the first _x_ seconds of a heist starting, _x_ being w/e the cooldown of Uppers may be, you will fail the Uppers check and go down despite never having actually used the revive prior
+
+</details>
+
 <details><summary>Shock and Awe</summary>
 
 #### General
-* Magazine capacity bonus is now exclusive to MG class weapons
+* the 50% total Magazine capacity bonus is now exclusive to MG class weapons; a more universal option was given to Rip Tear
 	* Ammo capacity increase no longer applies to recharge weapons 
 		* i.e. Historic DLC weapons with the Star Wars attachments, Hylie's HD2 Sickle
 #### Aced
@@ -97,6 +133,14 @@ The prior buff to Spray N Pray Aced that made stacks decay one at a time made it
 
 </details>
 
+<details><summary>Scavenger</summary>
+
+#### General
+* Lowered the pickup range increase from 50% to 30%
+* Every 100 points of base armor you have increases this range by an additional 30% (90% with ICTV)
+
+</details>
+
 <details><summary>Specialist Training (formerly Specialist Equipment)</summary>
 
 #### Basic
@@ -127,6 +171,13 @@ The prior buff to Spray N Pray Aced that made stacks decay one at a time made it
 
 ## Technician
 
+<details><summary>Bulletproof</summary>
+
+#### Aced
+* When your armor breaks you gain 0.25 seconds of damage grace for every 100 points of BASE armor you have
+
+</details>
+
 <details><summary>Kilmer</summary>
 
 #### General
@@ -134,7 +185,7 @@ The prior buff to Spray N Pray Aced that made stacks decay one at a time made it
 	* Split the reload speed bonus between Basic and Aced (5% and 10%, respectively)
 
 #### Aced
-* Added a minimum of 25% AP for rifles; does NOT stack with any AP already present on your rifle(s)
+* Took the ADS speed bonus from Rifleman and increased the bonus from 7.5% to 10%
 
 </details>
 
@@ -148,16 +199,18 @@ Separated the ADS spread and range bonuses between Basic and Aced, respectively,
 
 #### Aced
 * Range while aiming is increased by 25%
-* Increased the ADS speed bonus from 7.5% to 10%
+* Added a minimum of 25% AP for rifles; does NOT stack with any AP already present on your rifle(s)
 
 </details>
 
 <details><summary>Aggressive Reload</summary>
 
 #### General
-* Removed headshot requirement
-* Lowered reload speed bonus from 25-50% to 15-30% 
-* Lowered duration from 10 seconds to 4 seconds
+* Lowered reload speed bonus from 25-50% to 20-35% 
+* Lowered duration from 10 seconds to 6 seconds
+
+#### Basic
+* Added an ADS speed bonus of 20%
 
 </details>
 
@@ -190,6 +243,13 @@ Separated the ADS spread and range bonuses between Basic and Aced, respectively,
 * Removed "on first dodge after armor breaks" and changed it to a cooldown of 15 seconds; cooldown is reduced by 3 seconds with every attack you dodge while your armor is broken
 
 Do note, this skill was never meant to be an effective source of HP regen, just a "safety net" if you get caught in a bad spot; hopefully this change extends the scope of said safety net while keeping it as only a safety net.
+
+</details>
+
+<details><summary>Low Blow</summary>
+
+#### General
+* Lowered the rate of crit gained per _x_ points of encumbrance below 30 from 3% to 2.5% and the maximum crit from 30% to 25%
 
 </details>
 
