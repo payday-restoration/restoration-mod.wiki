@@ -175,6 +175,7 @@ The prior buff to Spray N Pray Aced that made stacks decay one at a time made it
 
 #### Aced
 * When your armor breaks you gain 0.25 seconds of damage grace for every 100 points of BASE armor you have
+* Changed the armor damage reduction scaling with 15% of your max armor from only applying while you have full armor to instead remain so long as you have 75% of your armor.
 
 </details>
 
@@ -194,10 +195,11 @@ The prior buff to Spray N Pray Aced that made stacks decay one at a time made it
 Separated the ADS spread and range bonuses between Basic and Aced, respectively, in addition to an extra Basic benefit
 
 #### Basic
-* Spread while aiming is reduced by 50%
+* Spread while aiming and remaining stationary is reduced by 50%
 * Added +2 Stability
 
 #### Aced
+* The ADS accuracy bonus applies even while moving
 * Range while aiming is increased by 25%
 * Added a minimum of 25% AP for rifles; does NOT stack with any AP already present on your rifle(s)
 
@@ -307,7 +309,7 @@ Sociopath has received a full rework to (hopefully) better capture the combo-bas
 		* Brandon - Increases the combo step requirements, effect and cap of movement speed gained through combo; Combo decays 1 second faster
 		* Earl - Lose no combo points upon taking health damage; lose all combo points upon going into bleedout (health is 0) and healing from Card 5 is halved
 		* Tony's Revenge - Bolsters the damage of the "Brass Knuckles" melee weapon in exchange for even lower total ammo, ammo pickup and other penalties
-		* Mark - Trade dodge-on-kill for armor regen speed
+		* Mark - Trade dodge-on-kill for armor regen speed; you no longer get movement speed benefits
 		* Alex & Ash - You instead build up your combo by alternating between melee and non-melee kills; kills without alternating will only reset your combo decay timer and melee kills no longer boost the amount of dodge-on-kill
 		* Corey - Increases the combo step requirements, effect and cap of dodge-on-kill gained through combo; Melee kills no longer boost panic chance and more combo points are lost when taking heath damage
 
@@ -371,7 +373,7 @@ Armorer was given some of Crook's "armor and dodge for vests", giving Armorer a 
 <details><summary>Stoic</summary>
 
 A big issue Stoic faced in Resmod is the chip damage taken from enemies; it gets dealt at a pace that negating it with the Flask isn't worth it while it would simultaneously drain your health.
-To make up for the reduced damage of common enemy units, Stoic now reduces grace periods by 50% to allow for chip damage to build up into something worth negating.
+To make up for the reduced damage of common enemy units, Stoic now reduces grace periods by 50% while armor is broken to allow for chip damage to build up into something worth negating.
 
 When negating damage, either via Flask or via auto-negation once unlocked, you have a grace period that lasts for the standard duration (depends on difficulty) as to not have the regenerated health get immediately demolished
 
@@ -421,8 +423,9 @@ While the Ampule is active, segment regen is now always worth 10% of your HP (20
 * Slight increase to total ammo on shotguns when using slugs
 * Adjustments to flechette ammo on shotguns:
 	* Base damage is now consistently halved across all shotgun damage tiers
-	* Increased headshot damage from 100% to 200%
+	* Increased headshot damage from 100% to 150%
 	* Slightly lowered total ammo
+	* Lowered minimum damage increase
 * Fixed snowballs double dipping on AoE damage + it using the wrong effect (effect is still bugged for clients)
 * Re-added the akimbo MPXs so you can make proper use of soosh's ~~Cunny~~ Blue Archive "Logic & Reason" skin 
 	* Also Steam release :sob:
@@ -441,6 +444,8 @@ While the Ampule is active, segment regen is now always worth 10% of your HP (20
 	* [MAS-38](https://modworkshop.net/mod/53418)
 	* [Bioshock Infinite Crank Gun](https://modworkshop.net/mod/52763)
 	* [MW2023 CZ Bren Family](https://modworkshop.net/mod/51770)
+	* BO7 XR3 Ion
+	* BO7 M8A1
 	* More unreleased weapons
 
 * Hylie's mods
