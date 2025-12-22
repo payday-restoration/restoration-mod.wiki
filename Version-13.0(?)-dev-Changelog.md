@@ -415,12 +415,15 @@ While the Ampule is active, segment regen is now always worth 10% of your HP (20
 	* Carry capacity from 6 to 4
 * Adjusted the stats of the Snowball so they require a bit more activity on the user's end to get the most out of them:
 	* Regen cooldown from 25 seconds to 35 seconds
-	* Picking up ammo boxes now speeds reduces cooldown by 2.5 seconds
+	* Picking up ammo boxes now reduces cooldown by 2.5 seconds
 * Accuracy stat has a small impact on horizontal recoil
 * Hipfire accuracy is capped to a minimum of 1° in most instances
 * Hipfire accuracy for all rifles was lowered to make them less reliable in close quarters; use a pistol or SMG.
-* Range for all SMGs was lowered to make them less reliable at range; use a rifle or MG.
+* Range for all SMGs was lowered slightly to make them less reliable at range; use a rifle or MG.
 * Slight increase to total ammo on shotguns when using slugs
+* Capacity altering attachments now have an effect on ammo pickup rates
+	* +0.02/-0.06 per point of mobility gained/lost:
+	* Weapons with non-detachable/internal magazines are excluded from this (tube fed shotguns, the C96, etc.)
 * Adjustments to flechette ammo on shotguns:
 	* Base damage is now consistently halved across all shotgun damage tiers
 	* Increased headshot damage from 100% to 150%
@@ -428,14 +431,13 @@ While the Ampule is active, segment regen is now always worth 10% of your HP (20
 	* Lowered minimum damage increase
 * Fixed snowballs double dipping on AoE damage + it using the wrong effect (effect is still bugged for clients)
 * Re-added the akimbo MPXs so you can make proper use of soosh's ~~Cunny~~ Blue Archive "Logic & Reason" skin 
-	* Also Steam release :sob:
+	* Also Steam release :sob::anger:
 * Hylie's HELLDIVERS 2 weapons now take twice as much ammo from Ammo Bags to account for them having normal damage mults (vs shotguns and LMGs having lowered headshot mults) + having a combat load worth of ammo
 	* i.e. With an empty HD2 weapon, using an Ammo Bag with 200% ammo will use the entire bag to fill the weapon to 100% ammo
 
 <details><summary>BeardLib Custom Weapons</summary>
 
 * RJC9000's mods
-
 	* [MW2022 Lockwood Mk2](https://modworkshop.net/mod/42220)\* (Completed attachment support)
 	* [HK416D](https://modworkshop.net/mod/42046) (Thanks Lumnyl!)
 	* [Howa Type 20](https://modworkshop.net/mod/52587)
@@ -446,6 +448,7 @@ While the Ampule is active, segment regen is now always worth 10% of your HP (20
 	* [MW2023 CZ Bren Family](https://modworkshop.net/mod/51770)
 	* BO7 XR3 Ion
 	* BO7 M8A1
+	* BF6 6P67 KORD
 	* More unreleased weapons
 
 * Hylie's mods
