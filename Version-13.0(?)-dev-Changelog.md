@@ -445,11 +445,10 @@ While the Ampule is active, segment regen is now always worth 10% of your HP (20
 	* [MAS-38](https://modworkshop.net/mod/53418)
 	* [Bioshock Infinite Crank Gun](https://modworkshop.net/mod/52763)
 	* [MW2023 CZ Bren Family](https://modworkshop.net/mod/51770)
-	* BO7 XR3 Ion
-	* BO7 M8A1
-	* BO7 Peacemaker Mk1
-	* BF6 6P67 KORD
-	* More unreleased weapons
+	* [BO7 XR3 Ion](https://modworkshop.net/mod/54194)
+	* [BO7 M8A1](https://modworkshop.net/mod/54057)
+	* [BO7 Peacemaker Mk1](https://modworkshop.net/mod/54213)
+	* [BF6 6P67 KORD](https://modworkshop.net/mod/40181)
 
 * Hylie's mods
 
@@ -475,8 +474,9 @@ While the Ampule is active, segment regen is now always worth 10% of your HP (20
 * Tangerine Paint's mods
 
 	* [DDR5](https://modworkshop.net/mod/52265)
-	* [Eagle Light](https://modworkshop.net/mod/52744)
 	* [Commando 556](https://modworkshop.net/mod/52430)
+	* [Eagle Light](https://modworkshop.net/mod/52744) (Resmod support is part of the mod itself)
+	* [Mamba Mk2](https://modworkshop.net/mod/54755) (Resmod support is part of the mod itself)
 
 * Lumnyl also added support for a multitude of older weapons
 
