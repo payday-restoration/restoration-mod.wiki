@@ -421,9 +421,8 @@ While the Ampule is active, segment regen is now always worth 10% of your HP (20
 * Hipfire accuracy for all rifles was lowered to make them less reliable in close quarters; use a pistol or SMG.
 * Range for all SMGs was lowered slightly to make them less reliable at range; use a rifle or MG.
 * Slight increase to total ammo on shotguns when using slugs
-* Capacity altering attachments now have an effect on ammo pickup rates
-	* +0.02/-0.06 per point of mobility gained/lost:
-	* Weapons with non-detachable/internal magazines are excluded from this (tube fed shotguns, the C96, etc.)
+* Increased the handling penalty of extended magazines from 0.025 per point of mobility to 0.05 per point of mobility
+	* This is increased further to 0.075 per point of mobility if the mobility hit is 4 or more
 * Adjustments to flechette ammo on shotguns:
 	* Base damage is now consistently halved across all shotgun damage tiers
 	* Increased headshot damage from 100% to 150%
@@ -448,6 +447,7 @@ While the Ampule is active, segment regen is now always worth 10% of your HP (20
 	* [MW2023 CZ Bren Family](https://modworkshop.net/mod/51770)
 	* BO7 XR3 Ion
 	* BO7 M8A1
+	* BO7 Peacemaker Mk1
 	* BF6 6P67 KORD
 	* More unreleased weapons
 
