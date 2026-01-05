@@ -338,7 +338,7 @@ Crook was basically turned into old Sociopath
 	* +5 dodge
 
 * Card 9
-	* Renamed to Release for fluff reasons (Fitting Hox thematically + being a HM level name)
+	* Renamed to Release for fluff reasons (Fitting Hox thematically + being a HM level name in lieu of this deck being old-Socio)
 	* Kills within 18 meters have a 20% chance to spread panic; panic chance is doubled for melee kills
 		* Shares its cooldown with Card 3, even if not triggered prior
 
@@ -428,6 +428,11 @@ While the Ampule is active, segment regen is now always worth 10% of your HP (20
 	* Increased headshot damage from 100% to 150%
 	* Slightly lowered total ammo
 	* Lowered minimum damage increase
+* Adjustments to Poison Buckshot:
+	* Halves base damage - the lost damage is instead turned into Poison DoT
+	* Poison DoT is applied over 3 seconds (6 ticks); duration diminishes over range to a minimum of 0.5 seconds (1 tick)
+* Adjustments to Dragon's Breath:
+	*
 * Fixed snowballs double dipping on AoE damage + it using the wrong effect (effect is still bugged for clients)
 * Re-added the akimbo MPXs so you can make proper use of soosh's ~~Cunny~~ Blue Archive "Logic & Reason" skin 
 	* Also Steam release :sob::anger:
