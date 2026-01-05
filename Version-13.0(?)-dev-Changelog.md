@@ -428,16 +428,33 @@ While the Ampule is active, segment regen is now always worth 10% of your HP (20
 	* Increased headshot damage from 100% to 150%
 	* Slightly lowered total ammo
 	* Lowered minimum damage increase
-* Adjustments to Poison Buckshot:
+* Adjustments to Poison Buckshot to act more like a sidegrade to standard buckshot:
 	* Halves base damage - the lost damage is instead turned into Poison DoT
 	* Poison DoT is applied over 3 seconds (6 ticks); duration diminishes over range to a minimum of 0.5 seconds (1 tick)
+	* Versus standard buckshot:
+		+ Guaranteed some form of stun (knockdown takes priority and may lead to a shorter stun than what the DoT might apply)
+		+ Poison DoT guarantees a consistent level of minimum damage at range
+		- Lower base damage makes head/meatshots less effective
+		- Lower pickup
+		- Reduced effectiveness against DoT resistant enemies like Medics and Grenadiers
 * Adjustments to Dragon's Breath:
-	*
+	* Base damage is no longer lowered
+	* Base damage + Fire DoT is now equal to the total damage of 000 Buck
+	* Lowered total ammo to be in line with 000 Buck
+	* Lowered pellet count from 16 to 12
+	* Versus 000 Buck:
+		+ Way more forgiving due to a higher pellet count in relation to spread
+		+ Fire DoT guarantees a greater minimum degree of damage for glancing shots
+		+ Better pickup
+		+ Better max damage range
+		- Fire DoT proc is chance based
+		- Much harsher falloff
+		- Reduced effectiveness against DoT resistant enemies like Medics and Grenadiers
 * Fixed snowballs double dipping on AoE damage + it using the wrong effect (effect is still bugged for clients)
 * Re-added the akimbo MPXs so you can make proper use of soosh's ~~Cunny~~ Blue Archive "Logic & Reason" skin 
 	* Also Steam release :sob::anger:
 * Hylie's HELLDIVERS 2 weapons now take twice as much ammo from Ammo Bags to account for them having normal damage mults (vs shotguns and LMGs having lowered headshot mults) + having a combat load worth of ammo
-	* i.e. With an empty HD2 weapon, using an Ammo Bag with 200% ammo will use the entire bag to fill the weapon to 100% ammo
+	* i.e. With an empty HD2 primary and a full secondary, using an Ammo Bag with 200% ammo will use the entire bag to fill the HD2 weapon to 100% ammo
 
 <details><summary>BeardLib Custom Weapons</summary>
 
