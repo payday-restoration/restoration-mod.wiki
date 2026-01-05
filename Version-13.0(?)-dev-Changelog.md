@@ -432,24 +432,24 @@ While the Ampule is active, segment regen is now always worth 10% of your HP (20
 	* Halves base damage - the lost damage is instead turned into Poison DoT
 	* Poison DoT is applied over 3 seconds (6 ticks); duration diminishes over range to a minimum of 0.5 seconds (1 tick)
 	* Versus standard buckshot:
-		+ Guaranteed some form of stun (knockdown takes priority and may lead to a shorter stun than what the DoT might apply)
-		+ Poison DoT guarantees a consistent level of minimum damage at range
-		- Lower base damage makes head/meatshots less effective
-		- Lower pickup
-		- Reduced effectiveness against DoT resistant enemies like Medics and Grenadiers
+		\+ Guaranteed some form of stun (knockdown takes priority and may lead to a shorter stun than what the DoT might apply)
+		\+ Poison DoT guarantees a consistent level of minimum damage at range
+		\- Lower base damage makes head/meatshots less effective
+		\- Lower pickup
+		\- Reduced effectiveness against DoT resistant enemies like Medics and Grenadiers
 * Adjustments to Dragon's Breath:
 	* Base damage is no longer lowered
 	* Base damage + Fire DoT is now equal to the total damage of 000 Buck
 	* Lowered total ammo to be in line with 000 Buck
 	* Lowered pellet count from 16 to 12
 	* Versus 000 Buck:
-		+ Way more forgiving due to a higher pellet count in relation to spread
-		+ Fire DoT guarantees a greater minimum degree of damage for glancing shots
-		+ Better pickup
-		+ Better max damage range
-		- Fire DoT proc is chance based
-		- Much harsher falloff
-		- Reduced effectiveness against DoT resistant enemies like Medics and Grenadiers
+		\+ Way more forgiving due to a higher pellet count in relation to spread
+		\+ Fire DoT guarantees a greater minimum degree of damage for glancing shots
+		\+ Better pickup
+		\+ Better max damage range
+		\- Fire DoT proc is chance based
+		\- Much harsher falloff
+		\- Reduced effectiveness against DoT resistant enemies like Medics and Grenadiers
 * Fixed snowballs double dipping on AoE damage + it using the wrong effect (effect is still bugged for clients)
 * Re-added the akimbo MPXs so you can make proper use of soosh's ~~Cunny~~ Blue Archive "Logic & Reason" skin 
 	* Also Steam release :sob::anger:
