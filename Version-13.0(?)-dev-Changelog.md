@@ -175,7 +175,9 @@ The prior buff to Spray N Pray Aced that made stacks decay one at a time made it
 
 #### Aced
 * When your armor breaks you gain 0.25 seconds of damage grace for every 100 points of BASE armor you have
-* Changed the armor damage reduction scaling with 15% of your max armor from only applying while you have full armor to instead remain so long as you have 75% of your armor.
+* Changed the armor damage reduction scaling:
+	* PREVIOUSLY - While your armor is full, reduce the damage it takes by 15% of your max armor
+	* NOW - While you have the first 25% of your armor (to a limit of 50), reduce the damage it takes by 15% of your max BASE armor
 
 </details>
 
@@ -212,7 +214,7 @@ Separated the ADS spread and range bonuses between Basic and Aced, respectively,
 * Lowered duration from 10 seconds to 6 seconds
 
 #### Basic
-* Added an ADS speed bonus of 20%
+* Added an ADS speed bonus of 20% when Aggressive Reload is triggered 
 
 </details>
 
