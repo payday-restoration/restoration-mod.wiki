@@ -444,6 +444,7 @@ takes priority and may lead to a shorter stun than what the DoT might apply)
 		\+ Poison DoT guarantees a consistent level of minimum damage at range
 
 		\- Lower base damage makes head/meatshots less effective
+
 		\- Lower pickup
 
 		\- Reduced effectiveness against DoT resistant enemies like Medics and Grenadiers
