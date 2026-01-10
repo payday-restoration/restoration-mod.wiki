@@ -404,6 +404,11 @@ While the Ampule is active, segment regen is now always worth 10% of your HP (20
 
 </details>
 
+# Deployables
+
+* The Medic Bag now also grants an additional 10 deflection for its duration
+* Trip-Mines on sensor mode will now mark all enemies that trip them
+
 # Weapons
 
 * Gave non-explosive, non-perk deck throwables an increased ammo box pickup chance over their original 1%:
