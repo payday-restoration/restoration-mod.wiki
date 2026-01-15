@@ -413,6 +413,17 @@ While the Ampule is active, segment regen is now always worth 10% of your HP (20
 
 # Weapons
 
+* Reworked melee swing arcs to have hit prioritization
+	* i.e. you swing your melee weapon to the right as you approach from the left flank of a crouched down enemy - your melee weapon first connects with their back and continues up to the head
+		* The original melee code would make no effort to resolve what should be hit and instead of to always hit the first area hit on the enemy - their back in this case
+			* While probably more realistic and/or requiring more finesse on the player's end, it more often than not lead to frustrating moment where headshots just won't connect for attacks that were clearly aimed at the head but otherwise hit the enemy somewhere else first
+		* The improved melee code how prioritizes the best area to hit on an enemy if your swing makes contact with them in multiple areas by bumming hit prioritization from vanilla shotgun code - so long as your melee weapon's swing crosses over a prioritized hitbox, you will now hit it
+			* Prioritization generally goes: Head > Dozer face armor > everywhere else
+	* A more limited version of hit prioritization was given to objects - some objects have breakable parts to them but are otherwise all considered to be one entity i.e. Titan cameras can have their glass viewports broken
+		* The original code made damaging the viewport extremely difficult, especially with a weapon with a wide swing as all your attacks would hit the impervious outer shell first and the only way to break it would to awkwardly aim your attacks to where your melee weapon's swing starts - in the case of the earlier example where you swing your weapon to the right, you'd have to position the viewport of the camera somewhere on the right side of your screen
+		* The new code now prioritizes breakable parts on objects - in the case of the Titan cameras, so long as your attack crosses over the viewport, you will now hit it
+			* The limitation here is that if there are areas on an object that can "break" but otherwise remain to register damage will take priority over other breakable areas on the same object i.e. having an attack swing over a car's windshield and then the driver side window will always result in you hitting the windshield as the windshield, even when "broken" and cracked, is still there to register damage
+* You can now switch to and from your underbarrel attachment while sprinting
 * Gave non-explosive, non-perk deck throwables an increased ammo box pickup chance over their original 1%:
 	* Ace of Spades and Throwing Knives: 12%
 	* Throwing Axe: 8%
