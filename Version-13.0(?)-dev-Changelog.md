@@ -406,6 +406,33 @@ While the Ampule is active, segment regen is now always worth 10% of your HP (20
 
 </details>
 
+
+<details><summary>Grinder</summary>
+
+Health-over-time stacks stack like other stacking sources - they expire one at a time and earning a stack while at max stacks will simply refresh the stack decay timer
+
+* HP regen per stack has been lowered from 2/3/4 HP/s to 1/2/3 HP/s (20HP/s to 15HP/s at max stacks)
+	 	* Since stacks decay one at a time you are left with more time healing
+ 	 	 	* OG system, assuming you hit max stacks ASAP (2 seconds minimum), this would lead to you getting roughly 20HP/sec for around 3 seconds before it would quickly drop off as it expired over another 2 seconds
+ 	 	 	* New system, for one, is much easier to maintain at 5 stacks - you reap the benefits of 20HP/sec for the full 5 seconds (which can last indefinitely if you keep dealing damage) and when that stack expires, unlike the old system, it lowers only down to 16HP/sec that lasts for another 5 seconds, then 12HP/sec over the next 5 seconds, etc. so lowering the regen feels warranted to avoid it getting out of hand
+
+</details>
+
+<details><summary>Rouge</summary>
+
+Health-over-time stacks stack like other stacking sources - they expire one at a time and earning a stack while at max stacks will simply refresh the stack decay timer
+
+* Health-over-time stacks from dodging has been capped to 10, down from being uncapped
+	* technically the original cap was 67 (this existed as the cap prior to THAT so lmao) but it's impossible to get that many active stacks with the old system anyways
+
+</details>
+
+<details><summary>Infiltrator</summary>
+
+Health-over-time stacks stack like other stacking sources - they expire one at a time and earning a stack while at max stacks will simply refresh the stack decay timer
+
+</details>
+
 # Deployables
 
 * The Medic Bag now also grants an additional 10 deflection for its duration
